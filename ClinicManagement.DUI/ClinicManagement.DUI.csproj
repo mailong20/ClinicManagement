@@ -1,0 +1,1923 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F5419A3A-8982-4309-81D4-8C3EAB5AFEA7}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ClinicManagement.DUI</RootNamespace>
+    <AssemblyName>ClinicManagement</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>hospital.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Charts.v24.1.Core, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.CodeParser.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Drawing.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Data.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.DataAccess.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.DataAccess.v24.1.UI, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Images.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Office.v24.1.Core, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v24.1.Core, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.PivotGrid.v24.1.Core, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Printing.v24.1.Core, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.RichEdit.v24.1.Core, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Sparkline.v24.1.Core, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Data.Desktop.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v24.1.UI, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Xpo.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\DevExpress 24.1\Components\Bin\Framework\DevExpress.Xpo.v24.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraCharts.v24.1.Extensions, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraCharts.v24.1.UI, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v24.1.Wizard, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraEditors.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGauges.v24.1.Core, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGrid.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraNavBar.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPivotGrid.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraPrinting.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraReports.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraReports.v24.1.Extensions, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraRichEdit.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v24.1.Core.Desktop, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraScheduler.v24.1.Core, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraTreeList.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraVerticalGrid.v24.1, Version=24.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DriveInfoEx">
+      <HintPath>..\..\LibCsharp\DriveInfoEx.dll</HintPath>
+    </Reference>
+    <Reference Include="GenCode128, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\LibCsharp\GenCode128.dll</HintPath>
+    </Reference>
+    <Reference Include="HtmlAgilityPack, Version=1.4.6.0, Culture=neutral, PublicKeyToken=bd319b19eaf3b43a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\LibCsharp\HtmlAgilityPack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1000\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.Runtime.Common.12.0.2402.15\lib\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.Runtime.Common.12.0.2402.15\lib\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.Runtime.Common.12.0.2402.15\lib\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.WinForms.v12.12.0.0.1\lib\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.1016.290\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="MySql.Data">
+      <HintPath>..\..\LibCsharp\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="Neurotec">
+      <HintPath>..\..\LibCsharp\Neurotec.dll</HintPath>
+    </Reference>
+    <Reference Include="Neurotec.Licensing">
+      <HintPath>..\..\LibCsharp\Neurotec.Licensing.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.10.0.2\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Tulpep.NotificationWindow, Version=1.1.25.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Tulpep.NotificationWindow.1.1.25\lib\net40\Tulpep.NotificationWindow.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ACC\frmVoucherManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ACC\frmVoucherManager.Designer.cs">
+      <DependentUpon>frmVoucherManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CL\Appointments\frmAppointmentEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CL\Appointments\frmAppointmentEdit.Designer.cs">
+      <DependentUpon>frmAppointmentEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CL\Appointments\frmAppointmentManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CL\Appointments\frmAppointmentManager.Designer.cs">
+      <DependentUpon>frmAppointmentManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CL\Appointments\RoundedButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CL\Appointments\RoundedPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CL\Appointments\ucPatientCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CL\Appointments\ucPatientCard.Designer.cs">
+      <DependentUpon>ucPatientCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CL\Appointments\ucServiceCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CL\Appointments\ucServiceCard.Designer.cs">
+      <DependentUpon>ucServiceCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DATA\DataSet1.cs">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DATA\DataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DATA\dcQL.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dcQL.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="DEVREPORTS\reportOutputVoucher_A5_L.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DEVREPORTS\reportOutputVoucher_A5_L.Designer.cs">
+      <DependentUpon>reportOutputVoucher_A5_L.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmPriceLevel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmPriceLevel.Designer.cs">
+      <DependentUpon>frmPriceLevel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmPriceList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmPriceList.Designer.cs">
+      <DependentUpon>frmPriceList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmCostPriceList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmCostPriceList.Designer.cs">
+      <DependentUpon>frmCostPriceList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmPromotion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmPromotion.Designer.cs">
+      <DependentUpon>frmPromotion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmCategory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmCategory.Designer.cs">
+      <DependentUpon>frmCategory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmVoucherType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmVoucherType.Designer.cs">
+      <DependentUpon>frmVoucherType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GridLayoutHelper.cs" />
+    <Compile Include="MAIN\frmDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MAIN\frmDashboard.designer.cs">
+      <DependentUpon>frmDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmPriceListManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmPriceListManager.Designer.cs">
+      <DependentUpon>frmPriceListManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmPromotionManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmPromotionManager.Designer.cs">
+      <DependentUpon>frmPromotionManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmCostPriceListManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmCostPriceListManager.Designer.cs">
+      <DependentUpon>frmCostPriceListManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmVoucherTypeManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmVoucherTypeManager.Designer.cs">
+      <DependentUpon>frmVoucherTypeManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\reportCostProduct.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PM\InputVoucher\frmQuickInputVoucher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PM\InputVoucher\frmQuickInputVoucher.Designer.cs">
+      <DependentUpon>frmQuickInputVoucher.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DEVREPORTS\rptInputVoucherManager.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PM\OutputVoucher\frmQuickSalesOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PM\OutputVoucher\frmQuickSalesOrder.Designer.cs">
+      <DependentUpon>frmQuickSalesOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DEVREPORTS\rptOutputVoucherMannager.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PM\PurchaseOrder\frmPurchaseOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PM\PurchaseOrder\frmPurchaseOrder.Designer.cs">
+      <DependentUpon>frmPurchaseOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PM\PurchaseOrder\frmPurchaseOrderDetailManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PM\PurchaseOrder\frmPurchaseOrderDetailManager.Designer.cs">
+      <DependentUpon>frmPurchaseOrderDetailManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PM\PurchaseOrder\frmPurchaseOrderManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PM\PurchaseOrder\frmPurchaseOrderManager.Designer.cs">
+      <DependentUpon>frmPurchaseOrderManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PM\OutputVoucher\frmOutputVoucher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PM\OutputVoucher\frmOutputVoucher.Designer.cs">
+      <DependentUpon>frmOutputVoucher.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PM\OutputVoucher\frmOutputVoucherDetailManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PM\OutputVoucher\frmOutputVoucherDetailManager.Designer.cs">
+      <DependentUpon>frmOutputVoucherDetailManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PM\OutputVoucher\frmOutputVoucherManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PM\OutputVoucher\frmOutputVoucherManager.Designer.cs">
+      <DependentUpon>frmOutputVoucherManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PM\InputVoucher\frmInputVoucherDetailManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PM\InputVoucher\frmInputVoucherDetailManager.Designer.cs">
+      <DependentUpon>frmInputVoucherDetailManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PM\InputVoucher\frmInputVoucherManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PM\InputVoucher\frmInputVoucherManager.Designer.cs">
+      <DependentUpon>frmInputVoucherManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PM\InputVoucher\frmInputVoucher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PM\InputVoucher\frmInputVoucher.Designer.cs">
+      <DependentUpon>frmInputVoucher.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PM\Stock\frmClosingInventory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PM\Stock\frmClosingInventory.Designer.cs">
+      <DependentUpon>frmClosingInventory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRINTS\AUTOPRINT\mdlReportViewer.cs" />
+    <Compile Include="PRINTS\frmPrints.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRINTS\frmPrints.Designer.cs">
+      <DependentUpon>frmPrints.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\CASHBOOK\frmCashBookReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\CASHBOOK\frmCashBookReport.Designer.cs">
+      <DependentUpon>frmCashBookReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\DEBT\frmDetailDebtReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\DEBT\frmDetailDebtReport.Designer.cs">
+      <DependentUpon>frmDetailDebtReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\REVENUE\frmProfitDetailReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\REVENUE\frmProfitDetailReport.Designer.cs">
+      <DependentUpon>frmProfitDetailReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\REVENUE\frmSummaryVoucherReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\REVENUE\frmSummaryVoucherReport.Designer.cs">
+      <DependentUpon>frmSummaryVoucherReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\DEBT\frmSummaryDebtReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\DEBT\frmSummaryDebtReport.Designer.cs">
+      <DependentUpon>frmSummaryDebtReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\REVENUE\frmProfitReport .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\REVENUE\frmProfitReport .Designer.cs">
+      <DependentUpon>frmProfitReport .cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\REVENUE\frmDailyReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\REVENUE\frmDailyReport.Designer.cs">
+      <DependentUpon>frmDailyReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\SALES\frmSalesOfProductReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\SALES\frmSalesOfProductReport.Designer.cs">
+      <DependentUpon>frmSalesOfProductReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\SALES\frmSalesOfCustomerReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\SALES\frmSalesOfCustomerReport.Designer.cs">
+      <DependentUpon>frmSalesOfCustomerReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\SALES\frmSalesOfStaffReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\SALES\frmSalesOfStaffReport.Designer.cs">
+      <DependentUpon>frmSalesOfStaffReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\STOCK\frmOutStockReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\STOCK\frmOutStockReport.Designer.cs">
+      <DependentUpon>frmOutStockReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\STOCK\frmInStockReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\STOCK\frmInStockReport.Designer.cs">
+      <DependentUpon>frmInStockReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\STOCK\frmSummaryStockReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\STOCK\frmSummaryStockReport.Designer.cs">
+      <DependentUpon>frmSummaryStockReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\STOCK\frmStockCard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\STOCK\frmStockCard.Designer.cs">
+      <DependentUpon>frmStockCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\STOCK\rptStockCard.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="SALE\frmSalesOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SALE\frmSalesOrder.Designer.cs">
+      <DependentUpon>frmSalesOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmCampaign.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmCampaign.Designer.cs">
+      <DependentUpon>frmCampaign.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmChangePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmChangePassword.Designer.cs">
+      <DependentUpon>frmChangePassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmChoosePrinter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmChoosePrinter.Designer.cs">
+      <DependentUpon>frmChoosePrinter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmBankAccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmBankAccount.Designer.cs">
+      <DependentUpon>frmBankAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmColor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmColor.Designer.cs">
+      <DependentUpon>frmColor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmRequests.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmRequests.Designer.cs">
+      <DependentUpon>frmRequests.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmCustomer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmCustomer.Designer.cs">
+      <DependentUpon>frmCustomer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmCustomerGroup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmCustomerGroup.Designer.cs">
+      <DependentUpon>frmCustomerGroup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmInputReason.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmInputReason.Designer.cs">
+      <DependentUpon>frmInputReason.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmInputType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmInputType.Designer.cs">
+      <DependentUpon>frmInputType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmOutputType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmOutputType.Designer.cs">
+      <DependentUpon>frmOutputType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmProduct.Designer.cs">
+      <DependentUpon>frmProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmProductImage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmProductImage.Designer.cs">
+      <DependentUpon>frmProductImage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmQuantityUnit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmQuantityUnit.Designer.cs">
+      <DependentUpon>frmQuantityUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmReport.Designer.cs">
+      <DependentUpon>frmReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmSize.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmSize.Designer.cs">
+      <DependentUpon>frmSize.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmStore.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmStore.Designer.cs">
+      <DependentUpon>frmStore.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmSubGroup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmSubGroup.Designer.cs">
+      <DependentUpon>frmSubGroup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMDIALOG\frmUser.Designer.cs">
+      <DependentUpon>frmUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ACC\frmVoucher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ACC\frmVoucher.Designer.cs">
+      <DependentUpon>frmVoucher.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HP\frmSoftwareInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HP\frmSoftwareInfo.Designer.cs">
+      <DependentUpon>frmSoftwareInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MAIN\frmTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MAIN\frmTest.Designer.cs">
+      <DependentUpon>frmTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PAGE\ctrlUpdateSalesOrderFromExcelFile.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PAGE\ctrlUpdateSalesOrderFromExcelFile.Designer.cs">
+      <DependentUpon>ctrlUpdateSalesOrderFromExcelFile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Globals.cs" />
+    <Compile Include="MAIN\frmLoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MAIN\frmLoginForm.Designer.cs">
+      <DependentUpon>frmLoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MAIN\frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MAIN\frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmBankAccountManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmBankAccountManager.Designer.cs">
+      <DependentUpon>frmBankAccountManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmColorManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmColorManager.Designer.cs">
+      <DependentUpon>frmColorManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmCustomerManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmCustomerManager.Designer.cs">
+      <DependentUpon>frmCustomerManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmInputTypeManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmInputTypeManager.Designer.cs">
+      <DependentUpon>frmInputTypeManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmOutputTypeManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmOutputTypeManager.Designer.cs">
+      <DependentUpon>frmOutputTypeManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmProductManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmProductManager.Designer.cs">
+      <DependentUpon>frmProductManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmCampaignManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmCampaignManager.Designer.cs">
+      <DependentUpon>frmCampaignManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmQuantityUnitManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmQuantityUnitManager.Designer.cs">
+      <DependentUpon>frmQuantityUnitManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmReportManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmReportManager.Designer.cs">
+      <DependentUpon>frmReportManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmSizeManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmSizeManager.Designer.cs">
+      <DependentUpon>frmSizeManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmRequestsManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmRequestsManager.Designer.cs">
+      <DependentUpon>frmRequestsManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MD\frmStoreManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MD\frmStoreManager.Designer.cs">
+      <DependentUpon>frmStoreManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SALE\QUOTATION\frmQuoteVoucherDetailManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SALE\QUOTATION\frmQuoteVoucherDetailManager.Designer.cs">
+      <DependentUpon>frmQuoteVoucherDetailManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SALE\QUOTATION\frmQuoteVoucherManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SALE\QUOTATION\frmQuoteVoucherManager.Designer.cs">
+      <DependentUpon>frmQuoteVoucherManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SALE\QUOTATION\frmQuoteVoucher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SALE\QUOTATION\frmQuoteVoucher.Designer.cs">
+      <DependentUpon>frmQuoteVoucher.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SEARCH\frmProductUnitSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SEARCH\frmProductUnitSearch.Designer.cs">
+      <DependentUpon>frmProductUnitSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SEARCH\frmProductSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SEARCH\frmProductSearch.Designer.cs">
+      <DependentUpon>frmProductSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SEARCH\ProductSearchControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SEARCH\ProductSearchControl.Designer.cs">
+      <DependentUpon>ProductSearchControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SEARCH\frmCustomerSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SEARCH\frmCustomerSearch.Designer.cs">
+      <DependentUpon>frmCustomerSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\CustomerControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\CustomerControl.Designer.cs">
+      <DependentUpon>CustomerControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SEARCH\ProductStoreSearchControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SEARCH\ProductStoreSearchControl.Designer.cs">
+      <DependentUpon>ProductStoreSearchControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\CustomGridLookupEdit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\CustomGridLookupEdit.Designer.cs">
+      <DependentUpon>CustomGridLookupEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\GridCheckMarksSelection.cs" />
+    <Compile Include="SYSCONTROL\CustomerGroupControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\CustomerGroupControl.Designer.cs">
+      <DependentUpon>CustomerGroupControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\OutputTypeControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\OutputTypeControl.Designer.cs">
+      <DependentUpon>OutputTypeControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\ReportControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\ReportControl.Designer.cs">
+      <DependentUpon>ReportControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\CategoryControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\CategoryControl.Designer.cs">
+      <DependentUpon>CategoryControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\SubGroupControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\SubGroupControl.Designer.cs">
+      <DependentUpon>SubGroupControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\OutputStatusControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\OutputStatusControl.Designer.cs">
+      <DependentUpon>OutputStatusControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\VoucherTypeControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\VoucherTypeControl.Designer.cs">
+      <DependentUpon>VoucherTypeControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\CampaignControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\CampaignControl.Designer.cs">
+      <DependentUpon>CampaignControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmConfirmPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmConfirmPassword.Designer.cs">
+      <DependentUpon>frmConfirmPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmProductInformation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmProductInformation.Designer.cs">
+      <DependentUpon>frmProductInformation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmPayment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmPayment.Designer.cs">
+      <DependentUpon>frmPayment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmSelectedCell.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmSelectedCell.Designer.cs">
+      <DependentUpon>frmSelectedCell.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmSplashScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmSplashScreen.Designer.cs">
+      <DependentUpon>frmSplashScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmConfirmStock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmConfirmStock.Designer.cs">
+      <DependentUpon>frmConfirmStock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmValidateImportExcel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmValidateImportExcel.Designer.cs">
+      <DependentUpon>frmValidateImportExcel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmPrintBarCode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmPrintBarCode.Designer.cs">
+      <DependentUpon>frmPrintBarCode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmConfigSystems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmConfigSystems.Designer.cs">
+      <DependentUpon>frmConfigSystems.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmInputString.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmInputString.Designer.cs">
+      <DependentUpon>frmInputString.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\InputTypeControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\InputTypeControl.Designer.cs">
+      <DependentUpon>InputTypeControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\SysUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\SysUserControl.Designer.cs">
+      <DependentUpon>SysUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\DepartmentControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\DepartmentControl.Designer.cs">
+      <DependentUpon>DepartmentControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\SalesStatusControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\SalesStatusControl.Designer.cs">
+      <DependentUpon>SalesStatusControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmConfigDatabase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmConfigDatabase.Designer.cs">
+      <DependentUpon>frmConfigDatabase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmWaitingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmWaitingForm.Designer.cs">
+      <DependentUpon>frmWaitingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSTEM\CustomHeaderCaptionService.cs" />
+    <Compile Include="SYSTEM\NumberToWord.cs" />
+    <Compile Include="SYS\frmNotificationManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYS\frmNotificationManager.Designer.cs">
+      <DependentUpon>frmNotificationManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmWebBrowser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmWebBrowser.Designer.cs">
+      <DependentUpon>frmWebBrowser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSFORM\frmConfigReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYSFORM\frmConfigReport.Designer.cs">
+      <DependentUpon>frmConfigReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYS\frmPermissionUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYS\frmPermissionUser.Designer.cs">
+      <DependentUpon>frmPermissionUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYS\frmUserManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYS\frmUserManager.Designer.cs">
+      <DependentUpon>frmUserManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PAGE\ctrlProductImage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PAGE\ctrlProductImage.Designer.cs">
+      <DependentUpon>ctrlProductImage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PAGE\ctrlProductQuantityUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PAGE\ctrlProductQuantityUnit.Designer.cs">
+      <DependentUpon>ctrlProductQuantityUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\SalesOrderStatusControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\SalesOrderStatusControl.Designer.cs">
+      <DependentUpon>SalesOrderStatusControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\StoreControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\StoreControl.Designer.cs">
+      <DependentUpon>StoreControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\RequestStatusControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\RequestStatusControl.Designer.cs">
+      <DependentUpon>RequestStatusControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSCONTROL\VatTypeControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SYSCONTROL\VatTypeControl.Designer.cs">
+      <DependentUpon>VatTypeControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SYSTEM\MD5Encryptor.cs" />
+    <EmbeddedResource Include="ACC\frmVoucherManager.resx">
+      <DependentUpon>frmVoucherManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CL\Appointments\frmAppointmentEdit.resx">
+      <DependentUpon>frmAppointmentEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CL\Appointments\frmAppointmentManager.resx">
+      <DependentUpon>frmAppointmentManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmPriceLevel.resx">
+      <DependentUpon>frmPriceLevel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmPriceList.resx">
+      <DependentUpon>frmPriceList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmCostPriceList.resx">
+      <DependentUpon>frmCostPriceList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmPromotion.resx">
+      <DependentUpon>frmPromotion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmCategory.resx">
+      <DependentUpon>frmCategory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmVoucherType.resx">
+      <DependentUpon>frmVoucherType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MAIN\frmDashboard.resx">
+      <DependentUpon>frmDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmPriceListManager.resx">
+      <DependentUpon>frmPriceListManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmPromotionManager.resx">
+      <DependentUpon>frmPromotionManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmCostPriceListManager.resx">
+      <DependentUpon>frmCostPriceListManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmVoucherTypeManager.resx">
+      <DependentUpon>frmVoucherTypeManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\reportCostProduct.resx">
+      <DependentUpon>reportCostProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\InputVoucher\frmQuickInputVoucher.resx">
+      <DependentUpon>frmQuickInputVoucher.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DEVREPORTS\rptInputVoucherManager.resx">
+      <DependentUpon>rptInputVoucherManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\OutputVoucher\frmQuickSalesOrder.resx">
+      <DependentUpon>frmQuickSalesOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DEVREPORTS\rptOutputVoucherMannager.resx">
+      <DependentUpon>rptOutputVoucherMannager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\PurchaseOrder\frmPurchaseOrder.resx">
+      <DependentUpon>frmPurchaseOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\PurchaseOrder\frmPurchaseOrderDetailManager.resx">
+      <DependentUpon>frmPurchaseOrderDetailManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\PurchaseOrder\frmPurchaseOrderManager.resx">
+      <DependentUpon>frmPurchaseOrderManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\OutputVoucher\frmOutputVoucher.resx">
+      <DependentUpon>frmOutputVoucher.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\OutputVoucher\frmOutputVoucherDetailManager.resx">
+      <DependentUpon>frmOutputVoucherDetailManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\OutputVoucher\frmOutputVoucherManager.resx">
+      <DependentUpon>frmOutputVoucherManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\InputVoucher\frmInputVoucherDetailManager.resx">
+      <DependentUpon>frmInputVoucherDetailManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\InputVoucher\frmInputVoucherManager.resx">
+      <DependentUpon>frmInputVoucherManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\InputVoucher\frmInputVoucher.resx">
+      <DependentUpon>frmInputVoucher.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\Stock\frmClosingInventory.resx">
+      <DependentUpon>frmClosingInventory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\frmPrints.resx">
+      <DependentUpon>frmPrints.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptDebtSumValidation_Cus.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptDebtValidation_Cus.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptDebtValidation_CV.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptDebtValidation_Ven.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptInputVoucher_A4.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptInputVoucher_Return_A5.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptMaVach2Tem_35x22.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptMaVach2Tem_35x22_KG.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptMaVach2Tem_KG.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptMaVach2Tem.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptMaVach3Tem.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptMaVach3Tem_KG.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptMaVachA4_KG.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptMaVachA4.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptMaVachA5_KG.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptMaVachA5.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptMaVachA5Nho.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptOutputVoucher_80.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptOutputVoucher_A5_F.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptOutputVoucher_A4.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptOutputVoucher_A5_D.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptOutputVoucher_A5_K.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptOutputVoucher_BBKG_A4.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptOutputVoucher_BB_A4.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptPurchaseOrder_A4.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptQuoteVoucher_80.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptQuoteVoucher_A4.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptQuoteVoucher_A4_old.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptQuoteVoucher_A5_D.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptSummaryDebtCus.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptSummaryStock.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptVoucher_A4.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRINTS\rptVoucher_A5.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\CASHBOOK\frmCashBookReport.resx">
+      <DependentUpon>frmCashBookReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\DEBT\frmDetailDebtReport.resx">
+      <DependentUpon>frmDetailDebtReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\REVENUE\frmProfitDetailReport.resx">
+      <DependentUpon>frmProfitDetailReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\REVENUE\frmSummaryVoucherReport.resx">
+      <DependentUpon>frmSummaryVoucherReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\DEBT\frmSummaryDebtReport.resx">
+      <DependentUpon>frmSummaryDebtReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\REVENUE\frmProfitReport .resx">
+      <DependentUpon>frmProfitReport .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\REVENUE\frmDailyReport.resx">
+      <DependentUpon>frmDailyReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\SALES\frmSalesOfProductReport.resx">
+      <DependentUpon>frmSalesOfProductReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\SALES\frmSalesOfCustomerReport.resx">
+      <DependentUpon>frmSalesOfCustomerReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\SALES\frmSalesOfStaffReport.resx">
+      <DependentUpon>frmSalesOfStaffReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\STOCK\frmOutStockReport.resx">
+      <DependentUpon>frmOutStockReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\STOCK\frmInStockReport.resx">
+      <DependentUpon>frmInStockReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\STOCK\frmSummaryStockReport.resx">
+      <DependentUpon>frmSummaryStockReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\STOCK\frmStockCard.resx">
+      <DependentUpon>frmStockCard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\STOCK\rptStockCard.resx">
+      <DependentUpon>rptStockCard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SALE\frmSalesOrder.resx">
+      <DependentUpon>frmSalesOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmCampaign.resx">
+      <DependentUpon>frmCampaign.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmChangePassword.resx">
+      <DependentUpon>frmChangePassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmChoosePrinter.resx">
+      <DependentUpon>frmChoosePrinter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmBankAccount.resx">
+      <DependentUpon>frmBankAccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmColor.resx">
+      <DependentUpon>frmColor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmRequests.resx">
+      <DependentUpon>frmRequests.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmCustomer.resx">
+      <DependentUpon>frmCustomer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmCustomerGroup.resx">
+      <DependentUpon>frmCustomerGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmInputReason.resx">
+      <DependentUpon>frmInputReason.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmInputType.resx">
+      <DependentUpon>frmInputType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmOutputType.resx">
+      <DependentUpon>frmOutputType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmProduct.resx">
+      <DependentUpon>frmProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmProductImage.resx">
+      <DependentUpon>frmProductImage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmQuantityUnit.resx">
+      <DependentUpon>frmQuantityUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmReport.resx">
+      <DependentUpon>frmReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmSize.resx">
+      <DependentUpon>frmSize.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmStore.resx">
+      <DependentUpon>frmStore.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmSubGroup.resx">
+      <DependentUpon>frmSubGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMDIALOG\frmUser.resx">
+      <DependentUpon>frmUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ACC\frmVoucher.resx">
+      <DependentUpon>frmVoucher.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HP\frmSoftwareInfo.resx">
+      <DependentUpon>frmSoftwareInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MAIN\frmTest.resx">
+      <DependentUpon>frmTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PAGE\ctrlUpdateSalesOrderFromExcelFile.resx">
+      <DependentUpon>ctrlUpdateSalesOrderFromExcelFile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MAIN\frmLoginForm.resx">
+      <DependentUpon>frmLoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MAIN\frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmBankAccountManager.resx">
+      <DependentUpon>frmBankAccountManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmColorManager.resx">
+      <DependentUpon>frmColorManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmCustomerManager.resx">
+      <DependentUpon>frmCustomerManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmInputTypeManager.resx">
+      <DependentUpon>frmInputTypeManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmOutputTypeManager.resx">
+      <DependentUpon>frmOutputTypeManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmProductManager.resx">
+      <DependentUpon>frmProductManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmCampaignManager.resx">
+      <DependentUpon>frmCampaignManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmQuantityUnitManager.resx">
+      <DependentUpon>frmQuantityUnitManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmReportManager.resx">
+      <DependentUpon>frmReportManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmSizeManager.resx">
+      <DependentUpon>frmSizeManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmRequestsManager.resx">
+      <DependentUpon>frmRequestsManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MD\frmStoreManager.resx">
+      <DependentUpon>frmStoreManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SALE\QUOTATION\frmQuoteVoucherDetailManager.resx">
+      <DependentUpon>frmQuoteVoucherDetailManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SALE\QUOTATION\frmQuoteVoucherManager.resx">
+      <DependentUpon>frmQuoteVoucherManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SALE\QUOTATION\frmQuoteVoucher.resx">
+      <DependentUpon>frmQuoteVoucher.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SEARCH\frmProductUnitSearch.resx">
+      <DependentUpon>frmProductUnitSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SEARCH\frmProductSearch.resx">
+      <DependentUpon>frmProductSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SEARCH\ProductSearchControl.resx">
+      <DependentUpon>ProductSearchControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SEARCH\frmCustomerSearch.resx">
+      <DependentUpon>frmCustomerSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\CustomerControl.resx">
+      <DependentUpon>CustomerControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SEARCH\ProductStoreSearchControl.resx">
+      <DependentUpon>ProductStoreSearchControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\CustomGridLookupEdit.resx">
+      <DependentUpon>CustomGridLookupEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\CustomerGroupControl.resx">
+      <DependentUpon>CustomerGroupControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\OutputTypeControl.resx">
+      <DependentUpon>OutputTypeControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\ReportControl.resx">
+      <DependentUpon>ReportControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\CategoryControl.resx">
+      <DependentUpon>CategoryControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\SubGroupControl.resx">
+      <DependentUpon>SubGroupControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\OutputStatusControl.resx">
+      <DependentUpon>OutputStatusControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\VoucherTypeControl.resx">
+      <DependentUpon>VoucherTypeControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\CampaignControl.resx">
+      <DependentUpon>CampaignControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmConfirmPassword.resx">
+      <DependentUpon>frmConfirmPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmProductInformation.resx">
+      <DependentUpon>frmProductInformation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmPayment.resx">
+      <DependentUpon>frmPayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmSelectedCell.resx">
+      <DependentUpon>frmSelectedCell.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmSplashScreen.resx">
+      <DependentUpon>frmSplashScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmConfirmStock.resx">
+      <DependentUpon>frmConfirmStock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmValidateImportExcel.resx">
+      <DependentUpon>frmValidateImportExcel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmPrintBarCode.resx">
+      <DependentUpon>frmPrintBarCode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmConfigSystems.resx">
+      <DependentUpon>frmConfigSystems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmInputString.resx">
+      <DependentUpon>frmInputString.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\InputTypeControl.resx">
+      <DependentUpon>InputTypeControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\SysUserControl.resx">
+      <DependentUpon>SysUserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\DepartmentControl.resx">
+      <DependentUpon>DepartmentControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\SalesStatusControl.resx">
+      <DependentUpon>SalesStatusControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmConfigDatabase.resx">
+      <DependentUpon>frmConfigDatabase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmWaitingForm.resx">
+      <DependentUpon>frmWaitingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYS\frmNotificationManager.resx">
+      <DependentUpon>frmNotificationManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmWebBrowser.resx">
+      <DependentUpon>frmWebBrowser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSFORM\frmConfigReport.resx">
+      <DependentUpon>frmConfigReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYS\frmPermissionUser.resx">
+      <DependentUpon>frmPermissionUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYS\frmUserManager.resx">
+      <DependentUpon>frmUserManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PAGE\ctrlProductImage.resx">
+      <DependentUpon>ctrlProductImage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PAGE\ctrlProductQuantityUnit.resx">
+      <DependentUpon>ctrlProductQuantityUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\SalesOrderStatusControl.resx">
+      <DependentUpon>SalesOrderStatusControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\StoreControl.resx">
+      <DependentUpon>StoreControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\RequestStatusControl.resx">
+      <DependentUpon>RequestStatusControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYSCONTROL\VatTypeControl.resx">
+      <DependentUpon>VatTypeControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="App.config" />
+    <None Include="bin\Debug\ClinicManagement.exe.Config" />
+    <None Include="bin\Debug\Library.AppCore.dll.config" />
+    <None Include="bin\Debug\PRINTS\rptDebtSumValidation_Cus.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptDebtValidation_Cus.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptDebtValidation_CV.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptDebtValidation_Ven.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptInputVoucher_A4.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptInputVoucher_Return_A5.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptMaVach2Tem.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptMaVach2Tem_35x22.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptMaVach2Tem_35x22_KG.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptMaVach2Tem_KG.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptMaVach3Tem.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptMaVach3Tem_KG.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptMaVachA4.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptMaVachA4_KG.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptMaVachA5.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptMaVachA5Nho.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptMaVachA5_KG.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptOutputVoucher_80 - Copy.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptOutputVoucher_80.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptOutputVoucher_A4.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptOutputVoucher_A5_D.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptOutputVoucher_A5_F.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptOutputVoucher_A5_K.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptOutputVoucher_BBKG_A4.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptOutputVoucher_BB_A4.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptPurchaseOrder_A4.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptQuoteVoucher_80.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptQuoteVoucher_A4.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptQuoteVoucher_A4_old.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptQuoteVoucher_A5_D.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptSummaryDebtCus.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptSummaryStock.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptVoucher_A4.rdlc" />
+    <None Include="bin\Debug\PRINTS\rptVoucher_A5.rdlc" />
+    <None Include="DATA\DataSet1.xsc">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DATA\DataSet1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet1.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DATA\DataSet1.xss">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DATA\dcQL.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>dcQL.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DATA\dcQL.dbml.layout">
+      <DependentUpon>dcQL.dbml</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\ClinicManagement.BO.dll" />
+    <Content Include="bin\Debug\ClinicManagement.BO.pdb" />
+    <Content Include="bin\Debug\ClinicManagement.DA.dll" />
+    <Content Include="bin\Debug\ClinicManagement.DA.pdb" />
+    <Content Include="bin\Debug\ClinicManagement.exe" />
+    <Content Include="bin\Debug\ClinicManagement.pdb" />
+    <Content Include="bin\Debug\DevExpress.Charts.v18.1.Core.dll" />
+    <Content Include="bin\Debug\DevExpress.CodeParser.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.Data.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.Data.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.DataAccess.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.DataAccess.v18.1.UI.dll" />
+    <Content Include="bin\Debug\DevExpress.DataAccess.v18.1.UI.xml" />
+    <Content Include="bin\Debug\DevExpress.DataAccess.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.Diagram.v18.1.Core.dll" />
+    <Content Include="bin\Debug\DevExpress.Diagram.v18.1.Core.xml" />
+    <Content Include="bin\Debug\DevExpress.Images.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.Office.v18.1.Core.dll" />
+    <Content Include="bin\Debug\DevExpress.Office.v18.1.Core.xml" />
+    <Content Include="bin\Debug\DevExpress.Pdf.v18.1.Core.dll" />
+    <Content Include="bin\Debug\DevExpress.Pdf.v18.1.Core.xml" />
+    <Content Include="bin\Debug\DevExpress.PivotGrid.v18.1.Core.dll" />
+    <Content Include="bin\Debug\DevExpress.PivotGrid.v18.1.Core.xml" />
+    <Content Include="bin\Debug\DevExpress.Printing.v18.1.Core.dll" />
+    <Content Include="bin\Debug\DevExpress.Printing.v18.1.Core.xml" />
+    <Content Include="bin\Debug\DevExpress.RichEdit.v18.1.Core.dll" />
+    <Content Include="bin\Debug\DevExpress.RichEdit.v18.1.Core.xml" />
+    <Content Include="bin\Debug\DevExpress.Sparkline.v18.1.Core.dll" />
+    <Content Include="bin\Debug\DevExpress.Sparkline.v18.1.Core.xml" />
+    <Content Include="bin\Debug\DevExpress.Utils.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.Utils.v18.1.UI.dll" />
+    <Content Include="bin\Debug\DevExpress.Utils.v18.1.UI.xml" />
+    <Content Include="bin\Debug\DevExpress.Utils.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.Xpo.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.Xpo.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraBars.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraBars.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraCharts.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraCharts.v18.1.Extensions.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraCharts.v18.1.UI.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraCharts.v18.1.UI.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraCharts.v18.1.Wizard.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraCharts.v18.1.Wizard.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraCharts.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraDiagram.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraDiagram.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraEditors.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraEditors.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraGauges.v18.1.Core.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraGauges.v18.1.Core.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraGrid.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraGrid.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraLayout.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraLayout.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraNavBar.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraNavBar.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraPivotGrid.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraPivotGrid.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraPrinting.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraPrinting.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraReports.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraReports.v18.1.Extensions.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraReports.v18.1.Extensions.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraReports.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraRichEdit.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraRichEdit.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraScheduler.v18.1.Core.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraScheduler.v18.1.Core.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraScheduler.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraScheduler.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraTreeList.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraTreeList.v18.1.xml" />
+    <Content Include="bin\Debug\DevExpress.XtraVerticalGrid.v18.1.dll" />
+    <Content Include="bin\Debug\DevExpress.XtraVerticalGrid.v18.1.xml" />
+    <Content Include="bin\Debug\de\DevExpress.Data.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.DataAccess.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.DataAccess.v18.1.UI.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.Diagram.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.Office.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.Pdf.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.PivotGrid.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.Printing.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.RichEdit.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.Sparkline.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.Utils.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.Utils.v18.1.UI.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.Xpo.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraBars.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraCharts.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraCharts.v18.1.Wizard.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraEditors.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraGauges.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraGrid.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraLayout.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraNavBar.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraPivotGrid.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraPrinting.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraReports.v18.1.Extensions.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraReports.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraRichEdit.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraScheduler.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraScheduler.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraTreeList.v18.1.resources.dll" />
+    <Content Include="bin\Debug\de\DevExpress.XtraVerticalGrid.v18.1.resources.dll" />
+    <Content Include="bin\Debug\DriveInfoEx.dll" />
+    <Content Include="bin\Debug\es\DevExpress.Data.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.DataAccess.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.DataAccess.v18.1.UI.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.Diagram.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.Office.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.Pdf.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.PivotGrid.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.Printing.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.RichEdit.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.Sparkline.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.Utils.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.Utils.v18.1.UI.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.Xpo.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraBars.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraCharts.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraCharts.v18.1.Wizard.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraEditors.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraGauges.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraGrid.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraLayout.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraNavBar.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraPivotGrid.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraPrinting.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraReports.v18.1.Extensions.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraReports.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraRichEdit.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraScheduler.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraScheduler.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraTreeList.v18.1.resources.dll" />
+    <Content Include="bin\Debug\es\DevExpress.XtraVerticalGrid.v18.1.resources.dll" />
+    <Content Include="bin\Debug\GenCode128.dll" />
+    <Content Include="bin\Debug\HtmlAgilityPack.dll" />
+    <Content Include="bin\Debug\img\logo-erp.png" />
+    <Content Include="bin\Debug\img\logo-phong-kham.png" />
+    <Content Include="bin\Debug\img\LogoCompany.jpg" />
+    <Content Include="bin\Debug\ja\DevExpress.Data.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.DataAccess.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.DataAccess.v18.1.UI.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.Diagram.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.Office.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.Pdf.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.PivotGrid.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.Printing.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.RichEdit.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.Sparkline.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.Utils.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.Utils.v18.1.UI.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.Xpo.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraBars.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraCharts.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraCharts.v18.1.Wizard.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraEditors.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraGauges.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraGrid.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraLayout.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraNavBar.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraPivotGrid.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraPrinting.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraReports.v18.1.Extensions.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraReports.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraRichEdit.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraScheduler.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraScheduler.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraTreeList.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ja\DevExpress.XtraVerticalGrid.v18.1.resources.dll" />
+    <Content Include="bin\Debug\LAYOUTS\1_bao-cao-cong-no.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_bao-cao-quy-tien.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_danh-muc-bieu-mau,-in-an.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_danh-muc-don-vi-tinh.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_danh-muc-kho.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_danh-muc-loai-phieu-thu-chi.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_danh-muc-mau-sac.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_danh-muc-nhan-vien.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_danh-muc-size.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_danh-muc-so-tai-khoan.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_danh-sach-phieu-nhap.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_danh-sach-phieu-xuat.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_hinh-thuc-nhap.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_hinh-thuc-xuat.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_hoa-don-ban-hang.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_phieu-chi.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_phieu-dat-hang-ncc.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_phieu-dat-hang.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_phieu-thu.xml" />
+    <Content Include="bin\Debug\LAYOUTS\1_the-kho.xml" />
+    <Content Include="bin\Debug\LAYOUTS\danh-sach-phieu-xuat.xml" />
+    <Content Include="bin\Debug\LAYOUTS\frmOutputVoucherManager.xml" />
+    <Content Include="bin\Debug\LAYOUTS\frmQuoteVoucherManager.xml" />
+    <Content Include="bin\Debug\LAYOUTS\hoa-don-ban-hang.xml" />
+    <Content Include="bin\Debug\LAYOUTS\init.txt" />
+    <Content Include="bin\Debug\Library.AppCore.dll" />
+    <Content Include="bin\Debug\Library.AppCore.pdb" />
+    <Content Include="bin\Debug\Library.AppCore.xml" />
+    <Content Include="bin\Debug\Library.DataAccess.dll" />
+    <Content Include="bin\Debug\Library.DataAccess.pdb" />
+    <Content Include="bin\Debug\Library.WebCore.dll" />
+    <Content Include="bin\Debug\Library.WebCore.pdb" />
+    <Content Include="bin\Debug\Microsoft.ReportViewer.Common.dll" />
+    <Content Include="bin\Debug\Microsoft.ReportViewer.DataVisualization.dll" />
+    <Content Include="bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll" />
+    <Content Include="bin\Debug\Microsoft.ReportViewer.WinForms.dll" />
+    <Content Include="bin\Debug\Microsoft.SqlServer.Types.dll" />
+    <Content Include="bin\Debug\MySql.Data.dll" />
+    <Content Include="bin\Debug\Neurotec.dll" />
+    <Content Include="bin\Debug\Neurotec.Licensing.dll" />
+    <Content Include="bin\Debug\Newtonsoft.Json.dll" />
+    <Content Include="bin\Debug\Newtonsoft.Json.xml" />
+    <Content Include="bin\Debug\ru\DevExpress.Data.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.DataAccess.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.DataAccess.v18.1.UI.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.Diagram.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.Office.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.Pdf.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.PivotGrid.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.Printing.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.RichEdit.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.Sparkline.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.Utils.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.Utils.v18.1.UI.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.Xpo.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraBars.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraCharts.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraCharts.v18.1.Wizard.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraEditors.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraGauges.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraGrid.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraLayout.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraNavBar.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraPivotGrid.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraPrinting.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraReports.v18.1.Extensions.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraReports.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraRichEdit.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraScheduler.v18.1.Core.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraScheduler.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraTreeList.v18.1.resources.dll" />
+    <Content Include="bin\Debug\ru\DevExpress.XtraVerticalGrid.v18.1.resources.dll" />
+    <Content Include="bin\Debug\System.Data.Linq.dll" />
+    <Content Include="bin\Debug\Tulpep.NotificationWindow.dll" />
+    <Content Include="hospital.ico" />
+    <Content Include="img\logo-erp.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\logo-phong-kham.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\LogoCompany.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LAYOUTS\init.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\addfile_16x16.png" />
+    <Content Include="Resources\addfile_32x32.png" />
+    <Content Include="Resources\additem_16x16.png" />
+    <Content Include="Resources\additem_32x32.png" />
+    <Content Include="Resources\add_16x16.png" />
+    <Content Include="Resources\apply_16x16.png" />
+    <Content Include="Resources\apply_32x32.png" />
+    <Content Include="Resources\article_16x16.png" />
+    <Content Include="Resources\article_32x32.png" />
+    <Content Include="Resources\Background_001.jpg" />
+    <Content Include="Resources\BanLe_32.png" />
+    <None Include="Resources\bell_32.png" />
+    <Content Include="Resources\bocustomer_16x16.png" />
+    <Content Include="Resources\bocustomer_32x32.png" />
+    <Content Include="Resources\boorderitem_16x16.png" />
+    <Content Include="Resources\bopermission_16x16.png" />
+    <Content Include="Resources\bopermission_32x32.png" />
+    <Content Include="Resources\boproduct_16x16.png" />
+    <Content Include="Resources\boproduct_32x32.png" />
+    <Content Include="Resources\bringtofront_16x16.png" />
+    <Content Include="Resources\bringtofront_32x32.png" />
+    <None Include="Resources\bunny.gif" />
+    <Content Include="Resources\cancel_16x16.png" />
+    <Content Include="Resources\cancel_16x161.png" />
+    <Content Include="Resources\Can_16.png" />
+    <Content Include="Resources\Change_key_16.png" />
+    <Content Include="Resources\ChartBar_16.png" />
+    <Content Include="Resources\CircleReport_16.png" />
+    <Content Include="Resources\CongNo16.png" />
+    <None Include="Resources\copy_16.png" />
+    <Content Include="Resources\database_server.png" />
+    <Content Include="Resources\Doi_16.png" />
+    <None Include="Resources\down-48.png" />
+    <Content Include="Resources\down_16x16.png" />
+    <Content Include="Resources\down_32x32.png" />
+    <Content Include="Resources\edit_16x16.png" />
+    <Content Include="Resources\Excel_16.png" />
+    <Content Include="Resources\Export16.png" />
+    <None Include="Resources\facebook-4-16.png" />
+    <Content Include="Resources\fillbackground_16x16.png" />
+    <Content Include="Resources\fillbackground_32x32.png" />
+    <Content Include="Resources\find_16x16.png" />
+    <Content Include="Resources\Help_16.png" />
+    <Content Include="Resources\HoaDonGTGT.png" />
+    <Content Include="Resources\Home32.png" />
+    <Content Include="Resources\home_32x32.png" />
+    <None Include="Resources\hospital.png" />
+    <Content Include="Resources\HuongDan_16.png" />
+    <Content Include="Resources\importimage_32x32.png" />
+    <Content Include="Resources\Information32.png" />
+    <None Include="Resources\internet-explorer-16.png" />
+    <Content Include="Resources\KhachHang_32.png" />
+    <Content Include="Resources\Kiem_Kho_32.png" />
+    <Content Include="Resources\Lich32.png" />
+    <Content Include="Resources\List_16.png" />
+    <None Include="Resources\Logo_NgocNga.png" />
+    <None Include="Resources\LogoCompany.png" />
+    <None Include="Resources\logo-erp.png" />
+    <None Include="Resources\logoFB.jpg" />
+    <None Include="Resources\logo-phong-kham.png" />
+    <Content Include="Resources\managedatasource_16x16.png" />
+    <Content Include="Resources\managedatasource_32x32.png" />
+    <Content Include="Resources\Manager_16.png" />
+    <None Include="Resources\money-bag-48.png" />
+    <None Include="Resources\money-bag-32.png" />
+    <Content Include="Resources\Nhap16.png" />
+    <Content Include="Resources\PhanLoai16.png" />
+    <Content Include="Resources\printernetwork_16x16.png" />
+    <Content Include="Resources\printernetwork_32x32.png" />
+    <Content Include="Resources\print_16x16.png" />
+    <Content Include="Resources\Print_32.png" />
+    <None Include="Resources\recycle-bin.png" />
+    <Content Include="Resources\refresh_16x16.png" />
+    <Content Include="Resources\removeitem_16x16.png" />
+    <Content Include="Resources\removeitem_32x32.png" />
+    <Content Include="Resources\report2_16x16.png" />
+    <Content Include="Resources\report2_32x32.png" />
+    <Content Include="Resources\Report_16.png" />
+    <Content Include="Resources\Report_24.png" />
+    <Content Include="Resources\right_16x16.png" />
+    <None Include="Resources\SalesApp.png" />
+    <None Include="Resources\SalesApp_128.png" />
+    <Content Include="Resources\SanPham_32.png" />
+    <Content Include="Resources\save_16x16.png" />
+    <Content Include="Resources\Setup_16.png" />
+    <Content Include="Resources\sign_out.png" />
+    <Content Include="Resources\TaiKhoan32.png" />
+    <Content Include="Resources\TangTruong_16.png" />
+    <Content Include="Resources\teamviewer16.png" />
+    <Content Include="Resources\Them16x16.png" />
+    <Content Include="Resources\TimKiem16.png" />
+    <Content Include="Resources\treeview_16x16.png" />
+    <None Include="Resources\up-48.png" />
+    <Content Include="Resources\up2_16x16.png" />
+    <Content Include="Resources\up2_32x32.png" />
+    <None Include="Resources\us-dollar-32.png" />
+    <Content Include="Resources\usergroup_16x16.png" />
+    <Content Include="Resources\usergroup_32x32.png" />
+    <None Include="Resources\Warning_32.png" />
+    <Content Include="Resources\zoom_16x16.png" />
+    <Content Include="SalesApp.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Debug\Temp\" />
+    <Folder Include="bin\Release\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ClinicManagement.BO\ClinicManagement.BO.csproj">
+      <Project>{d03fc197-8528-4696-97cb-59a170a68a77}</Project>
+      <Name>ClinicManagement.BO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ClinicManagement.DA\ClinicManagement.DA.csproj">
+      <Project>{3a012227-189a-4bd6-a9cb-8ae69db565c5}</Project>
+      <Name>ClinicManagement.DA</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Library.DataAccess\Library.DataAccess.csproj">
+      <Project>{215660f0-e400-41fc-8919-f2f6109cc948}</Project>
+      <Name>Library.DataAccess</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Library\Library.AppCore\Library.AppCore.csproj">
+      <Project>{02195f6d-be95-45cc-9705-34d6f83eda32}</Project>
+      <Name>Library.AppCore</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Library\Library.WebCore\Library.WebCore.csproj">
+      <Project>{1fce7c22-58f2-4326-ac63-c0d78f0ab8ac}</Project>
+      <Name>Library.WebCore</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

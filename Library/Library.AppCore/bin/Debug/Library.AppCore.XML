@@ -1,0 +1,1335 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Library.AppCore</name>
+    </assembly>
+    <members>
+        <member name="T:Library.AppCore.Company">
+            <summary>
+             Thông tin công ty
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.CompanyID">
+            <summary>
+            Mã công ty
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.CompanyName">
+            <summary>
+            Tên công ty
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.Description">
+            <summary>
+            Mô tả
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.Address">
+            <summary>
+            Địa chỉ(giao dịch)
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.TaxAddress">
+            <summary>
+            Địa chỉ khai báo thuế
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.Phone">
+            <summary>
+            Số điện thoại
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.Fax">
+            <summary>
+            Số Fax
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.Email">
+            <summary>
+            Địa chỉ Email
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.Website">
+            <summary>
+            Địa chỉ website
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.TaxID">
+            <summary>
+            Mã số thuế
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.InvoiceBankAccountNumber">
+            <summary>
+            Số tài khoản in trên hóa đơn
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.InvoiceBankName">
+            <summary>
+            Ngân hàng in trên hóa đơn
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.GeneralDirector">
+            <summary>
+            Tổng giám đốc
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.FinanceDirector">
+            <summary>
+            Giám đốc tài chính
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.ChiefAccountant">
+            <summary>
+            Kế toán trưởng
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.Cashier">
+            <summary>
+            Thủ quỷ
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.GeneralDirectorUserName">
+            <summary>
+            Tổng giám đốc
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.FinanceDirectorUserName">
+            <summary>
+            Giám đốc tài chính
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Company.ChiefAccountantUserName">
+            <summary>
+            Kế toán trưởng
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.ConvertData.DataReader2DataSet(System.Data.IDataReader)">
+            <summary>
+            Chuyển kiểu dữ liệu từ DataReader sang DataSet
+            </summary>
+            <param name="drReader">Đối tượng được chuyển</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.ConvertData.Adapter2DataSet(System.Data.IDataAdapter)">
+            <summary>
+            Convert from DataAdapter to DataSet
+            </summary>
+            <param name="daSource"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.ConvertData.Adapter2DataTable(System.Data.IDataAdapter)">
+            <summary>
+            Convert from DataAdapter to DataTable
+            </summary>
+            <param name="daSource"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.GridControl.FormatGridcontrol.AddFormSearch(DevExpress.XtraGrid.Views.Grid.GridView)">
+            <summary>
+            Tìm kiếm nhanh
+            </summary>
+            <param name="view">GridView</param>
+        </member>
+        <member name="T:Library.AppCore.CustomControls.GridControl.frmQuickSearch">
+            <summary>
+            frmQuickSearch
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.CustomControls.GridControl.frmQuickSearch.Keyword">
+            <summary>
+            Keyword
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.CustomControls.GridControl.frmQuickSearch.IsSearch">
+            <summary>
+            IsSearch
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.GridControl.frmQuickSearch.#ctor">
+            <summary>
+            constructor
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.GridControl.frmQuickSearch.#ctor(System.String)">
+            <summary>
+            override constructor
+            </summary>
+        </member>
+        <member name="F:Library.AppCore.CustomControls.GridControl.frmQuickSearch.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.GridControl.frmQuickSearch.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.GridControl.frmQuickSearch.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.CustomControls.ListBox.OrderList.ValueMemberList">
+            <summary>
+            Danh sách Giá trị được Order
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.ListBox.OrderList.#ctor">
+            <summary>
+            Hàm khơi tạo
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.ListBox.OrderList.InitOrderList(System.Data.DataTable,System.String,System.String,System.String,System.Object)">
+            <summary>
+            Khởi tạo dữ liệu
+            </summary>
+            <param name="dtbDataSource">Bảng dữ liệu</param>
+            <param name="strValueMemberField">tên cột ID</param>
+            <param name="strDisplayMemberField">Tên cột Tên</param>
+            <param name="strOrderIndexField">Tên cột Index</param>
+            <param name="objSelectedValue">Giá trị focus</param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.ListBox.OrderList.ClearOrderList">
+            <summary>
+            Xóa dữ liệu
+            Refesh đối với trường hợp thêm mới
+            </summary>
+        </member>
+        <member name="F:Library.AppCore.CustomControls.ListBox.OrderList.components">
+            <summary> 
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.ListBox.OrderList.Dispose(System.Boolean)">
+            <summary> 
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.ListBox.OrderList.InitializeComponent">
+            <summary> 
+            Required method for Designer support - do not modify 
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.Message.frmQuestionMessage.Show(System.Windows.Forms.IWin32Window,System.String)">
+            <summary>
+            Hiển thị thông báo lỗi
+            </summary>
+            <param name="owner">Form quản lý</param>
+            <param name="strMessage">Thông báo</param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.Message.frmQuestionMessage.Show(System.Windows.Forms.IWin32Window,System.String,System.Boolean)">
+            <summary>
+            Hiển thị thông báo lỗi
+            </summary>
+            <param name="owner"></param>
+            <param name="strMessage"></param>
+            <param name="bolIsAutoClose">Tự động đóng form hay không?</param>
+        </member>
+        <member name="F:Library.AppCore.CustomControls.Message.frmQuestionMessage.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.Message.frmQuestionMessage.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.Message.frmQuestionMessage.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.Message.frmWarningMessage.Show(System.Windows.Forms.IWin32Window,System.String)">
+            <summary>
+            Hiển thị thông báo lỗi
+            </summary>
+            <param name="owner">Form quản lý</param>
+            <param name="strMessage">Thông báo</param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.Message.frmWarningMessage.Show(System.Windows.Forms.IWin32Window,System.String,System.Boolean)">
+            <summary>
+            Hiển thị thông báo lỗi
+            </summary>
+            <param name="owner"></param>
+            <param name="strMessage"></param>
+            <param name="bolIsAutoClose">Tự động đóng form hay không?</param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.Message.frmWarningMessage.Show(System.Windows.Forms.IWin32Window,System.String,System.String)">
+            <summary>
+            Hiển thị thông báo lỗi
+            </summary>
+            <param name="owner">Form quản lý</param>
+            <param name="strMessage">Thông báo</param>
+            <param name="strMessageDetail">Chi tiết thông báo</param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.Message.frmWarningMessage.Show(System.Windows.Forms.IWin32Window,System.String,System.String,System.Boolean)">
+            <summary>
+            Hiển thị thông báo lỗi
+            </summary>
+            <param name="owner"></param>
+            <param name="strMessage"></param>
+            <param name="strMessageDetail"></param>
+            <param name="bolIsAutoClose">Tự động đóng form hay không?</param>
+        </member>
+        <member name="F:Library.AppCore.CustomControls.Message.frmWarningMessage.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.Message.frmWarningMessage.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.Message.frmWarningMessage.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:Library.AppCore.CustomControls.Product.frmProductQuickSearch.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.Product.frmProductQuickSearch.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.Product.frmProductQuickSearch.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.CustomControls.User.ctrlDepartmentTree.MyContextMenu">
+            <summary>
+            Menu popup của đối tượng
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.User.ctrlDepartmentTree.IsChildDepartment(System.Int32,System.Int32)">
+            <summary>
+            Kiểm tra phòng ban có mã intDepartmentID có là con của phòng ban có mã là intParentID hay không
+            </summary>
+            <param name="intParentID">Mã phòng ban cha</param>
+            <param name="intDepartmentID">Mã phòng ban con</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.User.ctrlDepartmentTree.IsHasChild(System.Int32)">
+            <summary>
+            Kiểm tra phòng ban có mã là intDepartmentID có có phòng ban con hay không
+            </summary>
+            <param name="intDepartmentID">Mã phòng ban truyền vào</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.User.ctrlDepartmentTree.CreateTreeDepartment(System.Windows.Forms.TreeNode,System.Int32)">
+            <summary>
+            Tạo cây phòng ban
+            </summary>
+            <param name="objParentNode"></param>
+            <param name="intParentID"></param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.User.ctrlDepartmentTree.CreateTreeUser(System.Windows.Forms.TreeNode,System.Int32)">
+            <summary>
+            Tạo cây người dùng
+            </summary>
+            <param name="objParentNode"></param>
+            <param name="intDepartmentID"></param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.User.ctrlDepartmentTree.QuickSearchUser(System.String,System.Int32,System.Windows.Forms.TreeNodeCollection)">
+            <summary>
+            Tìm kiếm người dùng trên cây (theo chuỗi tìm)
+            </summary>
+            <param name="strKeyword">Chuỗi tìm</param>
+            <param name="intSearchType">Kiểu tìm (1: Search theo UserName; 2: Search theo FullName)</param>
+            <param name="objBeginNode">Node bắt đầu tìm</param>
+            <returns></returns>
+        </member>
+        <member name="F:Library.AppCore.CustomControls.User.ctrlDepartmentTree.components">
+            <summary> 
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.User.ctrlDepartmentTree.Dispose(System.Boolean)">
+            <summary> 
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.User.ctrlDepartmentTree.InitializeComponent">
+            <summary> 
+            Required method for Designer support - do not modify 
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:Library.AppCore.CustomControls.User.frmUserQuickSearch.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.User.frmUserQuickSearch.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:Library.AppCore.CustomControls.User.frmUserQuickSearch.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="T:Library.AppCore.Forms.frmLoading">
+            <summary>
+            Nguyễn Linh Tuấn
+            </summary>
+        </member>
+        <member name="F:Library.AppCore.Forms.frmLoading.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.Forms.frmLoading.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:Library.AppCore.Forms.frmLoading.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="T:Library.AppCore.Forms.frmWaitDialog">
+            <summary>
+            Nguyễn Linh Tuấn
+            </summary>
+        </member>
+        <member name="F:Library.AppCore.Forms.frmWaitDialog.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.Forms.frmWaitDialog.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:Library.AppCore.Forms.frmWaitDialog.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.DataMap.BuildDataMap(System.Data.DataTable)">
+            <summary>
+            Ánh xạ vào các field trong lưới dữ liệu, tạo thành combobox
+            </summary>
+            <param name="dtbData"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.DataMap.BuildDataMap(System.Data.DataTable,System.String,System.String)">
+            <summary>
+            Ánh xạ vào các field trong lưới dữ liệu, tạo thành combobox
+            </summary>
+            <param name="dtbData"></param>
+            <param name="strKeyColumn"></param>
+            <param name="strValueColumn"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.DataMap.BuildDataMap(System.String[],System.Boolean)">
+            <summary>
+            Ánh xạ vào các field trong lưới dữ liệu, tạo thành combobox
+            </summary>
+            <param name="arrData">Mảng chứa dữ liệu</param>        
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.DataMap.BuildDataMap(System.String[])">
+            <summary>
+            Ánh xạ vào các field trong lưới dữ liệu, tạo thành combobox
+            </summary>
+            <param name="arrData">Mảng chứa dữ liệu</param>        
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.DataTableClass.Select(System.Data.DataTable,System.String)">
+            <summary>
+            Truy vấn dữ liệu từ 1 DataTable
+            </summary>
+            <param name="dtbSource"></param>
+            <param name="filterExpression"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.DataTableClass.Select(System.Data.DataTable,System.String,System.String)">
+            <summary>
+            Truy vấn dữ liệu từ 1 DataTable
+            </summary>
+            <param name="dtbSource"></param>
+            <param name="filterExpression"></param>
+            <param name="sort"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.DataTableClass.Select(System.Data.DataTable,System.String,System.String,System.Int32)">
+            <summary>
+            Truy vấn dữ liệu từ 1 DataTable
+            </summary>
+            <param name="dtbSource"></param>
+            <param name="filterExpression"></param>
+            <param name="strSort"></param>
+            <param name="intTopNumRow">Số dòng lấy Top</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.DataTableClass.Select(System.Data.DataTable,System.String,System.String,System.String)">
+            <summary>
+            Truy vấn dữ liệu từ 1 DataTable
+            </summary>
+            <param name="dtbSource"></param>
+            <param name="filterExpression"></param>
+            <param name="strSort"></param>
+            <param name="strColumnUnique"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.DataTableClass.Select(System.Data.DataTable,System.String,System.Int32)">
+            <summary>
+            Truy vấn dữ liệu từ 1 DataTable
+            </summary>
+            <param name="dtbSource"></param>
+            <param name="filterExpression"></param>
+            <param name="intTopRowNum">Số dòng lấy Top</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.DataTableClass.DataTableGroupBy(System.String,System.String,System.Data.DataTable)">
+            <summary>
+            Nhóm cột và tính tổng(hoặc không tính tổng)
+            </summary>
+            <param name="strGroupByColumn">danh sách cột cần nhóm cách nhau bằng dấu phẩy</param>
+            <param name="strAggregateColumn">Cột cần sum nếu ko thì để string.Empty</param>
+            <param name="dtbSourceTable">Dữ liệu cần nhóm</param>
+            <returns>datatable đã nhóm</returns>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.Encrypt(System.String,System.String)">
+            <summary>
+            Hàm mã hóa dữ liệu 
+            </summary>
+            <param name="strText">chuỗi cần mã hóa</param>
+            <param name="strEncrKey">chuỗi khóa mã hóa</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.Decrypt(System.String,System.String)">
+            <summary>
+            Hàm giải mã dữ liệu 
+            </summary>
+            <param name="strText">chuỗi dữ liệu cần giải mã</param>
+            <param name="strEncrKey">Khóa mã hóa</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.Encrypt(System.String,System.String,System.String)">
+            <summary>
+            Mã hóa 1 file
+            </summary>
+            <param name="fileIn">Đường dẫn File cần mã hóa</param>
+            <param name="fileOut">Đường dẫn lưu File đã mã hóa</param>
+            <param name="Password"></param>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.Decrypt(System.String,System.String,System.String)">
+            <summary>
+            Giải mã 1 file
+            </summary>
+            <param name="fileIn">Đường dẫn File cần giải mã</param>
+            <param name="fileOut">Đường dẫn lưu File đã giải mã</param>
+            <param name="Password"></param>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.EncryptTextToFileRijinDael(System.String,System.String,System.String)">
+            <summary>
+            Mã hóa chuỗi dữ liệu sau đó lưu vào file
+            </summary>
+            <param name="Data"></param>
+            <param name="FileName"></param>
+            <param name="Password"></param>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.DecryptTextFromFileRijinDael(System.String,System.String)">
+            <summary>
+            Giải mã dữ liệu từ 1 file và trả về chuỗi đã giải mã
+            </summary>
+            <param name="FileName"></param>
+            <param name="Password"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.EncryptRijinDael(System.Byte[],System.Byte[],System.Byte[])">
+            <summary>
+            Mã hóa trên byte[]
+            </summary>
+            <param name="clearData"></param>
+            <param name="Key"></param>
+            <param name="IV"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.EncryptRijinDael(System.String,System.String)">
+            <summary>
+            Mã hóa trên string
+            </summary>
+            <param name="clearText"></param>
+            <param name="Password"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.EncryptRijinDael(System.String,System.String,System.String)">
+            <summary>
+            Mã hóa trên file
+            </summary>
+            <param name="fileIn"></param>
+            <param name="fileOut"></param>
+            <param name="Password"></param>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.DecryptRijinDael(System.Byte[],System.Byte[],System.Byte[])">
+            <summary>
+            Giải mã trên byte[]
+            </summary>
+            <param name="cipherData"></param>
+            <param name="Key"></param>
+            <param name="IV"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.DecryptRijinDael(System.String,System.String)">
+            <summary>
+            Giải mã trên string
+            </summary>
+            <param name="cipherText"></param>
+            <param name="Password"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.DecryptRijinDael(System.String,System.String,System.String)">
+            <summary>
+            Giải mã trên file
+            </summary>
+            <param name="fileIn"></param>
+            <param name="fileOut"></param>
+            <param name="Password"></param>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.HashingMD5(System.String)">
+            <summary>
+            Băm MD5
+            </summary>
+            <param name="strSource"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.HashingSHA512(System.String)">
+            <summary>
+            Băm SHA512
+            </summary>
+            <param name="strSource"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.ChangeMD5(System.String)">
+            <summary>
+            mã hóa chuỗi strSource sang MD5
+            </summary>
+            <param name="strSource">chuoi duoc ma hoa</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.EncryptDecrypt.AesDecryptString(System.String,System.String)">
+            <summary>
+            Decrypts a BASE64 encoded string of encrypted data, returns a plain string
+            </summary>
+            <param name="strSource">an Aes encrypted AND base64 encoded string</param>
+            <param name="strPassword">The passphrase.</param>
+            <returns>returns a plain string</returns>
+            
+        </member>
+        <member name="M:Library.AppCore.FTP.FileAttachment.AddAttachment">
+            <summary>
+            Thêm tập tin đính kèm
+            
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.FTP.FileAttachment.CreateFTPFolder(System.String)">
+            <summary>
+            Tạo 1 thư mục trên FTP
+            </summary>
+            <param name="strPath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.FTP.FileAttachment.CreateFTPFolders(System.String)">
+            <summary>
+            Tạo 1 thư mục trên FTP (Tạo thư mục cha nếu thư mục cha không tồn tại)
+            </summary>
+            <param name="strPath"></param>
+            <returns></returns>
+        </member>
+        <member name="F:Library.AppCore.FTP.FTP.server">
+            <summary>
+            IP address or hostname to connect to
+            </summary>
+        </member>
+        <member name="F:Library.AppCore.FTP.FTP.user">
+            <summary>
+            Username to login as
+            </summary>
+        </member>
+        <member name="F:Library.AppCore.FTP.FTP.pass">
+            <summary>
+            Password for account
+            </summary>
+        </member>
+        <member name="F:Library.AppCore.FTP.FTP.port">
+            <summary>
+            Port number the FTP server is listening on
+            </summary>
+        </member>
+        <member name="F:Library.AppCore.FTP.FTP.timeout">
+            <summary>
+            The timeout (miliseconds) for waiting on data to arrive
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.#ctor">
+            <summary>
+            Constructor
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.#ctor(System.String,System.String,System.String)">
+            <summary>
+            Constructor
+            </summary>
+            <param name="server">Server to connect to</param>
+            <param name="user">Account to login as</param>
+            <param name="pass">Account password</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.#ctor(System.String,System.Int32,System.String,System.String)">
+            <summary>
+            Constructor
+            </summary>
+            <param name="server">Server to connect to</param>
+            <param name="port">Port server is listening on</param>
+            <param name="user">Account to login as</param>
+            <param name="pass">Account password</param>
+        </member>
+        <member name="P:Library.AppCore.FTP.FTP.IsConnected">
+            <summary>
+            Connection status to the server
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.FTP.FTP.MessagesAvailable">
+            <summary>
+            Returns true if the message buffer has data in it
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.FTP.FTP.Messages">
+            <summary>
+            Server messages if any, buffer is cleared after you access this property
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.FTP.FTP.ResponseString">
+            <summary>
+            The response string from the last issued command
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.FTP.FTP.BytesTotal">
+            <summary>
+            The total number of bytes sent/recieved in a transfer
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.FTP.FTP.FileSize">
+            <summary>
+            The size of the file being downloaded/uploaded (Can possibly be 0 if no size is available)
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.FTP.FTP.PassiveMode">
+            <summary>
+            True:  Passive mode [default]
+            False: Active Mode
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.Disconnect">
+            <summary>
+            Closes all connections to the ftp server
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.Connect(System.String,System.Int32,System.String,System.String)">
+            <summary>
+            Connect to a ftp server
+            </summary>
+            <param name="server">IP or hostname of the server to connect to</param>
+            <param name="port">Port number the server is listening on</param>
+            <param name="user">Account name to login as</param>
+            <param name="pass">Password for the account specified</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.Connect(System.String,System.String,System.String)">
+            <summary>
+            Connect to a ftp server
+            </summary>
+            <param name="server">IP or hostname of the server to connect to</param>
+            <param name="user">Account name to login as</param>
+            <param name="pass">Password for the account specified</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.Connect">
+            <summary>
+            Connect to an ftp server
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.List">
+            <summary>
+            Retrieves a list of files from the ftp server
+            </summary>
+            <returns>An ArrayList of files</returns>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.ListFiles">
+            <summary>
+            Gets a file list only
+            </summary>
+            <returns>ArrayList of files only</returns>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.ListDirectories">
+            <summary>
+            Gets a directory list only
+            </summary>
+            <returns>ArrayList of directories only</returns>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.GetFileDateRaw(System.String)">
+            <summary>
+            Returns the 'Raw' DateInformation in ftp format. (YYYYMMDDhhmmss). Use GetFileDate to return a DateTime object as a better option.
+            </summary>
+            <param name="fileName">Remote FileName to Query</param>
+            <returns>Returns the 'Raw' DateInformation in ftp format</returns>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.GetFileDate(System.String)">
+            <summary>
+            GetFileDate will query the ftp server for the date of the remote file.
+            </summary>
+            <param name="fileName">Remote FileName to Query</param>
+            <returns>DateTime of the Input FileName</returns>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.GetWorkingDirectory">
+            <summary>
+            Get the working directory on the ftp server
+            </summary>
+            <returns>The working directory</returns>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.GetFilesInFolder(System.String)">
+            <summary>
+            Get the working directory on the ftp server
+            </summary>
+            <returns>The working directory</returns>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.ChangeDir(System.String)">
+            <summary>
+            Change to another directory on the ftp server
+            </summary>
+            <param name="path">Directory to change to</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.MakeDir(System.String)">
+            <summary>
+            Create a directory on the ftp server
+            </summary>
+            <param name="dir">Directory to create</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.RemoveDir(System.String)">
+            <summary>
+            Remove a directory from the ftp server
+            </summary>
+            <param name="dir">Name of directory to remove</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.RemoveFile(System.String)">
+            <summary>
+            Remove a file from the ftp server
+            </summary>
+            <param name="filename">Name of the file to delete</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.RenameFile(System.String,System.String)">
+            <summary>
+            Rename a file on the ftp server
+            </summary>
+            <param name="oldfilename">Old file name</param>
+            <param name="newfilename">New file name</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.GetFileSize(System.String)">
+            <summary>
+            Get the size of a file (Provided the ftp server supports it)
+            </summary>
+            <param name="filename">Name of file</param>
+            <returns>The size of the file specified by filename</returns>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.OpenUpload(System.String)">
+            <summary>
+            Open an upload with no resume if it already exists
+            </summary>
+            <param name="filename">File to upload</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.OpenUpload(System.String,System.String)">
+            <summary>
+            Open an upload with no resume if it already exists
+            </summary>
+            <param name="filename">Local file to upload (Can include path to file)</param>
+            <param name="remotefilename">Filename to store file as on ftp server</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.OpenUpload(System.String,System.Boolean)">
+            <summary>
+            Open an upload with resume support
+            </summary>
+            <param name="filename">Local file to upload (Can include path to file)</param>
+            <param name="resume">Attempt resume if exists</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.OpenUpload(System.String,System.String,System.Boolean)">
+            <summary>
+            Open an upload with resume support
+            </summary>
+            <param name="filename">Local file to upload (Can include path to file)</param>
+            <param name="remote_filename">Filename to store file as on ftp server</param>
+            <param name="resume">Attempt resume if exists</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.OpenDownload(System.String)">
+            <summary>
+            Download a file with no resume
+            </summary>
+            <param name="filename">Remote file name</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.OpenDownload(System.String,System.Boolean)">
+            <summary>
+            Download a file with optional resume
+            </summary>
+            <param name="filename">Remote file name</param>
+            <param name="resume">Attempt resume if file exists</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.OpenDownload(System.String,System.String)">
+            <summary>
+            Download a file with no attempt to resume
+            </summary>
+            <param name="filename">Remote filename</param>
+            <param name="localfilename">Local filename (Can include path to file)</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.OpenDownload(System.String,System.String,System.Boolean)">
+            <summary>
+            Open a file for download
+            </summary>
+            <param name="remote_filename">The name of the file on the FTP server</param>
+            <param name="local_filename">The name of the file to save as (Can include path to file)</param>
+            <param name="resume">Attempt resume if file exists</param>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.DoUpload">
+            <summary>
+            Upload the file, to be used in a loop until file is completely uploaded
+            </summary>
+            <returns>Bytes sent</returns>
+        </member>
+        <member name="M:Library.AppCore.FTP.FTP.DoDownload">
+            <summary>
+            Download a file, to be used in a loop until the file is completely downloaded
+            </summary>
+            <returns>Number of bytes recieved</returns>
+        </member>
+        <member name="T:Library.AppCore.Globals">
+            <summary>
+            Summary description for Globals.
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.Globals.CheckString(System.String)">
+            <summary>
+            kiểm tra chuỗi nhập vào chỉ bao gồm ký tự chữ cái tiếng anh hoặc là số
+            </summary>
+            <param name="strCheck">chuỗi dữ liệu cần kiểm tra</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.CheckString(System.String,System.String)">
+            <summary>
+            kiểm tra chuỗi nhập vào chỉ bao gồm ký tự chữ cái tiếng anh hoặc là số
+            </summary>
+            <param name="strCheck">chuỗi dữ liệu cần kiểm tra</param>
+            <param name="strRegex">chuỗi regex để so sánh</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.GetBoardSerial">
+            <summary>
+            lấy thông số của main hệ thống. Dùng cho việc mã hóa và giải mã
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.CheckIsNumber(System.String)">
+            <summary>
+            Kiểm tra có phải là số
+            </summary>
+            <param name="strNumber">chuỗi được kiểm tra</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.CheckIsPhoneNumber(System.String)">
+            <summary>
+            Kiểm tra số điện thoại đúng định dạng không?
+            </summary>
+            <param name="strNumber"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.CheckIsEmail(System.String)">
+            <summary>
+            Kiểm tra chuỗi có phải là email
+            </summary>
+            <param name="strNumber">chuỗi được kiểm tra</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.DataTableSelect(System.Data.DataTable,System.String)">
+            <summary>
+            Truy vấn dữ liệu từ 1 DataTable
+            </summary>
+            <param name="dtbSource"></param>
+            <param name="filterExpression"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.DataTableSelect(System.Data.DataTable,System.String,System.String)">
+            <summary>
+            Truy vấn dữ liệu từ 1 DataTable
+            </summary>
+            <param name="dtbSource"></param>
+            <param name="filterExpression"></param>
+            <param name="sort"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.DataTableSelect(System.Data.DataTable,System.String,System.String,System.Int32)">
+            <summary>
+            Truy vấn dữ liệu từ 1 DataTable
+            </summary>
+            <param name="dtbSource"></param>
+            <param name="filterExpression"></param>
+            <param name="strSort"></param>
+            <param name="intTopNumRow">Số dòng lấy Top</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.DataTableSelect(System.Data.DataTable,System.String,System.String,System.String)">
+            <summary>
+            Truy vấn dữ liệu từ 1 DataTable
+            </summary>
+            <param name="dtbSource"></param>
+            <param name="filterExpression"></param>
+            <param name="strSort"></param>
+            <param name="strColumnUnique"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.DataTableSelect(System.Data.DataTable,System.String,System.Int32)">
+            <summary>
+            Truy vấn dữ liệu từ 1 DataTable
+            </summary>
+            <param name="dtbSource"></param>
+            <param name="filterExpression"></param>
+            <param name="intTopRowNum">Số dòng lấy Top</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.FilterSQLParamater(System.String)">
+            <summary>
+            Hàm thực hiện lọc mã độc trong tham số SQL
+            </summary>
+            <param name="strParam">Chuỗi cần lọc</param>
+            <returns>Chuỗi sau khi lọc</returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.ConvertISOToUnicode(System.String)">
+            <summary>
+            Hàm chuyển chuỗi định dạng ISO (&#7843;, ã &#7841;, ...) thành chuỗi Unicode
+            </summary>
+            <param name="strSource">Chuỗi cần lọc</param>
+            <returns>Chuỗi mới đã lọc</returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.FilterVietkey(System.String)">
+            <summary>
+            Hàm bỏ dấu tiếng việt của chuỗi định dạng Unicode 
+            </summary>
+            <param name="strSource">Chuỗi cần lọc</param>
+            <returns>Chuỗi mới đã lọc</returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.CompareDate(System.DateTime,System.DateTime)">
+            <summary>
+            So sánh thời gian
+            Trả về: -1: Ngày 1 nhỏ hơn ngày 2; 0: Ngày 1 bằng ngày 2; 1: Ngày 1 lớn hơn ngày 2
+            </summary>
+            <param name="dtDate1">Ngày 1</param>
+            <param name="dtDate2">Ngày 2</param>
+            <returns>-1: Ngày 1 nhỏ hơn ngày 2; 0: Ngày 1 bằng ngày 2; 1: Ngày 1 lớn hơn ngày 2</returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.DateDiff(System.DateTime,System.DateTime,Library.AppCore.Globals.DateDiffType)">
+            <summary>
+            Lấy ngày ngày 1 trừ ngày 2
+            </summary>
+            <param name="dtDate1">Ngày 1</param>
+            <param name="dtDate2">Ngày 2</param>
+            <param name="enType">Loại </param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.RandomNumber(System.Int32)">
+            <summary>
+            Tạo số ngẫu nhiên từ 0 đến intMax
+            </summary>        
+            <param name="intMax">Số lớn nhất</param>
+            <returns>Giá trị ngẫu nhiên</returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.RandomNumber(System.Int32,System.Int32)">
+            <summary>
+            Tạo số ngẫu nhiên từ intMin đến intMax
+            </summary>
+            <param name="intMin">Số nhỏ nhất</param>
+            <param name="intMax">Số lớn nhất</param>
+            <returns>Giá trị ngẫu nhiên</returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.IsNull(System.Object,System.Object)">
+            <summary>
+            Hàm trả về giá trị objValue nếu objValue khác null nghược lại trả về giá trị objOtherValue
+            </summary>
+            <param name="objValue"></param>
+            <param name="objOtherValue"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Globals.ConvertVN(System.String)">
+            <summary>
+            Nhận dạng loại CSDL từ chuỗi kết nối
+            </summary>
+            <param name="strConnect"></param>
+            <returns></returns>
+        </member>
+        <member name="P:Library.AppCore.Globals.PhoneNumberPrefixList">
+            <summary>
+            Danh sách tiền tố số điện thoại di động
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.LoadControls.MessageBoxObject.ShowWarningMessage(System.Windows.Forms.IWin32Window,System.String,System.String)">
+            <summary>
+            Hiển thị cảnh báo
+            </summary>
+            <param name="owner">Form chủ</param>
+            <param name="strMessage">Thông báo</param>
+            <param name="strMessageDetail">Chi tiết lỗi</param>
+        </member>
+        <member name="M:Library.AppCore.Other.CheckObject.CheckIMEI(System.String)">
+            <summary>
+            Kiểm tra chuỗi IMEI có đúng định dạng hay không
+            </summary>
+            <param name="strIMEI"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Other.CheckObject.CheckIMEI(System.String,System.String)">
+            <summary>
+            Kiểm tra chuỗi IMEI có đúng định dạng hay không
+            </summary>
+            <param name="strIMEI"></param>
+            <param name="strPattern"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Other.CheckObject.CheckTaxCode(System.String)">
+            <summary>
+            Kiểm tra mã số thuế có hợp lệ không
+            </summary>
+            <param name="strTax"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Other.CheckObject.CheckIsNumber(System.String)">
+            <summary>
+            Kiểm tra có phải là số
+            </summary>
+            <param name="strNumber">chuỗi được kiểm tra</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Other.CheckObject.CheckPhoneNumber(System.String)">
+            <summary>
+            Kiểm tra số điện thoại
+            </summary>
+            <param name="strPhoneNumber">Số điện thoại</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Other.CheckObject.CheckPhoneNumber(System.String,System.Boolean)">
+            <summary>
+            Kiểm tra số điện thoại
+            </summary>
+            <param name="strPhoneNumber">Số điện thoại</param>
+            <param name="bolIsAllowNull">Cho phép null hay không?</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Other.CheckObject.CheckPhoneNumber(System.String,System.Boolean,System.String@)">
+            <summary>
+            Kiểm tra số điện thoại
+            </summary>
+            <param name="strPhoneNumber">Số điện thoại</param>
+            <param name="bolIsAllowNull">Cho phép null hay không?</param>
+            <param name="strPhoneNumberCorrect">Số điện thoại đúng (trả về)</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Other.CheckObject.ConvertPhoneNumber(System.String)">
+            <summary>
+            Định dạng số điện thoại theo dạng chuẩn 0901234567
+            </summary>
+            <param name="strPhoneNumber">0901-234-567</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Other.CheckObject.CheckPhoneNumber(System.String,System.Boolean,System.String@,System.Boolean)">
+            <summary>
+            Kiểm tra số điện thoại
+            </summary>
+            <param name="strPhoneNumber">Số điện thoại</param>
+            <param name="bolIsAllowNull">Cho phép null hay không?</param>
+            <param name="strPhoneNumberCorrect">Số điện thoại đúng (trả về)</param>
+            <param name="bolIsAllowLandLine">Là số điện thoại cố định hay không</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Other.CheckObject.CheckPersonalID(System.String)">
+            <summary>
+            Kiểm tra số CMND
+            </summary>
+            <param name="strPersonalID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Other.CheckObject.CheckPersonalID(System.String,System.Boolean)">
+            <summary>
+            Kiểm tra số CMND
+            </summary>
+            <param name="strPersonalID"></param>
+            <param name="bolIsAllowNull">Cho phép null hay không?</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Other.CheckObject.CheckSpecialCharacter(System.String)">
+            <summary>
+            Kiểm tra tồn tại ký tự đặc biệt hay không?
+            </summary>
+            <param name="strString"></param>
+            <returns>true: Có; false: Không</returns>
+        </member>
+        <member name="M:Library.AppCore.Other.CheckObject.CheckIMEIStandard(System.String)">
+            <summary>
+            Kiểm tra IMEI đúng định dạng chuẩn (15 ký tự số, đúng check sum)
+            </summary>
+            <param name="strIMEI"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Other.ConvertObject.UpperCaseWord(System.String)">
+            <summary>
+            Định dạng text
+            </summary>
+            <param name="strText">nguyễn văn a</param>
+            <returns>Nguyễn Văn A</returns>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Library.AppCore.Other.ConvertObject.ConvertTagFormToHashtable(System.String)" -->
+        <!-- Badly formed XML comment ignored for member "M:Library.AppCore.Other.ConvertObject.ConvertIDListBracesToParentheses(System.String)" -->
+        <member name="M:Library.AppCore.Other.ConvertObject.ConvertTableToIDListParentheses(System.Data.DataTable,System.String)">
+            <summary>
+            Chuyển đổi ID của Table về dạng (,)
+            </summary>
+            <param name="dtbSource">Dữ liệu</param>
+            <param name="strColumnName">Tên cột</param>
+            <returns></returns>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Library.AppCore.Other.ConvertObject.ConvertTableToIDListBraces(System.Data.DataTable,System.String)" -->
+        <member name="M:Library.AppCore.Other.ConvertObject.ConvertTextToBarcode(System.String)">
+            <summary>
+            Chuyển text sang định dạng barcode (Lấy chuỗi text đầu tiên tìm thấy, được nhận biết bởi khoảng trắng)
+            </summary>
+            <param name="strText">Chuỗi cần chuyển</param>
+            <returns></returns>
+        </member>
+        <member name="M:Library.AppCore.Other.GridDevExportToExcel.ExportToExcel(System.Windows.Forms.Form,System.Data.DataTable)">
+            <summary>
+            Xuất dữ liệu vào tập tin excel
+            </summary>
+            <param name="owner">Form</param>
+            <param name="dtbData">Dữ liệu cần xuất</param>
+        </member>
+        <member name="M:Library.AppCore.ProgramCache.InsertCache(System.String,System.Object)">
+            <summary>
+            Insert a value to Cache
+            </summary>
+            <param name="strCacheKey">Cache Key</param>
+            <param name="objValue">Value</param>
+        </member>
+        <member name="M:Library.AppCore.ProgramCache.GetCache(System.String)">
+            <summary>
+            Get Value from Cache
+            </summary>
+            <param name="strCacheKey">Cache Key</param>
+            <returns>If there is no value then return null else return value</returns>
+        </member>
+        <member name="M:Library.AppCore.ProgramCache.ClearCache(System.String,System.Boolean)">
+            <summary>
+            Xóa tất cả các cache
+            Nếu bolIsSimilar = true
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.ProgramCache.ClearCache(System.String)">
+            <summary>
+            Remove Value from Cache
+            </summary>
+            <param name="strCacheKey"></param>
+        </member>
+        <member name="M:Library.AppCore.ProgramCache.CacheExists(System.String)">
+            <summary>
+            If Cache[strCacheKey] existing
+            </summary>
+            <param name="strCacheKey"></param>
+            <returns>true if Cache[strCacheKey] is exists</returns>
+        </member>
+        <member name="T:Library.AppCore.Properties.Resources">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Properties.Resources.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Properties.Resources.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Properties.Resources.delete_cancel">
+            <summary>
+              Looks up a localized resource of type System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Properties.Resources.images">
+            <summary>
+              Looks up a localized resource of type System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Properties.Resources.search">
+            <summary>
+              Looks up a localized resource of type System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Properties.Resources.spinner">
+            <summary>
+              Looks up a localized resource of type System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Properties.Resources.wait__2_">
+            <summary>
+              Looks up a localized resource of type System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.Properties.Resources.warning">
+            <summary>
+              Looks up a localized resource of type System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="T:Library.AppCore.ResultMessageApp">
+            <summary>
+            Created by  :   Trương Trung Lợi
+            Date        :   07/08/2012
+            Desc        :   Lớp đối tượng kết quả trả về khi thực hiện một hành động gì đó
+            </summary>
+        </member>
+        <member name="P:Library.AppCore.SystemConfig.SalePoint">
+            <summary>
+            Điểm bán hàng (Quầy)
+            </summary>
+        </member>
+        <member name="M:Library.AppCore.SystemInfo.GetBoardSerial">
+            <summary>
+            lấy thông số của main hệ thống. Dùng cho việc mã hóa và giải mã
+            </summary>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,304 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{02195F6D-BE95-45CC-9705-34D6F83EDA32}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Library.AppCore</RootNamespace>
+    <AssemblyName>Library.AppCore</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DocumentationFile>bin\Debug\Library.AppCore.XML</DocumentationFile>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CacheProvider, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\DLL Services\CacheProvider.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Data.v18.1, Version=18.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\_THU VIEN\Devexpress_v18\DevExpress.Data.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Images.v18.1, Version=18.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Office.v18.1.Core, Version=18.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Pdf.v18.1.Core, Version=18.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Printing.v18.1.Core, Version=18.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\_THU VIEN\Devexpress_v18\DevExpress.Printing.v18.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.RichEdit.v18.1.Core, Version=18.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v18.1, Version=18.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\_THU VIEN\Devexpress_v18\DevExpress.Utils.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v18.1, Version=18.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraEditors.v18.1, Version=18.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\_THU VIEN\Devexpress_v18\DevExpress.XtraEditors.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v18.1, Version=18.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\_THU VIEN\Devexpress_v18\DevExpress.XtraGrid.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v18.1, Version=18.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraRichEdit.v18.1, Version=18.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v18.1, Version=18.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\_THU VIEN\Devexpress_v18\DevExpress.XtraTreeList.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DiffieHellman">
+      <HintPath>..\..\..\..\DLL DUI\DiffieHellman.dll</HintPath>
+    </Reference>
+    <Reference Include="DriveInfoEx">
+      <HintPath>..\..\..\..\DLL DUI\DriveInfoEx.dll</HintPath>
+    </Reference>
+    <Reference Include="Library.DataResponse, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\DLL DUI\Library.DataResponse.dll</HintPath>
+    </Reference>
+    <Reference Include="Neurotec">
+      <HintPath>..\..\..\..\DLL DUI\Neurotec.dll</HintPath>
+    </Reference>
+    <Reference Include="Neurotec.Biometrics">
+      <HintPath>..\..\..\..\DLL DUI\Neurotec.Biometrics.dll</HintPath>
+    </Reference>
+    <Reference Include="Neurotec.Biometrics.Gui">
+      <HintPath>..\..\..\..\DLL DUI\Neurotec.Biometrics.Gui.dll</HintPath>
+    </Reference>
+    <Reference Include="Neurotec.Biometrics.Standards">
+      <HintPath>..\..\..\..\DLL DUI\Neurotec.Biometrics.Standards.dll</HintPath>
+    </Reference>
+    <Reference Include="Neurotec.Biometrics.Standards.Gui">
+      <HintPath>..\..\..\..\DLL DUI\Neurotec.Biometrics.Standards.Gui.dll</HintPath>
+    </Reference>
+    <Reference Include="Neurotec.Biometrics.Tools">
+      <HintPath>..\..\..\..\DLL DUI\Neurotec.Biometrics.Tools.dll</HintPath>
+    </Reference>
+    <Reference Include="Neurotec.Devices">
+      <HintPath>..\..\..\..\DLL DUI\Neurotec.Devices.dll</HintPath>
+    </Reference>
+    <Reference Include="Neurotec.Gui">
+      <HintPath>..\..\..\..\DLL DUI\Neurotec.Gui.dll</HintPath>
+    </Reference>
+    <Reference Include="Neurotec.Licensing">
+      <HintPath>..\..\..\..\DLL DUI\Neurotec.Licensing.dll</HintPath>
+    </Reference>
+    <Reference Include="Neurotec.Media">
+      <HintPath>..\..\..\..\DLL DUI\Neurotec.Media.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CheckError.cs" />
+    <Compile Include="Company.cs" />
+    <Compile Include="ConvertData.cs" />
+    <Compile Include="CustomControls\ControlUtils.cs" />
+    <Compile Include="CustomControls\GridControl\BandGridCheckMarksSelection.cs" />
+    <Compile Include="CustomControls\GridControl\GridViewFilterHelper.cs" />
+    <Compile Include="CustomControls\GridControl\FormatGridcontrol.cs" />
+    <Compile Include="CustomControls\GridControl\GridCheckMarksSelection.cs" />
+    <Compile Include="CustomControls\ListBox\OrderList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CustomControls\ListBox\OrderList.designer.cs">
+      <DependentUpon>OrderList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomControls\Message\frmQuestionMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomControls\Message\frmQuestionMessage.designer.cs">
+      <DependentUpon>frmQuestionMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomControls\Product\frmProductQuickSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomControls\Product\frmProductQuickSearch.designer.cs">
+      <DependentUpon>frmProductQuickSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomControls\TreeList\FormatTreeList.cs" />
+    <Compile Include="FileLogger.cs" />
+    <Compile Include="Finger\FingerPrintSDK.cs" />
+    <Compile Include="Forms\frmLoading.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmLoading.designer.cs">
+      <DependentUpon>frmLoading.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomControls\Message\frmWarningMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomControls\Message\frmWarningMessage.designer.cs">
+      <DependentUpon>frmWarningMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomControls\User\ctrlDepartmentTree.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CustomControls\User\ctrlDepartmentTree.designer.cs">
+      <DependentUpon>ctrlDepartmentTree.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomControls\User\frmUserQuickSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomControls\User\frmUserQuickSearch.designer.cs">
+      <DependentUpon>frmUserQuickSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataMap.cs" />
+    <Compile Include="DataTableClass.cs" />
+    <Compile Include="DiskInfo.cs" />
+    <Compile Include="EncryptDecrypt.cs" />
+    <Compile Include="Files.cs" />
+    <Compile Include="Forms\frmWaitDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmWaitDialog.designer.cs">
+      <DependentUpon>frmWaitDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FTP\FileAttachment.cs" />
+    <Compile Include="FTP\FTPLib.cs" />
+    <Compile Include="Globals.cs" />
+    <Compile Include="LoadControls\MessageBoxObject.cs" />
+    <Compile Include="Other\CheckObject.cs" />
+    <Compile Include="Other\ConvertObject.cs" />
+    <Compile Include="CustomControls\GridControl\frmQuickSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomControls\GridControl\frmQuickSearch.designer.cs">
+      <DependentUpon>frmQuickSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Other\GridDevExportToExcel.cs" />
+    <Compile Include="Other\TrackObject.cs" />
+    <Compile Include="ProgramCache.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="ResultMessageApp.cs" />
+    <Compile Include="SystemConfig.cs" />
+    <Compile Include="SystemInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CustomControls\ListBox\OrderList.resx">
+      <DependentUpon>OrderList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomControls\Message\frmQuestionMessage.resx">
+      <DependentUpon>frmQuestionMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomControls\Product\frmProductQuickSearch.resx">
+      <DependentUpon>frmProductQuickSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomControls\Message\frmWarningMessage.resx">
+      <DependentUpon>frmWarningMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomControls\User\ctrlDepartmentTree.resx">
+      <DependentUpon>ctrlDepartmentTree.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomControls\User\frmUserQuickSearch.resx">
+      <DependentUpon>frmUserQuickSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmWaitDialog.resx">
+      <DependentUpon>frmWaitDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomControls\GridControl\frmQuickSearch.resx">
+      <DependentUpon>frmQuickSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\warning.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wait %282%29.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete_cancel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\spinner.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Library.WebCore\Library.WebCore.csproj">
+      <Project>{1fce7c22-58f2-4326-ac63-c0d78f0ab8ac}</Project>
+      <Name>Library.WebCore</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

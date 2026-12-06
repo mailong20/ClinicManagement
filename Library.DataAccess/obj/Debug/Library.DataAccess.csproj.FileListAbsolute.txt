@@ -1,0 +1,27 @@
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library.DataAccess\bin\Debug\Library.DataAccess.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library.DataAccess\bin\Debug\Library.DataAccess.pdb
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library.DataAccess\obj\Debug\Library.DataAccess.csproj.CoreCompileInputs.cache
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library.DataAccess\obj\Debug\Library.DataAccess.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library.DataAccess\obj\Debug\Library.DataAccess.pdb
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library.DataAccess\bin\Debug\Library.DataAccess.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library.DataAccess\bin\Debug\Library.DataAccess.pdb
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library.DataAccess\obj\Debug\Library.DataAccess.csproj.AssemblyReference.cache
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library.DataAccess\obj\Debug\Library.DataAccess.csproj.CoreCompileInputs.cache
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library.DataAccess\obj\Debug\Library.DataAccess.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library.DataAccess\obj\Debug\Library.DataAccess.pdb
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library.DataAccess\bin\Debug\Library.DataAccess.dll
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library.DataAccess\bin\Debug\Library.DataAccess.pdb
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library.DataAccess\obj\Debug\Library.DataAccess.csproj.AssemblyReference.cache
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library.DataAccess\obj\Debug\Library.DataAccess.csproj.CoreCompileInputs.cache
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library.DataAccess\obj\Debug\Library.DataAccess.dll
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library.DataAccess\obj\Debug\Library.DataAccess.pdb
+D:\D\SharedData\bac tien\ClinicManagement\Library.DataAccess\bin\Debug\Library.DataAccess.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library.DataAccess\bin\Debug\Library.DataAccess.pdb
+D:\D\SharedData\bac tien\ClinicManagement\Library.DataAccess\obj\Debug\Library.DataAccess.csproj.CoreCompileInputs.cache
+D:\D\SharedData\bac tien\ClinicManagement\Library.DataAccess\obj\Debug\Library.DataAccess.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library.DataAccess\obj\Debug\Library.DataAccess.pdb
+D:\ClinicManagement\Library.DataAccess\bin\Debug\Library.DataAccess.dll
+D:\ClinicManagement\Library.DataAccess\bin\Debug\Library.DataAccess.pdb
+D:\ClinicManagement\Library.DataAccess\obj\Debug\Library.DataAccess.csproj.CoreCompileInputs.cache
+D:\ClinicManagement\Library.DataAccess\obj\Debug\Library.DataAccess.dll
+D:\ClinicManagement\Library.DataAccess\obj\Debug\Library.DataAccess.pdb

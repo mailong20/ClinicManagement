@@ -1,0 +1,595 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="PhanMemBanHang_DTT" Class="dcQLDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=103.113.83.50;Initial Catalog=PhanMemBanHang_DTT;Persist Security Info=True;User ID=sa" SettingsObjectName="ClinicManagement.DUI.Properties.Settings" SettingsPropertyName="PhanMemBanHang_DTTConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.tbBaoGia" Member="tbBaoGias">
+    <Type Name="tbBaoGia">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="idNhanVien" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idKhachHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoPhieu" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="ChietKhau" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="VAT" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="tbBaoGia_tbChiTietBaoGia" Member="tbChiTietBaoGias" ThisKey="id" OtherKey="idBaoGia" Type="tbChiTietBaoGia" />
+      <Association Name="tbKhachHang_tbBaoGia" Member="tbKhachHang" ThisKey="idKhachHang" OtherKey="id" Type="tbKhachHang" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbNhanVien_tbBaoGia" Member="tbNhanVien" ThisKey="idNhanVien" OtherKey="id" Type="tbNhanVien" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbUpdate" Member="tbUpdates">
+    <Type Name="tbUpdate">
+      <Column Name="ID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CODE" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="TEN" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbChiTietBaoGia" Member="tbChiTietBaoGias">
+    <Type Name="tbChiTietBaoGia">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idBaoGia" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="idSanPham" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="SoLuong" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="DonGia" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Association Name="tbBaoGia_tbChiTietBaoGia" Member="tbBaoGia" ThisKey="idBaoGia" OtherKey="id" Type="tbBaoGia" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="tbSanPham_tbChiTietBaoGia" Member="tbSanPham" ThisKey="idSanPham" OtherKey="id" Type="tbSanPham" IsForeignKey="true" DeleteRule="CASCADE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbChiTietDatHangNhaCungCap" Member="tbChiTietDatHangNhaCungCaps">
+    <Type Name="tbChiTietDatHangNhaCungCap">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idDatHangNhaCungCap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idSanPham" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuong" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="DonGia" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Association Name="tbDatHangNhaCungCap_tbChiTietDatHangNhaCungCap" Member="tbDatHangNhaCungCap" ThisKey="idDatHangNhaCungCap" OtherKey="id" Type="tbDatHangNhaCungCap" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbSanPham_tbChiTietDatHangNhaCungCap" Member="tbSanPham" ThisKey="idSanPham" OtherKey="id" Type="tbSanPham" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbChiTietHoaDon" Member="tbChiTietHoaDons">
+    <Type Name="tbChiTietHoaDon">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idHoaDon" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuong" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="DonGia" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="idSanPham" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="GiaVon" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="ChietKhau" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+      <Column Name="VAT" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="DonGiaTruocThue" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GiaVonCu" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Association Name="tbHoaDon_tbChiTietHoaDon" Member="tbHoaDon" ThisKey="idHoaDon" OtherKey="id" Type="tbHoaDon" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbSanPham_tbChiTietHoaDon" Member="tbSanPham" ThisKey="idSanPham" OtherKey="id" Type="tbSanPham" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbChiTietHoaDonGTGT" Member="tbChiTietHoaDonGTGTs">
+    <Type Name="tbChiTietHoaDonGTGT">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idHoaDonGTGT" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idSanPham" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenSanPham" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="DonVi" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SoLuong" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="DonGia" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="DacBiet" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="HienSTT" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="HienTenSanPham" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="HienDonViTinh" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="HienSoLuong" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="HienDonGia" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="HienThanhTien" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="ThuTuHienThi" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="GiaVon" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Association Name="tbHoaDonGTGT_tbChiTietHoaDonGTGT" Member="tbHoaDonGTGT" ThisKey="idHoaDonGTGT" OtherKey="id" Type="tbHoaDonGTGT" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbSanPham_tbChiTietHoaDonGTGT" Member="tbSanPham" ThisKey="idSanPham" OtherKey="id" Type="tbSanPham" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbChiTietKhachHangDatHang" Member="tbChiTietKhachHangDatHangs">
+    <Type Name="tbChiTietKhachHangDatHang">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idKhachHangDatHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idSanPham" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuong" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="DonGia" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Association Name="tbKhachHangDatHang_tbChiTietKhachHangDatHang" Member="tbKhachHangDatHang" ThisKey="idKhachHangDatHang" OtherKey="id" Type="tbKhachHangDatHang" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbSanPham_tbChiTietKhachHangDatHang" Member="tbSanPham" ThisKey="idSanPham" OtherKey="id" Type="tbSanPham" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbChiTietPhieuNhap" Member="tbChiTietPhieuNhaps">
+    <Type Name="tbChiTietPhieuNhap">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idPhieuNhap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuong" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="DonGia" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="idSanPham" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+      <Column Name="GiaBan" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="ChietKhauGia" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="VAT" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="DonGiaTruocThue" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GiaVon" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="SoLuongTon" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="GiaMua" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="HoaHong" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Association Name="tbPhieuNhap_tbChiTietPhieuNhap" Member="tbPhieuNhap" ThisKey="idPhieuNhap" OtherKey="id" Type="tbPhieuNhap" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbSanPham_tbChiTietPhieuNhap" Member="tbSanPham" ThisKey="idSanPham" OtherKey="id" Type="tbSanPham" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbChiTietPhieuNhapGTGT" Member="tbChiTietPhieuNhapGTGTs">
+    <Type Name="tbChiTietPhieuNhapGTGT">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idPhieuNhapGTGT" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuong" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="DonGia" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="idSanPham" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+      <Column Name="GiaBan" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="ChietKhauGia" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="VAT" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="DonGiaTruocThue" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Association Name="tbPhieuNhapGTGT_tbChiTietPhieuNhapGTGT" Member="tbPhieuNhapGTGT" ThisKey="idPhieuNhapGTGT" OtherKey="id" Type="tbPhieuNhapGTGT" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbSanPham_tbChiTietPhieuNhapGTGT" Member="tbSanPham" ThisKey="idSanPham" OtherKey="id" Type="tbSanPham" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbChiTietPhieuXuat" Member="tbChiTietPhieuXuats">
+    <Type Name="tbChiTietPhieuXuat">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idPhieuXuat" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idSanPham" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuong" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="DonGia" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="GiaBan" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="ChietKhau" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="VAT" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="DonGiaTruocThue" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GiaVon" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Association Name="tbPhieuXuat_tbChiTietPhieuXuat" Member="tbPhieuXuat" ThisKey="idPhieuXuat" OtherKey="id" Type="tbPhieuXuat" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbSanPham_tbChiTietPhieuXuat" Member="tbSanPham" ThisKey="idSanPham" OtherKey="id" Type="tbSanPham" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbConfirmSystemInfo" Member="tbConfirmSystemInfos">
+    <Type Name="tbConfirmSystemInfo">
+      <Column Name="SerialNumber" Type="System.String" DbType="VarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="SystemName" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbCuaHang" Member="tbCuaHangs">
+    <Type Name="tbCuaHang">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="TenCuaHang" Type="System.String" DbType="NVarChar(250) NOT NULL" CanBeNull="false" />
+      <Column Name="DiaChi" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+      <Column Name="SoDienThoai" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="SoFax" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MaSoThue" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="QuyTienDauKy" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="Logo" Type="System.Data.Linq.Binary" DbType="VarBinary(MAX)" CanBeNull="true" UpdateCheck="Never" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbDatHangNhaCungCap" Member="tbDatHangNhaCungCaps">
+    <Type Name="tbDatHangNhaCungCap">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="idNhanVien" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idNhaCungCap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoPhieu" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="VAT" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="DaNhanHang" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="ChietKhau" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Association Name="tbDatHangNhaCungCap_tbChiTietDatHangNhaCungCap" Member="tbChiTietDatHangNhaCungCaps" ThisKey="id" OtherKey="idDatHangNhaCungCap" Type="tbChiTietDatHangNhaCungCap" />
+      <Association Name="tbDatHangNhaCungCap_tbPhieuNhap" Member="tbPhieuNhaps" ThisKey="id" OtherKey="idDatHang" Type="tbPhieuNhap" />
+      <Association Name="tbNhaCungCap_tbDatHangNhaCungCap" Member="tbNhaCungCap" ThisKey="idNhaCungCap" OtherKey="id" Type="tbNhaCungCap" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbNhanVien_tbDatHangNhaCungCap" Member="tbNhanVien" ThisKey="idNhanVien" OtherKey="id" Type="tbNhanVien" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbHoaDon" Member="tbHoaDons">
+    <Type Name="tbHoaDon">
+      <Column Name="id" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="idKhachHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idNhanVien" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ChietKhau" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="SoHoaDon" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="SoTienKhachDua" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="idNguoiLam" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ModeHoaDon" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idNhanVienGiaoHang" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="tbHoaDon_tbChiTietHoaDon" Member="tbChiTietHoaDons" ThisKey="id" OtherKey="idHoaDon" Type="tbChiTietHoaDon" />
+      <Association Name="tbHoaDon_tbHoaDonGTGT" Member="tbHoaDonGTGTs" ThisKey="id" OtherKey="idHoaDonBanHang" Type="tbHoaDonGTGT" />
+      <Association Name="tbHoaDon_tbThuNoKhachHang" Member="tbThuNoKhachHangs" ThisKey="id" OtherKey="idHoaDon" Type="tbThuNoKhachHang" />
+      <Association Name="tbKhachHang_tbHoaDon" Member="tbKhachHang" ThisKey="idKhachHang" OtherKey="id" Type="tbKhachHang" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbNguoiLam_tbHoaDon" Member="tbNguoiLam" ThisKey="idNguoiLam" OtherKey="id" Type="tbNguoiLam" IsForeignKey="true" />
+      <Association Name="tbNguoiLam_tbHoaDon1" Member="tbNguoiLam1" ThisKey="idNhanVienGiaoHang" OtherKey="id" Type="tbNguoiLam" IsForeignKey="true" />
+      <Association Name="tbNhanVien_tbHoaDon" Member="tbNhanVien" ThisKey="idNhanVien" OtherKey="id" Type="tbNhanVien" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbHoaDonGTGT" Member="tbHoaDonGTGTs">
+    <Type Name="tbHoaDonGTGT">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idHoaDonBanHang" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="idKhachHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idNhanVien" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="SoHoaDon" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="TenDonVi" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="NguoiMuaHang" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="MaSoThue" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="DiaChi" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="HinhThucThanhToan" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SoTaiKhoan" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="DaHuy" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="LyDoHuy" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="CongTien" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="TienThue" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="TongTien" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="VAT" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NgayTao" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="CoThue" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Association Name="tbHoaDonGTGT_tbChiTietHoaDonGTGT" Member="tbChiTietHoaDonGTGTs" ThisKey="id" OtherKey="idHoaDonGTGT" Type="tbChiTietHoaDonGTGT" />
+      <Association Name="tbHoaDon_tbHoaDonGTGT" Member="tbHoaDon" ThisKey="idHoaDonBanHang" OtherKey="id" Type="tbHoaDon" IsForeignKey="true" />
+      <Association Name="tbKhachHang_tbHoaDonGTGT" Member="tbKhachHang" ThisKey="idKhachHang" OtherKey="id" Type="tbKhachHang" IsForeignKey="true" />
+      <Association Name="tbNhanVien_tbHoaDonGTGT" Member="tbNhanVien" ThisKey="idNhanVien" OtherKey="id" Type="tbNhanVien" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbKhachHang" Member="tbKhachHangs">
+    <Type Name="tbKhachHang">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MaKhachHang" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="TenKhachHang" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="DiaChi" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+      <Column Name="SoDienThoai" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="CongNoDauKy" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="SoFAX" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="MaSoThue" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="TenKhachHangString" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="idNguoiLam" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenDonVi" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="TenNguoiMuaHang" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="DiaChiXuatHoaDon" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="SoTaiKhoan" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Association Name="tbKhachHang_tbBaoGia" Member="tbBaoGias" ThisKey="id" OtherKey="idKhachHang" Type="tbBaoGia" />
+      <Association Name="tbKhachHang_tbHoaDon" Member="tbHoaDons" ThisKey="id" OtherKey="idKhachHang" Type="tbHoaDon" />
+      <Association Name="tbKhachHang_tbHoaDonGTGT" Member="tbHoaDonGTGTs" ThisKey="id" OtherKey="idKhachHang" Type="tbHoaDonGTGT" />
+      <Association Name="tbKhachHang_tbKhachHangDatHang" Member="tbKhachHangDatHangs" ThisKey="id" OtherKey="idKhachHang" Type="tbKhachHangDatHang" />
+      <Association Name="tbKhachHang_tbPhieuNhap" Member="tbPhieuNhaps" ThisKey="id" OtherKey="idKhachHang" Type="tbPhieuNhap" />
+      <Association Name="tbKhachHang_tbPhieuXuat" Member="tbPhieuXuats" ThisKey="id" OtherKey="idKhachHang" Type="tbPhieuXuat" />
+      <Association Name="tbKhachHang_tbThuNoKhachHang" Member="tbThuNoKhachHangs" ThisKey="id" OtherKey="idKhachHang" Type="tbThuNoKhachHang" />
+      <Association Name="tbNguoiLam_tbKhachHang" Member="tbNguoiLam" ThisKey="idNguoiLam" OtherKey="id" Type="tbNguoiLam" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbKhachHangDatHang" Member="tbKhachHangDatHangs">
+    <Type Name="tbKhachHangDatHang">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="idNhanVien" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idKhachHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoPhieu" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ChietKhau" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="VAT" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="DaGiaoHang" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Association Name="tbKhachHangDatHang_tbChiTietKhachHangDatHang" Member="tbChiTietKhachHangDatHangs" ThisKey="id" OtherKey="idKhachHangDatHang" Type="tbChiTietKhachHangDatHang" />
+      <Association Name="tbKhachHang_tbKhachHangDatHang" Member="tbKhachHang" ThisKey="idKhachHang" OtherKey="id" Type="tbKhachHang" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbNhanVien_tbKhachHangDatHang" Member="tbNhanVien" ThisKey="idNhanVien" OtherKey="id" Type="tbNhanVien" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbLoaiPhieuNhap" Member="tbLoaiPhieuNhaps">
+    <Type Name="tbLoaiPhieuNhap">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="LoaiPhieuNhap" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="MoTa" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Association Name="tbLoaiPhieuNhap_tbPhieuNhap" Member="tbPhieuNhaps" ThisKey="id" OtherKey="idLoaiPhieuNhap" Type="tbPhieuNhap" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbLoaiPhieuXuat" Member="tbLoaiPhieuXuats">
+    <Type Name="tbLoaiPhieuXuat">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="LoaiPhieuXuat" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="MoTa" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Association Name="tbLoaiPhieuXuat_tbPhieuXuat" Member="tbPhieuXuats" ThisKey="id" OtherKey="idLoaiPhieuXuat" Type="tbPhieuXuat" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbLoaiSanPham" Member="tbLoaiSanPhams">
+    <Type Name="tbLoaiSanPham">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MaLoaiSanPham" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="TenLoaiSanPham" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="MoTa" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Association Name="tbLoaiSanPham_tbSanPham" Member="tbSanPhams" ThisKey="id" OtherKey="idLoaiSanPham" Type="tbSanPham" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbLogBackup" Member="tbLogBackups">
+    <Type Name="tbLogBackup">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="NgayThucHien" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="NoiDung" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbNguoiLam" Member="tbNguoiLams">
+    <Type Name="tbNguoiLam">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MaNguoiLam" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="TenNguoiLam" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="DiaChi" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="NgayVaoLam" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="NgaySinh" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="SoDienThoai" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="HetLam" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="TenNguoiLamKhongDau" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Association Name="tbNguoiLam_tbHoaDon" Member="tbHoaDons" ThisKey="id" OtherKey="idNguoiLam" Type="tbHoaDon" />
+      <Association Name="tbNguoiLam_tbHoaDon1" Member="tbHoaDons1" ThisKey="id" OtherKey="idNhanVienGiaoHang" Type="tbHoaDon" />
+      <Association Name="tbNguoiLam_tbKhachHang" Member="tbKhachHangs" ThisKey="id" OtherKey="idNguoiLam" Type="tbKhachHang" />
+      <Association Name="tbNguoiLam_tbThuNoKhachHang" Member="tbThuNoKhachHangs" ThisKey="id" OtherKey="idNguoiLam" Type="tbThuNoKhachHang" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbNhaCungCap" Member="tbNhaCungCaps">
+    <Type Name="tbNhaCungCap">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MaNhaCungCap" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="TenNhaCungCap" Type="System.String" DbType="NVarChar(250) NOT NULL" CanBeNull="false" />
+      <Column Name="DiaChi" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+      <Column Name="SoDienThoai" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="CongNoDauKy" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="SoFAX" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="TenNhaCungCapString" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="MaNhaCungCapString" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="SoTaiKhoan" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+      <Column Name="MaSoThue" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Association Name="tbNhaCungCap_tbDatHangNhaCungCap" Member="tbDatHangNhaCungCaps" ThisKey="id" OtherKey="idNhaCungCap" Type="tbDatHangNhaCungCap" />
+      <Association Name="tbNhaCungCap_tbPhieuNhap" Member="tbPhieuNhaps" ThisKey="id" OtherKey="idNhaCungCap" Type="tbPhieuNhap" />
+      <Association Name="tbNhaCungCap_tbPhieuNhapGTGT" Member="tbPhieuNhapGTGTs" ThisKey="id" OtherKey="idNhaCungCap" Type="tbPhieuNhapGTGT" />
+      <Association Name="tbNhaCungCap_tbPhieuXuat" Member="tbPhieuXuats" ThisKey="id" OtherKey="idNhaCungCap" Type="tbPhieuXuat" />
+      <Association Name="tbNhaCungCap_tbSanPham" Member="tbSanPhams" ThisKey="id" OtherKey="idNhaCungCap" Type="tbSanPham" />
+      <Association Name="tbNhaCungCap_tbTraNoNhaCungCap" Member="tbTraNoNhaCungCaps" ThisKey="id" OtherKey="idNhaCungCap" Type="tbTraNoNhaCungCap" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbNhanVien" Member="tbNhanViens">
+    <Type Name="tbNhanVien">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="TenNhanVien" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="TenDangNhap" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="MatKhau" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="ChucVu" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="HopLe" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="SoDienThoai" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="isToanQuyen" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Association Name="tbNhanVien_tbBaoGia" Member="tbBaoGias" ThisKey="id" OtherKey="idNhanVien" Type="tbBaoGia" />
+      <Association Name="tbNhanVien_tbDatHangNhaCungCap" Member="tbDatHangNhaCungCaps" ThisKey="id" OtherKey="idNhanVien" Type="tbDatHangNhaCungCap" />
+      <Association Name="tbNhanVien_tbHoaDon" Member="tbHoaDons" ThisKey="id" OtherKey="idNhanVien" Type="tbHoaDon" />
+      <Association Name="tbNhanVien_tbHoaDonGTGT" Member="tbHoaDonGTGTs" ThisKey="id" OtherKey="idNhanVien" Type="tbHoaDonGTGT" />
+      <Association Name="tbNhanVien_tbKhachHangDatHang" Member="tbKhachHangDatHangs" ThisKey="id" OtherKey="idNhanVien" Type="tbKhachHangDatHang" />
+      <Association Name="tbNhanVien_tbPhanQuyen" Member="tbPhanQuyens" ThisKey="id" OtherKey="idNhanVien" Type="tbPhanQuyen" />
+      <Association Name="tbNhanVien_tbPhieuChi" Member="tbPhieuChis" ThisKey="id" OtherKey="idNhanVien" Type="tbPhieuChi" />
+      <Association Name="tbNhanVien_tbPhieuNhap" Member="tbPhieuNhaps" ThisKey="id" OtherKey="idNhanVien" Type="tbPhieuNhap" />
+      <Association Name="tbNhanVien_tbPhieuNhapGTGT" Member="tbPhieuNhapGTGTs" ThisKey="id" OtherKey="idNhanVien" Type="tbPhieuNhapGTGT" />
+      <Association Name="tbNhanVien_tbPhieuThu" Member="tbPhieuThus" ThisKey="id" OtherKey="idNhanVien" Type="tbPhieuThu" />
+      <Association Name="tbNhanVien_tbPhieuXuat" Member="tbPhieuXuats" ThisKey="id" OtherKey="idNhanVien" Type="tbPhieuXuat" />
+      <Association Name="tbNhanVien_tbThuNoKhachHang" Member="tbThuNoKhachHangs" ThisKey="id" OtherKey="idNhanVien" Type="tbThuNoKhachHang" />
+      <Association Name="tbNhanVien_tbTraNoNhaCungCap" Member="tbTraNoNhaCungCaps" ThisKey="id" OtherKey="idNhanVien" Type="tbTraNoNhaCungCap" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbPhanQuyen" Member="tbPhanQuyens">
+    <Type Name="tbPhanQuyen">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idNhanVien" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idQuyen" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TrangThai" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Association Name="tbNhanVien_tbPhanQuyen" Member="tbNhanVien" ThisKey="idNhanVien" OtherKey="id" Type="tbNhanVien" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbQuyen_tbPhanQuyen" Member="tbQuyen" ThisKey="idQuyen" OtherKey="id" Type="tbQuyen" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbPhieuChi" Member="tbPhieuChis">
+    <Type Name="tbPhieuChi">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idNhanVien" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenNguoiNhan" Type="System.String" DbType="NVarChar(350) NOT NULL" CanBeNull="false" />
+      <Column Name="DiaChi" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="LyDo" Type="System.String" DbType="NVarChar(350) NOT NULL" CanBeNull="false" />
+      <Column Name="SoTien" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="ChungTuKemTheo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SoPhieu" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="NguoiChiTien" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="TenNguoiNhanString" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="LyDoString" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Association Name="tbNhanVien_tbPhieuChi" Member="tbNhanVien" ThisKey="idNhanVien" OtherKey="id" Type="tbNhanVien" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbPhieuNhap" Member="tbPhieuNhaps">
+    <Type Name="tbPhieuNhap">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="idNhanVien" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+      <Column Name="MaPhieu" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="idLoaiPhieuNhap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idNhaCungCap" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ChietKhau" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="idKhachHang" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="idDatHang" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="tbPhieuNhap_tbChiTietPhieuNhap" Member="tbChiTietPhieuNhaps" ThisKey="id" OtherKey="idPhieuNhap" Type="tbChiTietPhieuNhap" />
+      <Association Name="tbPhieuNhap_tbThuNoKhachHang" Member="tbThuNoKhachHangs" ThisKey="id" OtherKey="idPhieuNhap" Type="tbThuNoKhachHang" />
+      <Association Name="tbPhieuNhap_tbTraNoNhaCungCap" Member="tbTraNoNhaCungCaps" ThisKey="id" OtherKey="idPhieuNhap" Type="tbTraNoNhaCungCap" />
+      <Association Name="tbDatHangNhaCungCap_tbPhieuNhap" Member="tbDatHangNhaCungCap" ThisKey="idDatHang" OtherKey="id" Type="tbDatHangNhaCungCap" IsForeignKey="true" />
+      <Association Name="tbKhachHang_tbPhieuNhap" Member="tbKhachHang" ThisKey="idKhachHang" OtherKey="id" Type="tbKhachHang" IsForeignKey="true" />
+      <Association Name="tbLoaiPhieuNhap_tbPhieuNhap" Member="tbLoaiPhieuNhap" ThisKey="idLoaiPhieuNhap" OtherKey="id" Type="tbLoaiPhieuNhap" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbNhaCungCap_tbPhieuNhap" Member="tbNhaCungCap" ThisKey="idNhaCungCap" OtherKey="id" Type="tbNhaCungCap" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="tbNhanVien_tbPhieuNhap" Member="tbNhanVien" ThisKey="idNhanVien" OtherKey="id" Type="tbNhanVien" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbPhieuNhapGTGT" Member="tbPhieuNhapGTGTs">
+    <Type Name="tbPhieuNhapGTGT">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="idNhanVien" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+      <Column Name="MaPhieu" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="idNhaCungCap" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ChietKhau" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Association Name="tbPhieuNhapGTGT_tbChiTietPhieuNhapGTGT" Member="tbChiTietPhieuNhapGTGTs" ThisKey="id" OtherKey="idPhieuNhapGTGT" Type="tbChiTietPhieuNhapGTGT" />
+      <Association Name="tbNhaCungCap_tbPhieuNhapGTGT" Member="tbNhaCungCap" ThisKey="idNhaCungCap" OtherKey="id" Type="tbNhaCungCap" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="tbNhanVien_tbPhieuNhapGTGT" Member="tbNhanVien" ThisKey="idNhanVien" OtherKey="id" Type="tbNhanVien" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbPhieuThu" Member="tbPhieuThus">
+    <Type Name="tbPhieuThu">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idNhanVien" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenNguoiNop" Type="System.String" DbType="NVarChar(350) NOT NULL" CanBeNull="false" />
+      <Column Name="DiaChi" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="LyDo" Type="System.String" DbType="NVarChar(350) NOT NULL" CanBeNull="false" />
+      <Column Name="SoTien" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="ChungTuKemTheo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SoPhieu" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="NguoiNhanTien" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="TenNguoiNopString" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="LyDoString" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Association Name="tbNhanVien_tbPhieuThu" Member="tbNhanVien" ThisKey="idNhanVien" OtherKey="id" Type="tbNhanVien" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbPhieuXuat" Member="tbPhieuXuats">
+    <Type Name="tbPhieuXuat">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="SoPhieuXuat" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="idNhanVien" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idLoaiPhieuXuat" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="idKhachHang" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="idNhaCungCap" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="tbPhieuXuat_tbChiTietPhieuXuat" Member="tbChiTietPhieuXuats" ThisKey="id" OtherKey="idPhieuXuat" Type="tbChiTietPhieuXuat" />
+      <Association Name="tbPhieuXuat_tbTraNoNhaCungCap" Member="tbTraNoNhaCungCaps" ThisKey="id" OtherKey="idPhieuXuat" Type="tbTraNoNhaCungCap" />
+      <Association Name="tbKhachHang_tbPhieuXuat" Member="tbKhachHang" ThisKey="idKhachHang" OtherKey="id" Type="tbKhachHang" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="tbLoaiPhieuXuat_tbPhieuXuat" Member="tbLoaiPhieuXuat" ThisKey="idLoaiPhieuXuat" OtherKey="id" Type="tbLoaiPhieuXuat" IsForeignKey="true" />
+      <Association Name="tbNhaCungCap_tbPhieuXuat" Member="tbNhaCungCap" ThisKey="idNhaCungCap" OtherKey="id" Type="tbNhaCungCap" IsForeignKey="true" />
+      <Association Name="tbNhanVien_tbPhieuXuat" Member="tbNhanVien" ThisKey="idNhanVien" OtherKey="id" Type="tbNhanVien" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbQuyen" Member="tbQuyens">
+    <Type Name="tbQuyen">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="TenQuyen" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="TenControl" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+      <Column Name="HinhThuc" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idQuyenCha" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TheLoai" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="tbQuyen_tbPhanQuyen" Member="tbPhanQuyens" ThisKey="id" OtherKey="idQuyen" Type="tbPhanQuyen" />
+      <Association Name="tbQuyen_tbQuyen" Member="tbQuyens" ThisKey="id" OtherKey="idQuyenCha" Type="tbQuyen" />
+      <Association Name="tbQuyen_tbQuyen" Member="tbQuyen1" ThisKey="idQuyenCha" OtherKey="id" Type="tbQuyen" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbReport" Member="tbReports">
+    <Type Name="tbReport">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="TenReport" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="FileRDLC" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="Size" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="MoTa" Type="System.String" DbType="NVarChar(25)" CanBeNull="true" />
+      <Column Name="SizeWidth" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="SizeHeight" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="MarginTop" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="MarginBot" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="MarginLeft" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="MarginRight" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="PixelWidth" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="PixelHeight" Type="System.Int16" DbType="SmallInt NOT NULL" CanBeNull="false" />
+      <Column Name="TenMayIn" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbSanPham" Member="tbSanPhams">
+    <Type Name="tbSanPham">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MaVachSanPham" Type="System.String" DbType="NVarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="TenSanPham" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Column Name="DonVi" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="MoTa" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+      <Column Name="GiaBan" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GiaNhap" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="idLoaiSanPham" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="HinhAnh" Type="System.Data.Linq.Binary" DbType="VarBinary(MAX)" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="HetBan" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuong" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NhaSanXuat" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="CodeSanPham" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Column Name="QuyCach" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TaiTrong" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="SanPhamANV" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="idNhaCungCap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MaSanPhamString" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="TenSanPhamString" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="MucThuong" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="TenXuatHoaDon" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="GiaBinhQuan" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GiaXuatHoaDon" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuongThue" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GiaNhapHoaDon" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GiaBinhQuanVAT" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GiaSi" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="GiaLe" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Association Name="tbSanPham_tbChiTietBaoGia" Member="tbChiTietBaoGias" ThisKey="id" OtherKey="idSanPham" Type="tbChiTietBaoGia" />
+      <Association Name="tbSanPham_tbChiTietDatHangNhaCungCap" Member="tbChiTietDatHangNhaCungCaps" ThisKey="id" OtherKey="idSanPham" Type="tbChiTietDatHangNhaCungCap" />
+      <Association Name="tbSanPham_tbChiTietHoaDon" Member="tbChiTietHoaDons" ThisKey="id" OtherKey="idSanPham" Type="tbChiTietHoaDon" />
+      <Association Name="tbSanPham_tbChiTietHoaDonGTGT" Member="tbChiTietHoaDonGTGTs" ThisKey="id" OtherKey="idSanPham" Type="tbChiTietHoaDonGTGT" />
+      <Association Name="tbSanPham_tbChiTietKhachHangDatHang" Member="tbChiTietKhachHangDatHangs" ThisKey="id" OtherKey="idSanPham" Type="tbChiTietKhachHangDatHang" />
+      <Association Name="tbSanPham_tbChiTietPhieuNhap" Member="tbChiTietPhieuNhaps" ThisKey="id" OtherKey="idSanPham" Type="tbChiTietPhieuNhap" />
+      <Association Name="tbSanPham_tbChiTietPhieuNhapGTGT" Member="tbChiTietPhieuNhapGTGTs" ThisKey="id" OtherKey="idSanPham" Type="tbChiTietPhieuNhapGTGT" />
+      <Association Name="tbSanPham_tbChiTietPhieuXuat" Member="tbChiTietPhieuXuats" ThisKey="id" OtherKey="idSanPham" Type="tbChiTietPhieuXuat" />
+      <Association Name="tbLoaiSanPham_tbSanPham" Member="tbLoaiSanPham" ThisKey="idLoaiSanPham" OtherKey="id" Type="tbLoaiSanPham" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+      <Association Name="tbNhaCungCap_tbSanPham" Member="tbNhaCungCap" ThisKey="idNhaCungCap" OtherKey="id" Type="tbNhaCungCap" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbThuNoKhachHang" Member="tbThuNoKhachHangs">
+    <Type Name="tbThuNoKhachHang">
+      <Column Name="id" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idKhachHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NgayThu" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="SoTien" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="idHoaDon" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="idNhanVien" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoPhieu" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idPhieuNhap" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="idNguoiLam" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="tbHoaDon_tbThuNoKhachHang" Member="tbHoaDon" ThisKey="idHoaDon" OtherKey="id" Type="tbHoaDon" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="tbKhachHang_tbThuNoKhachHang" Member="tbKhachHang" ThisKey="idKhachHang" OtherKey="id" Type="tbKhachHang" IsForeignKey="true" />
+      <Association Name="tbNguoiLam_tbThuNoKhachHang" Member="tbNguoiLam" ThisKey="idNguoiLam" OtherKey="id" Type="tbNguoiLam" IsForeignKey="true" />
+      <Association Name="tbNhanVien_tbThuNoKhachHang" Member="tbNhanVien" ThisKey="idNhanVien" OtherKey="id" Type="tbNhanVien" IsForeignKey="true" />
+      <Association Name="tbPhieuNhap_tbThuNoKhachHang" Member="tbPhieuNhap" ThisKey="idPhieuNhap" OtherKey="id" Type="tbPhieuNhap" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbTonKho" Member="tbTonKhos">
+    <Type Name="tbTonKho">
+      <Column Name="CODE" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="QUANTITY" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="PRICE" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="DISCOUNT" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TOTAL" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="OBJTYPE" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbTraNoNhaCungCap" Member="tbTraNoNhaCungCaps">
+    <Type Name="tbTraNoNhaCungCap">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idNhaCungCap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NgayTra" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="SoTien" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="idNhanVien" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(350)" CanBeNull="true" />
+      <Column Name="SoPhieu" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="idPhieuNhap" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="idPhieuXuat" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="tbNhaCungCap_tbTraNoNhaCungCap" Member="tbNhaCungCap" ThisKey="idNhaCungCap" OtherKey="id" Type="tbNhaCungCap" IsForeignKey="true" />
+      <Association Name="tbNhanVien_tbTraNoNhaCungCap" Member="tbNhanVien" ThisKey="idNhanVien" OtherKey="id" Type="tbNhanVien" IsForeignKey="true" />
+      <Association Name="tbPhieuNhap_tbTraNoNhaCungCap" Member="tbPhieuNhap" ThisKey="idPhieuNhap" OtherKey="id" Type="tbPhieuNhap" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="tbPhieuXuat_tbTraNoNhaCungCap" Member="tbPhieuXuat" ThisKey="idPhieuXuat" OtherKey="id" Type="tbPhieuXuat" IsForeignKey="true" />
+    </Type>
+  </Table>
+</Database>

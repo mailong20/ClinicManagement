@@ -1,0 +1,11 @@
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.BO\obj\Debug\ClinicManagement.BO.csproj.CoreCompileInputs.cache
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.BO\bin\Debug\ClinicManagement.BO.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.BO\bin\Debug\ClinicManagement.BO.pdb
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.BO\obj\Debug\ClinicManagement.BO.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.BO\obj\Debug\ClinicManagement.BO.pdb
+D:\ClinicManagement\ClinicManagement.BO\bin\Debug\ClinicManagement.BO.dll
+D:\ClinicManagement\ClinicManagement.BO\bin\Debug\ClinicManagement.BO.pdb
+D:\ClinicManagement\ClinicManagement.BO\obj\Debug\ClinicManagement.BO.csproj.AssemblyReference.cache
+D:\ClinicManagement\ClinicManagement.BO\obj\Debug\ClinicManagement.BO.csproj.CoreCompileInputs.cache
+D:\ClinicManagement\ClinicManagement.BO\obj\Debug\ClinicManagement.BO.dll
+D:\ClinicManagement\ClinicManagement.BO\obj\Debug\ClinicManagement.BO.pdb

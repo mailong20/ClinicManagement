@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3A012227-189A-4BD6-A9CB-8AE69DB565C5}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ClinicManagement.DA</RootNamespace>
+    <AssemblyName>ClinicManagement.DA</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Library.DataAccess, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Library.DataAccess\bin\Debug\Library.DataAccess.dll</HintPath>
+    </Reference>
+    <Reference Include="Library.WebCore">
+      <HintPath>..\Library\Library.WebCore\bin\Debug\Library.WebCore.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ACC\DA_Requests.cs" />
+    <Compile Include="ACC\DA_VoucherDetail.cs" />
+    <Compile Include="ACC\DA_Voucher.cs" />
+    <Compile Include="MD\DA_PriceList.cs" />
+    <Compile Include="MD\DA_CampaignDetail.cs" />
+    <Compile Include="MD\DA_Campaign.cs" />
+    <Compile Include="MD\DA_BankAccount.cs" />
+    <Compile Include="MD\DA_PromotionDetail.cs" />
+    <Compile Include="MD\DA_Promotion.cs" />
+    <Compile Include="MD\DA_ProductStore.cs" />
+    <Compile Include="MD\DA_Category.cs" />
+    <Compile Include="MD\DA_VoucherType.cs" />
+    <Compile Include="MD\DA_Size.cs" />
+    <Compile Include="MD\DA_ProductUnit.cs" />
+    <Compile Include="MD\DA_ProductImage.cs" />
+    <Compile Include="MD\DA_Product.cs" />
+    <Compile Include="MD\DA_Color.cs" />
+    <Compile Include="MD\DA_Store.cs" />
+    <Compile Include="MD\DA_SubGroup.cs" />
+    <Compile Include="MD\DA_OutputType.cs" />
+    <Compile Include="MD\DA_InputType.cs" />
+    <Compile Include="MD\DA_CustomerGroup.cs" />
+    <Compile Include="MD\DA_Customer.cs" />
+    <Compile Include="DA_SystemCore.cs" />
+    <Compile Include="MD\DA_QuantityUnit.cs" />
+    <Compile Include="PM\DA_PurchaseOrderDetail.cs" />
+    <Compile Include="PM\DA_PurchaseOrder.cs" />
+    <Compile Include="PM\DA_OutputVoucher.cs" />
+    <Compile Include="PM\DA_InputVoucher.cs" />
+    <Compile Include="PM\DA_OutputVoucherDetail.cs" />
+    <Compile Include="PM\DA_InputVoucherDetail.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="MD\DA_Report.cs" />
+    <Compile Include="SM\DA_QuoteVoucher.cs" />
+    <Compile Include="SM\DA_QuoteVoucherDetail.cs" />
+    <Compile Include="SM\DA_SalesOrderDetail.cs" />
+    <Compile Include="SM\DA_SalesOrder.cs" />
+    <Compile Include="SYS\DA_Notification.cs" />
+    <Compile Include="SYS\DA_ConfigSystems.cs" />
+    <Compile Include="SYS\DA_PermissionUser.cs" />
+    <Compile Include="SYS\DA_User.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ClinicManagement.BO\ClinicManagement.BO.csproj">
+      <Project>{d03fc197-8528-4696-97cb-59a170a68a77}</Project>
+      <Name>ClinicManagement.BO</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

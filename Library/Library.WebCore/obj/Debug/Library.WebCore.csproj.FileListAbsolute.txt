@@ -1,0 +1,45 @@
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.WebCore\bin\Debug\Library.WebCore.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.WebCore\bin\Debug\Library.WebCore.pdb
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.WebCore\bin\Debug\Library.DataAccess.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.WebCore\bin\Debug\Library.DataAccess.pdb
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.AssemblyReference.cache
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.CoreCompileInputs.cache
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.CopyComplete
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.WebCore\obj\Debug\Library.WebCore.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.WebCore\obj\Debug\Library.WebCore.pdb
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\bin\Debug\Library.WebCore.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\bin\Debug\Library.WebCore.pdb
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\bin\Debug\Library.DataAccess.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\bin\Debug\Library.DataAccess.pdb
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.AssemblyReference.cache
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.CoreCompileInputs.cache
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.CopyComplete
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\obj\Debug\Library.WebCore.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\obj\Debug\Library.WebCore.pdb
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\bin\Debug\Library.WebCore.dll
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\bin\Debug\Library.WebCore.pdb
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\bin\Debug\Library.DataAccess.dll
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\bin\Debug\Library.DataAccess.pdb
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.AssemblyReference.cache
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.CoreCompileInputs.cache
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.CopyComplete
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\obj\Debug\Library.WebCore.dll
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.WebCore\obj\Debug\Library.WebCore.pdb
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.WebCore\bin\Debug\Library.WebCore.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.WebCore\bin\Debug\Library.WebCore.pdb
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.WebCore\bin\Debug\Library.DataAccess.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.WebCore\bin\Debug\Library.DataAccess.pdb
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.AssemblyReference.cache
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.CoreCompileInputs.cache
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.CopyComplete
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.pdb
+D:\ClinicManagement\Library\Library.WebCore\bin\Debug\Library.WebCore.dll
+D:\ClinicManagement\Library\Library.WebCore\bin\Debug\Library.WebCore.pdb
+D:\ClinicManagement\Library\Library.WebCore\bin\Debug\Library.DataAccess.dll
+D:\ClinicManagement\Library\Library.WebCore\bin\Debug\Library.DataAccess.pdb
+D:\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.AssemblyReference.cache
+D:\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.CoreCompileInputs.cache
+D:\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.CopyComplete
+D:\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.dll
+D:\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.pdb

@@ -1,0 +1,9 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Library.AppCore.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="Library_AppCore_ERPMasterDataServices_Users_Users_Users" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">http://localhost:2621/Users/Users.asmx</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

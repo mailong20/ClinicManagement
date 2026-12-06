@@ -1,0 +1,1032 @@
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.csproj.AssemblyReference.cache
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.ACC.frmVoucherManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmPriceLevel.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmPriceList.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCostPriceList.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmPromotion.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCategory.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmVoucherType.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MAIN.frmDashboard.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmPriceListManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmPromotionManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmCostPriceListManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmVoucherTypeManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PM.frmQuickInputVoucher.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.DEVREPORTS.rptInputVoucherManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PM.frmQuickSalesOrder.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.DEVREPORTS.rptOutputVoucherMannager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PM.frmPurchaseOrder.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PM.frmPurchaseOrderDetailManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PM.frmPurchaseOrderManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PM.frmOutputVoucher.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PM.frmOutputVoucherDetailManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PM.frmOutputVoucherManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PM.frmInputVoucherDetailManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PM.frmInputVoucherManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PM.frmInputVoucher.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PM.frmClosingInventory.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PRINTS.frmPrints.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.CASHBOOK.frmCashBookReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.DEBT.frmDetailDebtReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.REVENUE.frmProfitDetailReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.REVENUE.frmSummaryVoucherReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.DEBT.frmSummaryDebtReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.REVENUE.frmProfitReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.REVENUE.frmDailyReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.SALES.frmSalesOfProductReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.SALES.frmSalesOfCustomerReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.SALES.frmSalesOfStaffReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.STOCK.frmOutStockReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.STOCK.frmInStockReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.STOCK.frmSummaryStockReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.STOCK.frmStockCard.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SALE.frmSalesOrder.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCampaign.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmChangePassword.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmChoosePrinter.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmBankAccount.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmColor.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmRequests.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCustomer.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCustomerGroup.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmInputReason.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmInputType.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmOutputType.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmProduct.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmProductImage.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmQuantityUnit.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmSize.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmStore.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmSubGroup.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmUser.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.ACC.frmVoucher.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.HP.frmSoftwareInfo.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MAIN.frmTest.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PAGE.ctrlUpdateSalesOrderFromExcelFile.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.frmLoginForm.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.frmMain.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmBankAccountManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmColorManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmCustomerManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmInputTypeManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmOutputTypeManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmProductManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmCampaignManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmQuantityUnitManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmReportManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmSizeManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmRequestsManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.MD.frmStoreManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SALE.frmQuoteVoucherDetailManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SALE.frmQuoteVoucherManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SALE.frmQuoteVoucher.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.frmProductUnitSearch.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.frmProductSearch.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.ProductSearchControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.frmCustomerSearch.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CustomerControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.ProductStoreSearchControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CustomGridLookupEdit.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CustomerGroupControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.OutputTypeControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.ReportControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CategoryControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.SubGroupControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.OutputStatusControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.VoucherTypeControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CampaignControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfirmPassword.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmProductInformation.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmPayment.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmSelectedCell.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmSplashScreen.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfirmStock.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmValidateImportExcel.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmPrintBarCode.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfigSystems.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmInputString.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.InputTypeControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.SysUserControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.DepartmentControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.SalesStatusControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfigDatabase.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmWaitingForm.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYS.frmNotificationManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmWebBrowser.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfigReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYS.frmPermissionUser.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYS.frmUserManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PAGE.ctrlProductImage.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.PAGE.ctrlProductQuantityUnit.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.Properties.Resources.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.SalesOrderStatusControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.StoreControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.RequestStatusControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.VatTypeControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.csproj.GenerateResource.cache
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.exe.licenses
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.csproj.CoreCompileInputs.cache
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.reportCostProduct.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.rptStockCard.resources
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\img\logo-erp.png
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\img\LogoCompany.jpg
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\LAYOUTS\init.txt
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptDebtSumValidation_Cus.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptDebtValidation_Cus.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptDebtValidation_CV.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptDebtValidation_Ven.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptInputVoucher_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptInputVoucher_Return_A5.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptMaVach2Tem_35x22.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptMaVach2Tem_35x22_KG.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptMaVach2Tem_KG.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptMaVach2Tem.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptMaVach3Tem.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptMaVach3Tem_KG.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptMaVachA4_KG.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptMaVachA4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptMaVachA5_KG.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptMaVachA5.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptMaVachA5Nho.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptOutputVoucher_80.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptOutputVoucher_A5_F.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptOutputVoucher_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptOutputVoucher_A5_D.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptOutputVoucher_A5_K.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptOutputVoucher_BBKG_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptOutputVoucher_BB_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptPurchaseOrder_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptQuoteVoucher_80.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptQuoteVoucher_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptQuoteVoucher_A4_old.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptQuoteVoucher_A5_D.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptSummaryDebtCus.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptSummaryStock.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptVoucher_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\PRINTS\rptVoucher_A5.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ClinicManagement.exe.config
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ClinicManagement.exe
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ClinicManagement.pdb
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ClinicManagement.BO.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ClinicManagement.DA.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Charts.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.CodeParser.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Data.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.DataAccess.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.DataAccess.v18.1.UI.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Images.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Office.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Pdf.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.PivotGrid.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Printing.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.RichEdit.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Sparkline.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Utils.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Utils.v18.1.UI.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraBars.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.Extensions.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.UI.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.Wizard.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraEditors.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraGauges.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraGrid.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraLayout.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraNavBar.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraPivotGrid.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraPrinting.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraReports.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraReports.v18.1.Extensions.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraRichEdit.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraScheduler.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraScheduler.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraTreeList.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraVerticalGrid.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Library.AppCore.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Library.DataAccess.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Library.WebCore.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Newtonsoft.Json.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\System.Data.Linq.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Tulpep.NotificationWindow.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Xpo.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Diagram.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraDiagram.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ClinicManagement.BO.pdb
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ClinicManagement.DA.pdb
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Library.DataAccess.pdb
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Library.AppCore.pdb
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Library.AppCore.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Library.AppCore.dll.config
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Library.WebCore.pdb
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Data.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.DataAccess.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.DataAccess.v18.1.UI.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Office.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Pdf.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.PivotGrid.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Printing.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.RichEdit.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Sparkline.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Utils.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Utils.v18.1.UI.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraBars.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.UI.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.Wizard.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraEditors.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraGauges.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraGrid.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraLayout.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraNavBar.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraPivotGrid.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraPrinting.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraReports.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraReports.v18.1.Extensions.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraRichEdit.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraScheduler.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraScheduler.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraTreeList.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraVerticalGrid.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\Newtonsoft.Json.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Xpo.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.Diagram.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\DevExpress.XtraDiagram.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.Data.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.Data.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.Data.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.Data.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.DataAccess.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.DataAccess.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.DataAccess.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.DataAccess.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.DataAccess.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.DataAccess.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.DataAccess.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.DataAccess.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.Office.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.Office.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.Office.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.Office.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.Pdf.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.Pdf.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.Pdf.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.Pdf.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.PivotGrid.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.PivotGrid.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.PivotGrid.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.PivotGrid.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.Printing.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.Printing.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.Printing.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.Printing.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.RichEdit.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.RichEdit.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.RichEdit.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.RichEdit.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.Sparkline.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.Sparkline.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.Sparkline.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.Sparkline.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.Utils.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.Utils.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.Utils.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.Utils.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.Utils.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.Utils.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.Utils.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.Utils.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraBars.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraBars.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraBars.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraBars.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraCharts.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraCharts.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraCharts.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraCharts.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraCharts.v18.1.Wizard.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraCharts.v18.1.Wizard.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraCharts.v18.1.Wizard.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraCharts.v18.1.Wizard.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraEditors.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraEditors.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraEditors.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraEditors.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraGauges.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraGauges.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraGauges.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraGauges.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraLayout.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraLayout.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraLayout.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraLayout.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraNavBar.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraNavBar.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraNavBar.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraNavBar.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraPivotGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraPivotGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraPivotGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraPivotGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraPrinting.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraPrinting.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraPrinting.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraPrinting.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraReports.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraReports.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraReports.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraReports.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraReports.v18.1.Extensions.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraReports.v18.1.Extensions.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraReports.v18.1.Extensions.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraReports.v18.1.Extensions.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraRichEdit.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraRichEdit.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraRichEdit.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraRichEdit.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraScheduler.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraScheduler.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraScheduler.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraScheduler.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraScheduler.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraScheduler.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraScheduler.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraScheduler.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraTreeList.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraTreeList.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraTreeList.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraTreeList.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.XtraVerticalGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.XtraVerticalGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.XtraVerticalGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.XtraVerticalGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.Xpo.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.Xpo.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.Xpo.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.Xpo.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\de\DevExpress.Diagram.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\es\DevExpress.Diagram.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ja\DevExpress.Diagram.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\bin\Debug\ru\DevExpress.Diagram.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.DUI.csproj.CopyComplete
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.exe
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DUI\obj\Debug\ClinicManagement.pdb
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\img\logo-erp.png
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\img\LogoCompany.jpg
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\LAYOUTS\init.txt
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptDebtSumValidation_Cus.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptDebtValidation_Cus.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptDebtValidation_CV.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptDebtValidation_Ven.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptInputVoucher_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptInputVoucher_Return_A5.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVach2Tem_35x22.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVach2Tem_35x22_KG.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVach2Tem_KG.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVach2Tem.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVach3Tem.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVach3Tem_KG.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVachA4_KG.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVachA4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVachA5_KG.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVachA5.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVachA5Nho.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_80.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_A5_F.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_A5_D.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_A5_K.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_BBKG_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_BB_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptPurchaseOrder_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptQuoteVoucher_80.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptQuoteVoucher_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptQuoteVoucher_A4_old.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptQuoteVoucher_A5_D.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptSummaryDebtCus.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptSummaryStock.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptVoucher_A4.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptVoucher_A5.rdlc
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.exe.config
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.exe
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.pdb
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.BO.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.DA.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Charts.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.CodeParser.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Data.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.DataAccess.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.DataAccess.v18.1.UI.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Images.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Office.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Pdf.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.PivotGrid.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Printing.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.RichEdit.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Sparkline.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Utils.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Utils.v18.1.UI.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraBars.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.Extensions.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.UI.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.Wizard.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraEditors.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraGauges.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraGrid.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraLayout.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraNavBar.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraPivotGrid.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraPrinting.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraReports.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraReports.v18.1.Extensions.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraRichEdit.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraScheduler.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraScheduler.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraTreeList.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraVerticalGrid.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.AppCore.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.DataAccess.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.WebCore.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Newtonsoft.Json.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\System.Data.Linq.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Tulpep.NotificationWindow.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Xpo.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Diagram.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraDiagram.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.BO.pdb
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.DA.pdb
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.DataAccess.pdb
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.AppCore.pdb
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.AppCore.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.AppCore.dll.config
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.WebCore.pdb
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Data.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.DataAccess.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.DataAccess.v18.1.UI.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Office.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Pdf.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.PivotGrid.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Printing.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.RichEdit.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Sparkline.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Utils.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Utils.v18.1.UI.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraBars.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.UI.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v18.1.Wizard.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraEditors.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraGauges.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraGrid.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraLayout.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraNavBar.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraPivotGrid.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraPrinting.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraReports.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraReports.v18.1.Extensions.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraRichEdit.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraScheduler.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraScheduler.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraTreeList.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraVerticalGrid.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\Newtonsoft.Json.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Xpo.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Diagram.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraDiagram.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.Data.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.Data.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.Data.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.Data.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.DataAccess.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.DataAccess.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.DataAccess.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.DataAccess.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.DataAccess.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.DataAccess.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.DataAccess.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.DataAccess.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.Office.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.Office.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.Office.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.Office.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.Pdf.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.Pdf.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.Pdf.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.Pdf.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.PivotGrid.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.PivotGrid.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.PivotGrid.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.PivotGrid.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.Printing.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.Printing.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.Printing.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.Printing.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.RichEdit.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.RichEdit.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.RichEdit.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.RichEdit.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.Sparkline.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.Sparkline.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.Sparkline.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.Sparkline.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.Utils.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.Utils.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.Utils.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.Utils.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.Utils.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.Utils.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.Utils.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.Utils.v18.1.UI.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraBars.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraBars.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraBars.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraBars.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraCharts.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraCharts.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraCharts.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraCharts.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraCharts.v18.1.Wizard.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraCharts.v18.1.Wizard.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraCharts.v18.1.Wizard.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraCharts.v18.1.Wizard.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraEditors.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraEditors.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraEditors.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraEditors.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraGauges.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraGauges.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraGauges.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraGauges.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraLayout.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraLayout.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraLayout.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraLayout.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraNavBar.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraNavBar.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraNavBar.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraNavBar.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraPivotGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraPivotGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraPivotGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraPivotGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraPrinting.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraPrinting.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraPrinting.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraPrinting.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraReports.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraReports.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraReports.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraReports.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraReports.v18.1.Extensions.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraReports.v18.1.Extensions.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraReports.v18.1.Extensions.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraReports.v18.1.Extensions.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraRichEdit.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraRichEdit.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraRichEdit.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraRichEdit.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraScheduler.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraScheduler.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraScheduler.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraScheduler.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraScheduler.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraScheduler.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraScheduler.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraScheduler.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraTreeList.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraTreeList.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraTreeList.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraTreeList.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.XtraVerticalGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.XtraVerticalGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.XtraVerticalGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.XtraVerticalGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.Xpo.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.Xpo.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.Xpo.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.Xpo.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\de\DevExpress.Diagram.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\es\DevExpress.Diagram.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ja\DevExpress.Diagram.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\ru\DevExpress.Diagram.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.csproj.AssemblyReference.cache
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.ACC.frmVoucherManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmPriceLevel.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmPriceList.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCostPriceList.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmPromotion.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCategory.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmVoucherType.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MAIN.frmDashboard.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmPriceListManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmPromotionManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmCostPriceListManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmVoucherTypeManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.reportCostProduct.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmQuickInputVoucher.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.DEVREPORTS.rptInputVoucherManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmQuickSalesOrder.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.DEVREPORTS.rptOutputVoucherMannager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmPurchaseOrder.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmPurchaseOrderDetailManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmPurchaseOrderManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmOutputVoucher.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmOutputVoucherDetailManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmOutputVoucherManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmInputVoucherDetailManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmInputVoucherManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmInputVoucher.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmClosingInventory.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PRINTS.frmPrints.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.CASHBOOK.frmCashBookReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.DEBT.frmDetailDebtReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.REVENUE.frmProfitDetailReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.REVENUE.frmSummaryVoucherReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.DEBT.frmSummaryDebtReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.REVENUE.frmProfitReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.REVENUE.frmDailyReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.SALES.frmSalesOfProductReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.SALES.frmSalesOfCustomerReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.SALES.frmSalesOfStaffReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.STOCK.frmOutStockReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.STOCK.frmInStockReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.STOCK.frmSummaryStockReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.STOCK.frmStockCard.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.rptStockCard.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SALE.frmSalesOrder.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCampaign.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmChangePassword.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmChoosePrinter.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmBankAccount.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmColor.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmRequests.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCustomer.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCustomerGroup.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmInputReason.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmInputType.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmOutputType.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmProduct.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmProductImage.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmQuantityUnit.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmSize.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmStore.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmSubGroup.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmUser.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.ACC.frmVoucher.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.HP.frmSoftwareInfo.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MAIN.frmTest.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PAGE.ctrlUpdateSalesOrderFromExcelFile.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.frmLoginForm.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.frmMain.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmBankAccountManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmColorManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmCustomerManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmInputTypeManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmOutputTypeManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmProductManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmCampaignManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmQuantityUnitManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmReportManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmSizeManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmRequestsManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmStoreManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SALE.frmQuoteVoucherDetailManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SALE.frmQuoteVoucherManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SALE.frmQuoteVoucher.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.frmProductUnitSearch.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.frmProductSearch.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.ProductSearchControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.frmCustomerSearch.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CustomerControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.ProductStoreSearchControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CustomGridLookupEdit.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CustomerGroupControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.OutputTypeControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.ReportControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CategoryControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.SubGroupControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.OutputStatusControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.VoucherTypeControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CampaignControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfirmPassword.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmProductInformation.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmPayment.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmSelectedCell.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmSplashScreen.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfirmStock.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmValidateImportExcel.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmPrintBarCode.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfigSystems.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmInputString.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.InputTypeControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.SysUserControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.DepartmentControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.SalesStatusControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfigDatabase.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmWaitingForm.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYS.frmNotificationManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmWebBrowser.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfigReport.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYS.frmPermissionUser.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYS.frmUserManager.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PAGE.ctrlProductImage.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PAGE.ctrlProductQuantityUnit.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.Properties.Resources.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.SalesOrderStatusControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.StoreControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.RequestStatusControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.VatTypeControl.resources
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.csproj.GenerateResource.cache
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.exe.licenses
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.csproj.CoreCompileInputs.cache
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.csproj.CopyComplete
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.exe
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.pdb
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\bin\Debug\img\logo-phong-kham.png
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.CLINICAL.frmAppointmentManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.csproj.AssemblyReference.cache
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.ACC.frmVoucherManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.CL.Appointments.frmAppointmentManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmPriceLevel.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmPriceList.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCostPriceList.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmPromotion.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCategory.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmVoucherType.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MAIN.frmDashboard.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmPriceListManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmPromotionManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmCostPriceListManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmVoucherTypeManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.reportCostProduct.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmQuickInputVoucher.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.DEVREPORTS.rptInputVoucherManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmQuickSalesOrder.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.DEVREPORTS.rptOutputVoucherMannager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmPurchaseOrder.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmPurchaseOrderDetailManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmPurchaseOrderManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmOutputVoucher.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmOutputVoucherDetailManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmOutputVoucherManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmInputVoucherDetailManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmInputVoucherManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmInputVoucher.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PM.frmClosingInventory.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PRINTS.frmPrints.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.CASHBOOK.frmCashBookReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.DEBT.frmDetailDebtReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.REVENUE.frmProfitDetailReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.REVENUE.frmSummaryVoucherReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.DEBT.frmSummaryDebtReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.REVENUE.frmProfitReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.REVENUE.frmDailyReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.SALES.frmSalesOfProductReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.SALES.frmSalesOfCustomerReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.SALES.frmSalesOfStaffReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.STOCK.frmOutStockReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.STOCK.frmInStockReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.STOCK.frmSummaryStockReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.REPORTS.STOCK.frmStockCard.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.rptStockCard.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SALE.frmSalesOrder.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCampaign.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmChangePassword.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmChoosePrinter.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmBankAccount.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmColor.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmRequests.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCustomer.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmCustomerGroup.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmInputReason.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmInputType.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmOutputType.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmProduct.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmProductImage.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmQuantityUnit.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmSize.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmStore.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmSubGroup.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.FORMDIALOG.frmUser.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.ACC.frmVoucher.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.HP.frmSoftwareInfo.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MAIN.frmTest.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PAGE.ctrlUpdateSalesOrderFromExcelFile.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.frmLoginForm.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.frmMain.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmBankAccountManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmColorManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmCustomerManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmInputTypeManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmOutputTypeManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmProductManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmCampaignManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmQuantityUnitManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmReportManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmSizeManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmRequestsManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.MD.frmStoreManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SALE.frmQuoteVoucherDetailManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SALE.frmQuoteVoucherManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SALE.frmQuoteVoucher.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.frmProductUnitSearch.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.frmProductSearch.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.ProductSearchControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.frmCustomerSearch.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CustomerControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SEARCH.ProductStoreSearchControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CustomGridLookupEdit.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CustomerGroupControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.OutputTypeControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.ReportControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CategoryControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.SubGroupControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.OutputStatusControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.VoucherTypeControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.CampaignControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfirmPassword.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmProductInformation.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmPayment.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmSelectedCell.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmSplashScreen.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfirmStock.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmValidateImportExcel.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmPrintBarCode.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfigSystems.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmInputString.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.InputTypeControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.SysUserControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.DepartmentControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.SalesStatusControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfigDatabase.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmWaitingForm.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYS.frmNotificationManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmWebBrowser.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSFORM.frmConfigReport.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYS.frmPermissionUser.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYS.frmUserManager.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PAGE.ctrlProductImage.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.PAGE.ctrlProductQuantityUnit.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.Properties.Resources.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.SalesOrderStatusControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.StoreControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.RequestStatusControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.SYSCONTROL.VatTypeControl.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.csproj.GenerateResource.cache
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.exe.licenses
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.csproj.CoreCompileInputs.cache
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\img\logo-erp.png
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\img\logo-phong-kham.png
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\img\LogoCompany.jpg
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\LAYOUTS\init.txt
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptDebtSumValidation_Cus.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptDebtValidation_Cus.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptDebtValidation_CV.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptDebtValidation_Ven.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptInputVoucher_A4.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptInputVoucher_Return_A5.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVach2Tem_35x22.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVach2Tem_35x22_KG.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVach2Tem_KG.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVach2Tem.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVach3Tem.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVach3Tem_KG.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVachA4_KG.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVachA4.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVachA5_KG.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVachA5.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptMaVachA5Nho.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_80.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_A5_F.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_A4.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_A5_D.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_A5_K.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_BBKG_A4.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptOutputVoucher_BB_A4.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptPurchaseOrder_A4.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptQuoteVoucher_80.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptQuoteVoucher_A4.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptQuoteVoucher_A4_old.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptQuoteVoucher_A5_D.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptSummaryDebtCus.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptSummaryStock.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptVoucher_A4.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\PRINTS\rptVoucher_A5.rdlc
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.exe.config
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.exe
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.pdb
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.BO.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.DA.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Charts.v24.1.Core.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.CodeParser.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Data.Desktop.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Data.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.DataAccess.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.DataAccess.v24.1.UI.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Drawing.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Images.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Office.v24.1.Core.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Pdf.v24.1.Core.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.PivotGrid.v24.1.Core.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Printing.v24.1.Core.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.RichEdit.v24.1.Core.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Sparkline.v24.1.Core.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Utils.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Utils.v24.1.UI.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Xpo.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraBars.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v24.1.Extensions.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v24.1.UI.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v24.1.Wizard.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraEditors.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraGauges.v24.1.Core.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraGrid.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraLayout.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraNavBar.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraPivotGrid.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraPrinting.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraReports.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraReports.v24.1.Extensions.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraRichEdit.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraScheduler.v24.1.Core.Desktop.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraScheduler.v24.1.Core.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraScheduler.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraTreeList.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraVerticalGrid.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.AppCore.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.DataAccess.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.WebCore.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraDiagram.v24.1.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Diagram.v24.1.Core.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Pdf.v24.1.Drawing.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.DataVisualization.v24.1.Core.dll
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.BO.pdb
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\ClinicManagement.DA.pdb
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.DataAccess.pdb
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.AppCore.pdb
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.AppCore.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.AppCore.dll.config
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\Library.WebCore.pdb
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Charts.v24.1.Core.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Drawing.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Data.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.DataAccess.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.DataAccess.v24.1.UI.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Office.v24.1.Core.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Pdf.v24.1.Core.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.PivotGrid.v24.1.Core.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Printing.v24.1.Core.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.RichEdit.v24.1.Core.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Sparkline.v24.1.Core.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Data.Desktop.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Utils.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Utils.v24.1.UI.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Xpo.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraBars.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v24.1.UI.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraCharts.v24.1.Wizard.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraEditors.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraGauges.v24.1.Core.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraGrid.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraLayout.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraNavBar.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraPivotGrid.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraPrinting.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraReports.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraReports.v24.1.Extensions.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraRichEdit.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraScheduler.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraScheduler.v24.1.Core.Desktop.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraScheduler.v24.1.Core.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraTreeList.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraVerticalGrid.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraDiagram.v24.1.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Diagram.v24.1.Core.xml
+D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Pdf.v24.1.Drawing.xml
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.csproj.CopyComplete
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.exe
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.pdb
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.CL.Appointments.frmAppointmentEdit.resources

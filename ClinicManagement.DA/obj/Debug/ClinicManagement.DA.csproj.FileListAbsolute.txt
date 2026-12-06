@@ -1,0 +1,39 @@
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DA\bin\Debug\Library.DataAccess.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DA\bin\Debug\Library.WebCore.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DA\bin\Debug\Library.DataAccess.pdb
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DA\bin\Debug\Library.WebCore.pdb
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DA\obj\Debug\ClinicManagement.DA.csproj.AssemblyReference.cache
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DA\obj\Debug\ClinicManagement.DA.csproj.CoreCompileInputs.cache
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DA\obj\Debug\ClinicManagement.DA.csproj.CopyComplete
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DA\bin\Debug\ClinicManagement.DA.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DA\bin\Debug\ClinicManagement.DA.pdb
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DA\bin\Debug\ClinicManagement.BO.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DA\bin\Debug\ClinicManagement.BO.pdb
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DA\obj\Debug\ClinicManagement.DA.dll
+D:\D\SharedData\bac tien\ClinicManagement\DL.SaleApp.DA\obj\Debug\ClinicManagement.DA.pdb
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DA\bin\Debug\ClinicManagement.DA.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DA\bin\Debug\ClinicManagement.DA.pdb
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DA\bin\Debug\ClinicManagement.BO.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DA\bin\Debug\Library.DataAccess.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DA\bin\Debug\Library.WebCore.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DA\bin\Debug\ClinicManagement.BO.pdb
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DA\bin\Debug\Library.DataAccess.pdb
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DA\bin\Debug\Library.WebCore.pdb
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicManagement.DA.csproj.AssemblyReference.cache
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicManagement.DA.csproj.CoreCompileInputs.cache
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicManagement.DA.csproj.CopyComplete
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicManagement.DA.dll
+D:\D\SharedData\bac tien\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicManagement.DA.pdb
+D:\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicManagement.DA.csproj.AssemblyReference.cache
+D:\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicManagement.DA.csproj.CoreCompileInputs.cache
+D:\ClinicManagement\ClinicManagement.DA\bin\Debug\ClinicManagement.DA.dll
+D:\ClinicManagement\ClinicManagement.DA\bin\Debug\ClinicManagement.DA.pdb
+D:\ClinicManagement\ClinicManagement.DA\bin\Debug\ClinicManagement.BO.dll
+D:\ClinicManagement\ClinicManagement.DA\bin\Debug\Library.DataAccess.dll
+D:\ClinicManagement\ClinicManagement.DA\bin\Debug\Library.WebCore.dll
+D:\ClinicManagement\ClinicManagement.DA\bin\Debug\ClinicManagement.BO.pdb
+D:\ClinicManagement\ClinicManagement.DA\bin\Debug\Library.DataAccess.pdb
+D:\ClinicManagement\ClinicManagement.DA\bin\Debug\Library.WebCore.pdb
+D:\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicManagement.DA.csproj.CopyComplete
+D:\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicManagement.DA.dll
+D:\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicManagement.DA.pdb

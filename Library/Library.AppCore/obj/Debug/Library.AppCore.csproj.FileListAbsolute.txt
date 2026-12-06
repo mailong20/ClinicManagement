@@ -1,0 +1,278 @@
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.AssemblyReference.cache
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.ListBox.OrderList.resources
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Message.frmQuestionMessage.resources
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Product.frmProductQuickSearch.resources
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Message.frmWarningMessage.resources
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.User.ctrlDepartmentTree.resources
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.User.frmUserQuickSearch.resources
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.Forms.frmWaitDialog.resources
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.GridControl.frmQuickSearch.resources
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.Properties.Resources.resources
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.GenerateResource.cache
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.dll.licenses
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.CoreCompileInputs.cache
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\Library.AppCore.dll.config
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\Library.AppCore.XML
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\Library.AppCore.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\Library.AppCore.pdb
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.Data.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.Images.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.Office.v18.1.Core.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.Pdf.v18.1.Core.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.Printing.v18.1.Core.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.RichEdit.v18.1.Core.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.Utils.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.XtraBars.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.XtraEditors.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.XtraGrid.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.XtraPrinting.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.XtraRichEdit.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.XtraTreeList.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DriveInfoEx.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\Library.WebCore.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\Neurotec.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\Neurotec.Licensing.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\Library.DataAccess.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.Sparkline.v18.1.Core.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\DevExpress.XtraLayout.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\Library.WebCore.pdb
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\bin\Debug\Library.DataAccess.pdb
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.CopyComplete
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.dll
+D:\SourceCode\CSharp\SaleApplication-NgocNga\Library\Library.AppCore\obj\Debug\Library.AppCore.pdb
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.AppCore.dll.config
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.AppCore.XML
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.AppCore.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.AppCore.pdb
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.Data.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.Images.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.Office.v18.1.Core.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.Pdf.v18.1.Core.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.Printing.v18.1.Core.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.RichEdit.v18.1.Core.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.Utils.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.XtraBars.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.XtraEditors.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.XtraGrid.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.XtraPrinting.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.XtraRichEdit.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.XtraTreeList.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DriveInfoEx.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.WebCore.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Neurotec.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Neurotec.Licensing.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.DataAccess.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.Sparkline.v18.1.Core.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.XtraLayout.v18.1.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.WebCore.pdb
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.DataAccess.pdb
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.AssemblyReference.cache
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.ListBox.OrderList.resources
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Message.frmQuestionMessage.resources
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Product.frmProductQuickSearch.resources
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Message.frmWarningMessage.resources
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.User.ctrlDepartmentTree.resources
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.User.frmUserQuickSearch.resources
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.Forms.frmWaitDialog.resources
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.GridControl.frmQuickSearch.resources
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.Properties.Resources.resources
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.GenerateResource.cache
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.dll.licenses
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.CoreCompileInputs.cache
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.CopyComplete
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.dll
+D:\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.pdb
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.AppCore.dll.config
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.AppCore.XML
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.AppCore.dll
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.AppCore.pdb
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.WebCore.dll
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.DataAccess.dll
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.Sparkline.v18.1.Core.dll
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\DevExpress.XtraLayout.v18.1.dll
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.WebCore.pdb
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\bin\Debug\Library.DataAccess.pdb
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.AssemblyReference.cache
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.ListBox.OrderList.resources
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Message.frmQuestionMessage.resources
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Product.frmProductQuickSearch.resources
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Message.frmWarningMessage.resources
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.User.ctrlDepartmentTree.resources
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.User.frmUserQuickSearch.resources
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.Forms.frmWaitDialog.resources
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.GridControl.frmQuickSearch.resources
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.Properties.Resources.resources
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.GenerateResource.cache
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.dll.licenses
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.CoreCompileInputs.cache
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.CopyComplete
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.dll
+D:\D\SourceCode\CSharp\SaleApplication-LienHung\Library\Library.AppCore\obj\Debug\Library.AppCore.pdb
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.AppCore.dll.config
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.AppCore.XML
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.AppCore.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.AppCore.pdb
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Data.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Images.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Office.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Pdf.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Printing.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.RichEdit.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Utils.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraBars.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraEditors.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraGrid.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraPrinting.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraRichEdit.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraTreeList.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.WebCore.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.DataAccess.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Sparkline.v18.1.Core.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraLayout.v18.1.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.WebCore.pdb
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Data.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Office.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Pdf.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Printing.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.RichEdit.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Utils.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraBars.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraEditors.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraGrid.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraPrinting.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraRichEdit.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraTreeList.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.DataAccess.pdb
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Sparkline.v18.1.Core.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraLayout.v18.1.xml
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.Data.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.Data.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.Data.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.Data.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.Office.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.Office.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.Office.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.Office.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.Pdf.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.Pdf.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.Pdf.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.Pdf.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.Printing.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.Printing.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.Printing.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.Printing.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.RichEdit.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.RichEdit.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.RichEdit.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.RichEdit.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.Utils.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.Utils.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.Utils.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.Utils.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.XtraBars.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.XtraBars.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.XtraBars.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.XtraBars.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.XtraEditors.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.XtraEditors.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.XtraEditors.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.XtraEditors.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.XtraGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.XtraGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.XtraGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.XtraGrid.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.XtraPrinting.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.XtraPrinting.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.XtraPrinting.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.XtraPrinting.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.XtraRichEdit.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.XtraRichEdit.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.XtraRichEdit.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.XtraRichEdit.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.XtraTreeList.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.XtraTreeList.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.XtraTreeList.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.XtraTreeList.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.Sparkline.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.Sparkline.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.Sparkline.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.Sparkline.v18.1.Core.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\de\DevExpress.XtraLayout.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\es\DevExpress.XtraLayout.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ja\DevExpress.XtraLayout.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\bin\Debug\ru\DevExpress.XtraLayout.v18.1.resources.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.AssemblyReference.cache
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.ListBox.OrderList.resources
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Message.frmQuestionMessage.resources
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Product.frmProductQuickSearch.resources
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Message.frmWarningMessage.resources
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.User.ctrlDepartmentTree.resources
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.User.frmUserQuickSearch.resources
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.Forms.frmWaitDialog.resources
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.GridControl.frmQuickSearch.resources
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.Properties.Resources.resources
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.GenerateResource.cache
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.dll.licenses
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.CoreCompileInputs.cache
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.CopyComplete
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.dll
+D:\D\SharedData\bac tien\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.pdb
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.AppCore.dll.config
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.AppCore.XML
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.AppCore.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.AppCore.pdb
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Data.Desktop.v24.1.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Data.v24.1.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Drawing.v24.1.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Images.v24.1.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Office.v24.1.Core.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Pdf.v24.1.Core.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Printing.v24.1.Core.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.RichEdit.v24.1.Core.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Utils.v24.1.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraBars.v24.1.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraEditors.v24.1.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraGrid.v24.1.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraPrinting.v24.1.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraRichEdit.v24.1.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraTreeList.v24.1.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.WebCore.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.DataAccess.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Pdf.v24.1.Drawing.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Sparkline.v24.1.Core.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraLayout.v24.1.dll
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.WebCore.pdb
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Drawing.v24.1.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Data.v24.1.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Office.v24.1.Core.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Pdf.v24.1.Core.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Printing.v24.1.Core.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.RichEdit.v24.1.Core.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Data.Desktop.v24.1.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Utils.v24.1.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraBars.v24.1.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraEditors.v24.1.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraGrid.v24.1.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraPrinting.v24.1.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraRichEdit.v24.1.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraTreeList.v24.1.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\Library.DataAccess.pdb
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Pdf.v24.1.Drawing.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.Sparkline.v24.1.Core.xml
+D:\ClinicManagement\Library\Library.AppCore\bin\Debug\DevExpress.XtraLayout.v24.1.xml
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.AssemblyReference.cache
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.ListBox.OrderList.resources
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Message.frmQuestionMessage.resources
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Product.frmProductQuickSearch.resources
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.Message.frmWarningMessage.resources
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.User.ctrlDepartmentTree.resources
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.User.frmUserQuickSearch.resources
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.Forms.frmWaitDialog.resources
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.CustomControls.GridControl.frmQuickSearch.resources
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.Properties.Resources.resources
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.GenerateResource.cache
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.dll.licenses
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.CoreCompileInputs.cache
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.CopyComplete
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.dll
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.pdb

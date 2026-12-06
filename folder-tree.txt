@@ -1,0 +1,1915 @@
+Folder PATH listing for volume MEDIA
+Volume serial number is 00000245 90FF:6800
+D:\CLINICMANAGEMENT
+|   .dockerignore
+|   ClinicManagement.sln
+|   LibCsharp.rar
+|   
++---.vs
+|   +---ClinicManagement
+|   |   +---v16
+|   |   \---v17
+|   |           .suo
+|   |           DocumentLayout.json
+|   |           fileList.bin
+|   |           
+|   +---ProjectEvaluation
+|   |       saleapplication.metadata.v5.2
+|   |       saleapplication.projects.v5.2
+|   |       
+|   \---SaleApplication
+|       +---DesignTimeBuild
+|       |       .dtbcache.v2
+|       |       
+|       +---FileContentIndex
+|       |   |   59fe15ee-b64b-44f2-a94e-6f848c87ae08.vsidx
+|       |   |   df06e803-3602-45cf-8b3a-6dadf5995a86.vsidx
+|       |   |   read.lock
+|       |   |   
+|       |   \---merges
+|       +---v16
+|       |       .suo
+|       |       
+|       \---v17
+|               .futdcache.v2
+|               .suo
+|               fileList.bin
+|               
++---ClinicManagement.BO
+|   |   ClinicManagement.BO.csproj
+|   |   
+|   +---ACC
+|   |       Requests.cs
+|   |       Voucher.cs
+|   |       VoucherDetail.cs
+|   |       
+|   +---bin
+|   |   +---Debug
+|   |   |       ClinicManagement.BO.dll
+|   |   |       ClinicManagement.BO.pdb
+|   |   |       
+|   |   \---Release
+|   +---CL
+|   |       Appointment.cs
+|   |       
+|   +---MD
+|   |       BankAccount.cs
+|   |       Campaign.cs
+|   |       Campaign.Custom.cs
+|   |       CampainDetail.cs
+|   |       Category.cs
+|   |       Color.cs
+|   |       Customer.cs
+|   |       CustomerGroup.cs
+|   |       CustomerGroupPriceLevelDto.cs
+|   |       InputType.cs
+|   |       OutputType.cs
+|   |       PriceList.cs
+|   |       PriceListCustomerGroup.cs
+|   |       Product.cs
+|   |       Product.Custom.cs
+|   |       ProductImage.cs
+|   |       ProductUnit.cs
+|   |       Promotion.cs
+|   |       PromotionDetail.cs
+|   |       QuantityUnit.cs
+|   |       Report.cs
+|   |       Size.cs
+|   |       Store.cs
+|   |       SubGroup.cs
+|   |       VatType.cs
+|   |       VoucherType.cs
+|   |       
+|   +---obj
+|   |   \---Debug
+|   |       |   .NETFramework,Version=v4.6.AssemblyAttributes.cs
+|   |       |   ClinicManagement.BO.csproj.CoreCompileInputs.cache
+|   |       |   ClinicManagement.BO.csproj.FileListAbsolute.txt
+|   |       |   ClinicManagement.BO.dll
+|   |       |   ClinicManagement.BO.pdb
+|   |       |   DesignTimeResolveAssemblyReferencesInput.cache
+|   |       |   DL.SaleApp.BO.csproj.AssemblyReference.cache
+|   |       |   DL.SaleApp.BO.csproj.CoreCompileInputs.cache
+|   |       |   DL.SaleApp.BO.csproj.FileListAbsolute.txt
+|   |       |   
+|   |       \---TempPE
+|   +---PM
+|   |       InputVoucher.cs
+|   |       InputVoucherDetail.cs
+|   |       OutputVoucher.cs
+|   |       OutputVoucherDetail.cs
+|   |       PurchaseOrder.cs
+|   |       PurchaseOrderDetail.cs
+|   |       
+|   +---Properties
+|   |       AssemblyInfo.cs
+|   |       
+|   +---SM
+|   |       QuoteVoucher.cs
+|   |       QuoteVoucherDetail.cs
+|   |       SaleOrder.cs
+|   |       SaleOrderDetail.cs
+|   |       
+|   \---SYS
+|           ConfigSystems.cs
+|           Notification.cs
+|           PermissionUser.cs
+|           User.cs
+|           
++---ClinicManagement.DA
+|   |   ClinicManagement.DA.csproj
+|   |   DA_SystemCore.cs
+|   |   
+|   +---ACC
+|   |       DA_Requests.cs
+|   |       DA_Voucher.cs
+|   |       DA_VoucherDetail.cs
+|   |       
+|   +---bin
+|   |   +---Debug
+|   |   \---Release
+|   +---CL
+|   |       DA_Appointment.cs
+|   |       
+|   +---MD
+|   |       DA_BankAccount.cs
+|   |       DA_Campaign.cs
+|   |       DA_CampaignDetail.cs
+|   |       DA_Category.cs
+|   |       DA_Color.cs
+|   |       DA_Customer.cs
+|   |       DA_CustomerGroup.cs
+|   |       DA_InputType.cs
+|   |       DA_OutputType.cs
+|   |       DA_PriceList.cs
+|   |       DA_Product.cs
+|   |       DA_ProductImage.cs
+|   |       DA_ProductStore.cs
+|   |       DA_ProductUnit.cs
+|   |       DA_Promotion.cs
+|   |       DA_PromotionDetail.cs
+|   |       DA_QuantityUnit.cs
+|   |       DA_Report.cs
+|   |       DA_Size.cs
+|   |       DA_Store.cs
+|   |       DA_SubGroup.cs
+|   |       DA_VoucherType.cs
+|   |       
+|   +---obj
+|   |   \---Debug
+|   |       |   .NETFramework,Version=v4.6.AssemblyAttributes.cs
+|   |       |   ClinicManagement.DA.csproj.AssemblyReference.cache
+|   |       |   ClinicManagement.DA.csproj.CoreCompileInputs.cache
+|   |       |   ClinicManagement.DA.csproj.FileListAbsolute.txt
+|   |       |   DesignTimeResolveAssemblyReferencesInput.cache
+|   |       |   DL.SaleApp.DA.csproj.AssemblyReference.cache
+|   |       |   DL.SaleApp.DA.csproj.CopyComplete
+|   |       |   DL.SaleApp.DA.csproj.CoreCompileInputs.cache
+|   |       |   DL.SaleApp.DA.csproj.FileListAbsolute.txt
+|   |       |   
+|   |       \---TempPE
+|   +---PM
+|   |       DA_InputVoucher.cs
+|   |       DA_InputVoucherDetail.cs
+|   |       DA_OutputVoucher.cs
+|   |       DA_OutputVoucherDetail.cs
+|   |       DA_PurchaseOrder.cs
+|   |       DA_PurchaseOrderDetail.cs
+|   |       
+|   +---Properties
+|   |       AssemblyInfo.cs
+|   |       
+|   +---SM
+|   |       DA_QuoteVoucher.cs
+|   |       DA_QuoteVoucherDetail.cs
+|   |       DA_SalesOrder.cs
+|   |       DA_SalesOrderDetail.cs
+|   |       
+|   \---SYS
+|           DA_ConfigSystems.cs
+|           DA_Notification.cs
+|           DA_PermissionUser.cs
+|           DA_User.cs
+|           
++---ClinicManagement.DUI
+|   |   App.config
+|   |   ClinicManagement.DUI.csproj
+|   |   ClinicManagement.DUI.csproj.user
+|   |   Globals.cs
+|   |   GridLayoutHelper.cs
+|   |   hospital.ico
+|   |   packages.config
+|   |   Program.cs
+|   |   SalesApp.ico
+|   |   
+|   +---ACC
+|   |       frmVoucher.cs
+|   |       frmVoucher.Designer.cs
+|   |       frmVoucher.resx
+|   |       frmVoucherManager.cs
+|   |       frmVoucherManager.Designer.cs
+|   |       frmVoucherManager.resx
+|   |       
+|   +---bin
+|   |   +---Debug
+|   |   |   |   ClinicManagement.BO.dll
+|   |   |   |   ClinicManagement.BO.pdb
+|   |   |   |   ClinicManagement.DA.dll
+|   |   |   |   ClinicManagement.DA.pdb
+|   |   |   |   ClinicManagement.exe
+|   |   |   |   ClinicManagement.exe.Config
+|   |   |   |   ClinicManagement.pdb
+|   |   |   |   DevExpress.Charts.v18.1.Core.dll
+|   |   |   |   DevExpress.CodeParser.v18.1.dll
+|   |   |   |   DevExpress.Data.v18.1.dll
+|   |   |   |   DevExpress.Data.v18.1.xml
+|   |   |   |   DevExpress.DataAccess.v18.1.dll
+|   |   |   |   DevExpress.DataAccess.v18.1.UI.dll
+|   |   |   |   DevExpress.DataAccess.v18.1.UI.xml
+|   |   |   |   DevExpress.DataAccess.v18.1.xml
+|   |   |   |   DevExpress.Diagram.v18.1.Core.dll
+|   |   |   |   DevExpress.Diagram.v18.1.Core.xml
+|   |   |   |   DevExpress.Images.v18.1.dll
+|   |   |   |   DevExpress.Office.v18.1.Core.dll
+|   |   |   |   DevExpress.Office.v18.1.Core.xml
+|   |   |   |   DevExpress.Pdf.v18.1.Core.dll
+|   |   |   |   DevExpress.Pdf.v18.1.Core.xml
+|   |   |   |   DevExpress.PivotGrid.v18.1.Core.dll
+|   |   |   |   DevExpress.PivotGrid.v18.1.Core.xml
+|   |   |   |   DevExpress.Printing.v18.1.Core.dll
+|   |   |   |   DevExpress.Printing.v18.1.Core.xml
+|   |   |   |   DevExpress.RichEdit.v18.1.Core.dll
+|   |   |   |   DevExpress.RichEdit.v18.1.Core.xml
+|   |   |   |   DevExpress.Sparkline.v18.1.Core.dll
+|   |   |   |   DevExpress.Sparkline.v18.1.Core.xml
+|   |   |   |   DevExpress.Utils.v18.1.dll
+|   |   |   |   DevExpress.Utils.v18.1.UI.dll
+|   |   |   |   DevExpress.Utils.v18.1.UI.xml
+|   |   |   |   DevExpress.Utils.v18.1.xml
+|   |   |   |   DevExpress.Xpo.v18.1.dll
+|   |   |   |   DevExpress.Xpo.v18.1.xml
+|   |   |   |   DevExpress.XtraBars.v18.1.dll
+|   |   |   |   DevExpress.XtraBars.v18.1.xml
+|   |   |   |   DevExpress.XtraCharts.v18.1.dll
+|   |   |   |   DevExpress.XtraCharts.v18.1.Extensions.dll
+|   |   |   |   DevExpress.XtraCharts.v18.1.UI.dll
+|   |   |   |   DevExpress.XtraCharts.v18.1.UI.xml
+|   |   |   |   DevExpress.XtraCharts.v18.1.Wizard.dll
+|   |   |   |   DevExpress.XtraCharts.v18.1.Wizard.xml
+|   |   |   |   DevExpress.XtraCharts.v18.1.xml
+|   |   |   |   DevExpress.XtraDiagram.v18.1.dll
+|   |   |   |   DevExpress.XtraDiagram.v18.1.xml
+|   |   |   |   DevExpress.XtraEditors.v18.1.dll
+|   |   |   |   DevExpress.XtraEditors.v18.1.xml
+|   |   |   |   DevExpress.XtraGauges.v18.1.Core.dll
+|   |   |   |   DevExpress.XtraGauges.v18.1.Core.xml
+|   |   |   |   DevExpress.XtraGrid.v18.1.dll
+|   |   |   |   DevExpress.XtraGrid.v18.1.xml
+|   |   |   |   DevExpress.XtraLayout.v18.1.dll
+|   |   |   |   DevExpress.XtraLayout.v18.1.xml
+|   |   |   |   DevExpress.XtraNavBar.v18.1.dll
+|   |   |   |   DevExpress.XtraNavBar.v18.1.xml
+|   |   |   |   DevExpress.XtraPivotGrid.v18.1.dll
+|   |   |   |   DevExpress.XtraPivotGrid.v18.1.xml
+|   |   |   |   DevExpress.XtraPrinting.v18.1.dll
+|   |   |   |   DevExpress.XtraPrinting.v18.1.xml
+|   |   |   |   DevExpress.XtraReports.v18.1.dll
+|   |   |   |   DevExpress.XtraReports.v18.1.Extensions.dll
+|   |   |   |   DevExpress.XtraReports.v18.1.Extensions.xml
+|   |   |   |   DevExpress.XtraReports.v18.1.xml
+|   |   |   |   DevExpress.XtraRichEdit.v18.1.dll
+|   |   |   |   DevExpress.XtraRichEdit.v18.1.xml
+|   |   |   |   DevExpress.XtraScheduler.v18.1.Core.dll
+|   |   |   |   DevExpress.XtraScheduler.v18.1.Core.xml
+|   |   |   |   DevExpress.XtraScheduler.v18.1.dll
+|   |   |   |   DevExpress.XtraScheduler.v18.1.xml
+|   |   |   |   DevExpress.XtraTreeList.v18.1.dll
+|   |   |   |   DevExpress.XtraTreeList.v18.1.xml
+|   |   |   |   DevExpress.XtraVerticalGrid.v18.1.dll
+|   |   |   |   DevExpress.XtraVerticalGrid.v18.1.xml
+|   |   |   |   DriveInfoEx.dll
+|   |   |   |   GenCode128.dll
+|   |   |   |   HtmlAgilityPack.dll
+|   |   |   |   Library.AppCore.dll
+|   |   |   |   Library.AppCore.dll.config
+|   |   |   |   Library.AppCore.pdb
+|   |   |   |   Library.AppCore.xml
+|   |   |   |   Library.DataAccess.dll
+|   |   |   |   Library.DataAccess.pdb
+|   |   |   |   Library.WebCore.dll
+|   |   |   |   Library.WebCore.pdb
+|   |   |   |   Microsoft.ReportViewer.Common.dll
+|   |   |   |   Microsoft.ReportViewer.DataVisualization.dll
+|   |   |   |   Microsoft.ReportViewer.ProcessingObjectModel.dll
+|   |   |   |   Microsoft.ReportViewer.WinForms.dll
+|   |   |   |   Microsoft.SqlServer.Types.dll
+|   |   |   |   MySql.Data.dll
+|   |   |   |   Neurotec.dll
+|   |   |   |   Neurotec.Licensing.dll
+|   |   |   |   Newtonsoft.Json.dll
+|   |   |   |   Newtonsoft.Json.xml
+|   |   |   |   System.Data.Linq.dll
+|   |   |   |   Tulpep.NotificationWindow.dll
+|   |   |   |   
+|   |   |   +---de
+|   |   |   |       DevExpress.Data.v18.1.resources.dll
+|   |   |   |       DevExpress.DataAccess.v18.1.resources.dll
+|   |   |   |       DevExpress.DataAccess.v18.1.UI.resources.dll
+|   |   |   |       DevExpress.Diagram.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Office.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Pdf.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.PivotGrid.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Printing.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.RichEdit.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Sparkline.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Utils.v18.1.resources.dll
+|   |   |   |       DevExpress.Utils.v18.1.UI.resources.dll
+|   |   |   |       DevExpress.Xpo.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraBars.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraCharts.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraCharts.v18.1.Wizard.resources.dll
+|   |   |   |       DevExpress.XtraEditors.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraGauges.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.XtraGrid.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraLayout.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraNavBar.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraPivotGrid.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraPrinting.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraReports.v18.1.Extensions.resources.dll
+|   |   |   |       DevExpress.XtraReports.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraRichEdit.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraScheduler.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.XtraScheduler.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraTreeList.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraVerticalGrid.v18.1.resources.dll
+|   |   |   |       
+|   |   |   +---es
+|   |   |   |       DevExpress.Data.v18.1.resources.dll
+|   |   |   |       DevExpress.DataAccess.v18.1.resources.dll
+|   |   |   |       DevExpress.DataAccess.v18.1.UI.resources.dll
+|   |   |   |       DevExpress.Diagram.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Office.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Pdf.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.PivotGrid.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Printing.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.RichEdit.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Sparkline.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Utils.v18.1.resources.dll
+|   |   |   |       DevExpress.Utils.v18.1.UI.resources.dll
+|   |   |   |       DevExpress.Xpo.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraBars.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraCharts.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraCharts.v18.1.Wizard.resources.dll
+|   |   |   |       DevExpress.XtraEditors.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraGauges.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.XtraGrid.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraLayout.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraNavBar.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraPivotGrid.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraPrinting.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraReports.v18.1.Extensions.resources.dll
+|   |   |   |       DevExpress.XtraReports.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraRichEdit.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraScheduler.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.XtraScheduler.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraTreeList.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraVerticalGrid.v18.1.resources.dll
+|   |   |   |       
+|   |   |   +---img
+|   |   |   |       logo-erp.png
+|   |   |   |       logo-phong-kham.png
+|   |   |   |       LogoCompany.jpg
+|   |   |   |       
+|   |   |   +---ja
+|   |   |   |       DevExpress.Data.v18.1.resources.dll
+|   |   |   |       DevExpress.DataAccess.v18.1.resources.dll
+|   |   |   |       DevExpress.DataAccess.v18.1.UI.resources.dll
+|   |   |   |       DevExpress.Diagram.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Office.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Pdf.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.PivotGrid.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Printing.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.RichEdit.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Sparkline.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Utils.v18.1.resources.dll
+|   |   |   |       DevExpress.Utils.v18.1.UI.resources.dll
+|   |   |   |       DevExpress.Xpo.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraBars.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraCharts.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraCharts.v18.1.Wizard.resources.dll
+|   |   |   |       DevExpress.XtraEditors.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraGauges.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.XtraGrid.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraLayout.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraNavBar.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraPivotGrid.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraPrinting.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraReports.v18.1.Extensions.resources.dll
+|   |   |   |       DevExpress.XtraReports.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraRichEdit.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraScheduler.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.XtraScheduler.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraTreeList.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraVerticalGrid.v18.1.resources.dll
+|   |   |   |       
+|   |   |   +---LAYOUTS
+|   |   |   |       1_bao-cao-cong-no.xml
+|   |   |   |       1_bao-cao-quy-tien.xml
+|   |   |   |       1_danh-muc-bieu-mau,-in-an.xml
+|   |   |   |       1_danh-muc-don-vi-tinh.xml
+|   |   |   |       1_danh-muc-kho.xml
+|   |   |   |       1_danh-muc-loai-phieu-thu-chi.xml
+|   |   |   |       1_danh-muc-mau-sac.xml
+|   |   |   |       1_danh-muc-nhan-vien.xml
+|   |   |   |       1_danh-muc-size.xml
+|   |   |   |       1_danh-muc-so-tai-khoan.xml
+|   |   |   |       1_danh-sach-phieu-nhap.xml
+|   |   |   |       1_danh-sach-phieu-xuat.xml
+|   |   |   |       1_hinh-thuc-nhap.xml
+|   |   |   |       1_hinh-thuc-xuat.xml
+|   |   |   |       1_hoa-don-ban-hang.xml
+|   |   |   |       1_phieu-chi.xml
+|   |   |   |       1_phieu-dat-hang-ncc.xml
+|   |   |   |       1_phieu-dat-hang.xml
+|   |   |   |       1_phieu-thu.xml
+|   |   |   |       1_the-kho.xml
+|   |   |   |       danh-sach-phieu-xuat.xml
+|   |   |   |       frmOutputVoucherManager.xml
+|   |   |   |       frmQuoteVoucherManager.xml
+|   |   |   |       hoa-don-ban-hang.xml
+|   |   |   |       init.txt
+|   |   |   |       
+|   |   |   +---PRINTS
+|   |   |   |       rptDebtSumValidation_Cus.rdlc
+|   |   |   |       rptDebtValidation_Cus.rdlc
+|   |   |   |       rptDebtValidation_CV.rdlc
+|   |   |   |       rptDebtValidation_Ven.rdlc
+|   |   |   |       rptInputVoucher_A4.rdlc
+|   |   |   |       rptInputVoucher_Return_A5.rdlc
+|   |   |   |       rptMaVach2Tem.rdlc
+|   |   |   |       rptMaVach2Tem_35x22.rdlc
+|   |   |   |       rptMaVach2Tem_35x22_KG.rdlc
+|   |   |   |       rptMaVach2Tem_KG.rdlc
+|   |   |   |       rptMaVach3Tem.rdlc
+|   |   |   |       rptMaVach3Tem_KG.rdlc
+|   |   |   |       rptMaVachA4.rdlc
+|   |   |   |       rptMaVachA4_KG.rdlc
+|   |   |   |       rptMaVachA5.rdlc
+|   |   |   |       rptMaVachA5Nho.rdlc
+|   |   |   |       rptMaVachA5_KG.rdlc
+|   |   |   |       rptOutputVoucher_80 - Copy.rdlc
+|   |   |   |       rptOutputVoucher_80.rdlc
+|   |   |   |       rptOutputVoucher_A4.rdlc
+|   |   |   |       rptOutputVoucher_A5_D.rdlc
+|   |   |   |       rptOutputVoucher_A5_F.rdlc
+|   |   |   |       rptOutputVoucher_A5_K.rdlc
+|   |   |   |       rptOutputVoucher_BBKG_A4.rdlc
+|   |   |   |       rptOutputVoucher_BB_A4.rdlc
+|   |   |   |       rptPurchaseOrder_A4.rdlc
+|   |   |   |       rptQuoteVoucher_80.rdlc
+|   |   |   |       rptQuoteVoucher_A4.rdlc
+|   |   |   |       rptQuoteVoucher_A4_old.rdlc
+|   |   |   |       rptQuoteVoucher_A5_D.rdlc
+|   |   |   |       rptSummaryDebtCus.rdlc
+|   |   |   |       rptSummaryStock.rdlc
+|   |   |   |       rptVoucher_A4.rdlc
+|   |   |   |       rptVoucher_A5.rdlc
+|   |   |   |       
+|   |   |   +---ru
+|   |   |   |       DevExpress.Data.v18.1.resources.dll
+|   |   |   |       DevExpress.DataAccess.v18.1.resources.dll
+|   |   |   |       DevExpress.DataAccess.v18.1.UI.resources.dll
+|   |   |   |       DevExpress.Diagram.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Office.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Pdf.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.PivotGrid.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Printing.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.RichEdit.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Sparkline.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.Utils.v18.1.resources.dll
+|   |   |   |       DevExpress.Utils.v18.1.UI.resources.dll
+|   |   |   |       DevExpress.Xpo.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraBars.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraCharts.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraCharts.v18.1.Wizard.resources.dll
+|   |   |   |       DevExpress.XtraEditors.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraGauges.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.XtraGrid.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraLayout.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraNavBar.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraPivotGrid.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraPrinting.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraReports.v18.1.Extensions.resources.dll
+|   |   |   |       DevExpress.XtraReports.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraRichEdit.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraScheduler.v18.1.Core.resources.dll
+|   |   |   |       DevExpress.XtraScheduler.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraTreeList.v18.1.resources.dll
+|   |   |   |       DevExpress.XtraVerticalGrid.v18.1.resources.dll
+|   |   |   |       
+|   |   |   \---Temp
+|   |   \---Release
+|   +---CL
+|   |   \---Appointments
+|   |           frmAppointmentManager.cs
+|   |           frmAppointmentManager.Designer.cs
+|   |           frmAppointmentManager.resx
+|   |           
+|   +---DATA
+|   |       DataSet1.cs
+|   |       DataSet1.Designer.cs
+|   |       DataSet1.xsc
+|   |       DataSet1.xsd
+|   |       DataSet1.xss
+|   |       dcQL.dbml
+|   |       dcQL.dbml.layout
+|   |       dcQL.designer.cs
+|   |       
+|   +---DEVREPORTS
+|   |       reportOutputVoucher_A5_L.cs
+|   |       reportOutputVoucher_A5_L.Designer.cs
+|   |       rptInputVoucherManager.cs
+|   |       rptInputVoucherManager.resx
+|   |       rptOutputVoucherMannager.cs
+|   |       rptOutputVoucherMannager.resx
+|   |       
+|   +---FORMDIALOG
+|   |       frmBankAccount.cs
+|   |       frmBankAccount.Designer.cs
+|   |       frmBankAccount.resx
+|   |       frmCampaign.cs
+|   |       frmCampaign.Designer.cs
+|   |       frmCampaign.resx
+|   |       frmCategory.cs
+|   |       frmCategory.Designer.cs
+|   |       frmCategory.resx
+|   |       frmChangePassword.cs
+|   |       frmChangePassword.Designer.cs
+|   |       frmChangePassword.resx
+|   |       frmChoosePrinter.cs
+|   |       frmChoosePrinter.Designer.cs
+|   |       frmChoosePrinter.resx
+|   |       frmColor.cs
+|   |       frmColor.Designer.cs
+|   |       frmColor.resx
+|   |       frmCostPriceList.cs
+|   |       frmCostPriceList.Designer.cs
+|   |       frmCostPriceList.resx
+|   |       frmCustomer.cs
+|   |       frmCustomer.Designer.cs
+|   |       frmCustomer.resx
+|   |       frmCustomerGroup.cs
+|   |       frmCustomerGroup.Designer.cs
+|   |       frmCustomerGroup.resx
+|   |       frmInputReason.cs
+|   |       frmInputReason.Designer.cs
+|   |       frmInputReason.resx
+|   |       frmInputType.cs
+|   |       frmInputType.Designer.cs
+|   |       frmInputType.resx
+|   |       frmOutputType.cs
+|   |       frmOutputType.Designer.cs
+|   |       frmOutputType.resx
+|   |       frmPriceLevel.cs
+|   |       frmPriceLevel.Designer.cs
+|   |       frmPriceLevel.resx
+|   |       frmPriceList.cs
+|   |       frmPriceList.Designer.cs
+|   |       frmPriceList.resx
+|   |       frmProduct.cs
+|   |       frmProduct.Designer.cs
+|   |       frmProduct.resx
+|   |       frmProductImage.cs
+|   |       frmProductImage.Designer.cs
+|   |       frmProductImage.resx
+|   |       frmPromotion.cs
+|   |       frmPromotion.Designer.cs
+|   |       frmPromotion.resx
+|   |       frmQuantityUnit.cs
+|   |       frmQuantityUnit.Designer.cs
+|   |       frmQuantityUnit.resx
+|   |       frmReport.cs
+|   |       frmReport.Designer.cs
+|   |       frmReport.resx
+|   |       frmRequests.cs
+|   |       frmRequests.Designer.cs
+|   |       frmRequests.resx
+|   |       frmSize.cs
+|   |       frmSize.Designer.cs
+|   |       frmSize.resx
+|   |       frmStore.cs
+|   |       frmStore.Designer.cs
+|   |       frmStore.resx
+|   |       frmSubGroup.cs
+|   |       frmSubGroup.Designer.cs
+|   |       frmSubGroup.resx
+|   |       frmUser.cs
+|   |       frmUser.Designer.cs
+|   |       frmUser.resx
+|   |       frmVoucherType.cs
+|   |       frmVoucherType.Designer.cs
+|   |       frmVoucherType.resx
+|   |       
+|   +---HP
+|   |       frmSoftwareInfo.cs
+|   |       frmSoftwareInfo.Designer.cs
+|   |       frmSoftwareInfo.resx
+|   |       
+|   +---img
+|   |       logo-erp.png
+|   |       logo-phong-kham.png
+|   |       LogoCompany.jpg
+|   |       
+|   +---LAYOUTS
+|   |       init.txt
+|   |       
+|   +---MAIN
+|   |       frmDashboard.cs
+|   |       frmDashboard.designer.cs
+|   |       frmDashboard.resx
+|   |       frmLoginForm.cs
+|   |       frmLoginForm.Designer.cs
+|   |       frmLoginForm.resx
+|   |       frmMain.cs
+|   |       frmMain.Designer.cs
+|   |       frmMain.resx
+|   |       frmTest.cs
+|   |       frmTest.Designer.cs
+|   |       frmTest.resx
+|   |       
+|   +---MD
+|   |       frmBankAccountManager.cs
+|   |       frmBankAccountManager.Designer.cs
+|   |       frmBankAccountManager.resx
+|   |       frmCampaignManager.cs
+|   |       frmCampaignManager.Designer.cs
+|   |       frmCampaignManager.resx
+|   |       frmColorManager.cs
+|   |       frmColorManager.Designer.cs
+|   |       frmColorManager.resx
+|   |       frmCostPriceListManager.cs
+|   |       frmCostPriceListManager.Designer.cs
+|   |       frmCostPriceListManager.resx
+|   |       frmCustomerManager.cs
+|   |       frmCustomerManager.Designer.cs
+|   |       frmCustomerManager.resx
+|   |       frmInputTypeManager.cs
+|   |       frmInputTypeManager.Designer.cs
+|   |       frmInputTypeManager.resx
+|   |       frmOutputTypeManager.cs
+|   |       frmOutputTypeManager.Designer.cs
+|   |       frmOutputTypeManager.resx
+|   |       frmPriceListManager.cs
+|   |       frmPriceListManager.Designer.cs
+|   |       frmPriceListManager.resx
+|   |       frmProductManager.cs
+|   |       frmProductManager.Designer.cs
+|   |       frmProductManager.resx
+|   |       frmPromotionManager.cs
+|   |       frmPromotionManager.Designer.cs
+|   |       frmPromotionManager.resx
+|   |       frmQuantityUnitManager.cs
+|   |       frmQuantityUnitManager.Designer.cs
+|   |       frmQuantityUnitManager.resx
+|   |       frmReportManager.cs
+|   |       frmReportManager.Designer.cs
+|   |       frmReportManager.resx
+|   |       frmRequestsManager.cs
+|   |       frmRequestsManager.Designer.cs
+|   |       frmRequestsManager.resx
+|   |       frmSizeManager.cs
+|   |       frmSizeManager.Designer.cs
+|   |       frmSizeManager.resx
+|   |       frmStoreManager.cs
+|   |       frmStoreManager.Designer.cs
+|   |       frmStoreManager.resx
+|   |       frmVoucherTypeManager.cs
+|   |       frmVoucherTypeManager.Designer.cs
+|   |       frmVoucherTypeManager.resx
+|   |       reportCostProduct.cs
+|   |       reportCostProduct.resx
+|   |       
+|   +---obj
+|   |   \---Debug
+|   |       |   .NETFramework,Version=v4.6.AssemblyAttributes.cs
+|   |       |   ClinicManagement.DUI.ACC.frmVoucher.resources
+|   |       |   ClinicManagement.DUI.ACC.frmVoucherManager.resources
+|   |       |   ClinicManagement.DUI.CLINICAL.frmAppointmentManager.resources
+|   |       |   ClinicManagement.DUI.csproj.AssemblyReference.cache
+|   |       |   ClinicManagement.DUI.csproj.CopyComplete
+|   |       |   ClinicManagement.DUI.csproj.CoreCompileInputs.cache
+|   |       |   ClinicManagement.DUI.csproj.FileListAbsolute.txt
+|   |       |   ClinicManagement.DUI.csproj.GenerateResource.cache
+|   |       |   ClinicManagement.DUI.DEVREPORTS.rptInputVoucherManager.resources
+|   |       |   ClinicManagement.DUI.DEVREPORTS.rptOutputVoucherMannager.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmBankAccount.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmCampaign.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmCategory.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmChangePassword.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmChoosePrinter.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmColor.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmCostPriceList.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmCustomer.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmCustomerGroup.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmInputReason.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmInputType.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmOutputType.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmPriceLevel.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmPriceList.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmProduct.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmProductImage.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmPromotion.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmQuantityUnit.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmReport.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmRequests.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmSize.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmStore.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmSubGroup.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmUser.resources
+|   |       |   ClinicManagement.DUI.FORMDIALOG.frmVoucherType.resources
+|   |       |   ClinicManagement.DUI.frmLoginForm.resources
+|   |       |   ClinicManagement.DUI.frmMain.resources
+|   |       |   ClinicManagement.DUI.HP.frmSoftwareInfo.resources
+|   |       |   ClinicManagement.DUI.MAIN.frmDashboard.resources
+|   |       |   ClinicManagement.DUI.MAIN.frmTest.resources
+|   |       |   ClinicManagement.DUI.MD.frmBankAccountManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmCampaignManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmColorManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmCostPriceListManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmCustomerManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmInputTypeManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmOutputTypeManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmPriceListManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmProductManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmPromotionManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmQuantityUnitManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmReportManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmRequestsManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmSizeManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmStoreManager.resources
+|   |       |   ClinicManagement.DUI.MD.frmVoucherTypeManager.resources
+|   |       |   ClinicManagement.DUI.PAGE.ctrlProductImage.resources
+|   |       |   ClinicManagement.DUI.PAGE.ctrlProductQuantityUnit.resources
+|   |       |   ClinicManagement.DUI.PAGE.ctrlUpdateSalesOrderFromExcelFile.resources
+|   |       |   ClinicManagement.DUI.PM.frmClosingInventory.resources
+|   |       |   ClinicManagement.DUI.PM.frmInputVoucher.resources
+|   |       |   ClinicManagement.DUI.PM.frmInputVoucherDetailManager.resources
+|   |       |   ClinicManagement.DUI.PM.frmInputVoucherManager.resources
+|   |       |   ClinicManagement.DUI.PM.frmOutputVoucher.resources
+|   |       |   ClinicManagement.DUI.PM.frmOutputVoucherDetailManager.resources
+|   |       |   ClinicManagement.DUI.PM.frmOutputVoucherManager.resources
+|   |       |   ClinicManagement.DUI.PM.frmPurchaseOrder.resources
+|   |       |   ClinicManagement.DUI.PM.frmPurchaseOrderDetailManager.resources
+|   |       |   ClinicManagement.DUI.PM.frmPurchaseOrderManager.resources
+|   |       |   ClinicManagement.DUI.PM.frmQuickInputVoucher.resources
+|   |       |   ClinicManagement.DUI.PM.frmQuickSalesOrder.resources
+|   |       |   ClinicManagement.DUI.PRINTS.frmPrints.resources
+|   |       |   ClinicManagement.DUI.Properties.Resources.resources
+|   |       |   ClinicManagement.DUI.REPORTS.CASHBOOK.frmCashBookReport.resources
+|   |       |   ClinicManagement.DUI.REPORTS.DEBT.frmDetailDebtReport.resources
+|   |       |   ClinicManagement.DUI.REPORTS.DEBT.frmSummaryDebtReport.resources
+|   |       |   ClinicManagement.DUI.REPORTS.REVENUE.frmDailyReport.resources
+|   |       |   ClinicManagement.DUI.REPORTS.REVENUE.frmProfitDetailReport.resources
+|   |       |   ClinicManagement.DUI.REPORTS.REVENUE.frmProfitReport.resources
+|   |       |   ClinicManagement.DUI.REPORTS.REVENUE.frmSummaryVoucherReport.resources
+|   |       |   ClinicManagement.DUI.REPORTS.SALES.frmSalesOfCustomerReport.resources
+|   |       |   ClinicManagement.DUI.REPORTS.SALES.frmSalesOfProductReport.resources
+|   |       |   ClinicManagement.DUI.REPORTS.SALES.frmSalesOfStaffReport.resources
+|   |       |   ClinicManagement.DUI.REPORTS.STOCK.frmInStockReport.resources
+|   |       |   ClinicManagement.DUI.REPORTS.STOCK.frmOutStockReport.resources
+|   |       |   ClinicManagement.DUI.REPORTS.STOCK.frmStockCard.resources
+|   |       |   ClinicManagement.DUI.REPORTS.STOCK.frmSummaryStockReport.resources
+|   |       |   ClinicManagement.DUI.SALE.frmQuoteVoucher.resources
+|   |       |   ClinicManagement.DUI.SALE.frmQuoteVoucherDetailManager.resources
+|   |       |   ClinicManagement.DUI.SALE.frmQuoteVoucherManager.resources
+|   |       |   ClinicManagement.DUI.SALE.frmSalesOrder.resources
+|   |       |   ClinicManagement.DUI.SEARCH.frmCustomerSearch.resources
+|   |       |   ClinicManagement.DUI.SEARCH.frmProductSearch.resources
+|   |       |   ClinicManagement.DUI.SEARCH.frmProductUnitSearch.resources
+|   |       |   ClinicManagement.DUI.SEARCH.ProductSearchControl.resources
+|   |       |   ClinicManagement.DUI.SEARCH.ProductStoreSearchControl.resources
+|   |       |   ClinicManagement.DUI.SYS.frmNotificationManager.resources
+|   |       |   ClinicManagement.DUI.SYS.frmPermissionUser.resources
+|   |       |   ClinicManagement.DUI.SYS.frmUserManager.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.CampaignControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.CategoryControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.CustomerControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.CustomerGroupControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.CustomGridLookupEdit.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.DepartmentControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.InputTypeControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.OutputStatusControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.OutputTypeControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.ReportControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.RequestStatusControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.SalesOrderStatusControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.SalesStatusControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.StoreControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.SubGroupControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.SysUserControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.VatTypeControl.resources
+|   |       |   ClinicManagement.DUI.SYSCONTROL.VoucherTypeControl.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmConfigDatabase.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmConfigReport.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmConfigSystems.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmConfirmPassword.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmConfirmStock.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmInputString.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmPayment.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmPrintBarCode.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmProductInformation.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmSelectedCell.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmSplashScreen.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmValidateImportExcel.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmWaitingForm.resources
+|   |       |   ClinicManagement.DUI.SYSFORM.frmWebBrowser.resources
+|   |       |   clinicmanagement.exe.licenses
+|   |       |   ClinicManagement.reportCostProduct.resources
+|   |       |   ClinicManagement.rptStockCard.resources
+|   |       |   DesignTimeResolveAssemblyReferences.cache
+|   |       |   DesignTimeResolveAssemblyReferencesInput.cache
+|   |       |   DL.SaleApp.DUI.ACC.frmVoucher.resources
+|   |       |   DL.SaleApp.DUI.ACC.frmVoucherManager.resources
+|   |       |   DL.SaleApp.DUI.csproj.AssemblyReference.cache
+|   |       |   DL.SaleApp.DUI.csproj.CopyComplete
+|   |       |   DL.SaleApp.DUI.csproj.CoreCompileInputs.cache
+|   |       |   DL.SaleApp.DUI.csproj.FileListAbsolute.txt
+|   |       |   DL.SaleApp.DUI.csproj.GenerateResource.cache
+|   |       |   DL.SaleApp.DUI.DEVREPORTS.rptInputVoucherManager.resources
+|   |       |   DL.SaleApp.DUI.DEVREPORTS.rptOutputVoucherMannager.resources
+|   |       |   DL.SaleApp.DUI.exe
+|   |       |   dl.saleapp.dui.exe.licenses
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmBankAccount.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmCampaign.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmCategory.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmChangePassword.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmChoosePrinter.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmColor.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmCostPriceList.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmCustomer.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmCustomerGroup.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmInputReason.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmInputType.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmOutputType.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmPriceLevel.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmPriceList.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmProduct.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmProductImage.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmPromotion.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmQuantityUnit.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmReport.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmRequests.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmSize.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmStore.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmSubGroup.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmUser.resources
+|   |       |   DL.SaleApp.DUI.FORMDIALOG.frmVoucherType.resources
+|   |       |   DL.SaleApp.DUI.frmLoginForm.resources
+|   |       |   DL.SaleApp.DUI.frmMain.resources
+|   |       |   DL.SaleApp.DUI.HP.frmSoftwareInfo.resources
+|   |       |   DL.SaleApp.DUI.MAIN.frmDashboard.resources
+|   |       |   DL.SaleApp.DUI.MAIN.frmTest.resources
+|   |       |   DL.SaleApp.DUI.MD.frmBankAccountManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmCampaignManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmColorManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmCostPriceListManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmCustomerManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmInputTypeManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmOutputTypeManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmPriceListManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmProductManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmPromotionManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmQuantityUnitManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmReportManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmRequestsManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmSizeManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmStoreManager.resources
+|   |       |   DL.SaleApp.DUI.MD.frmVoucherTypeManager.resources
+|   |       |   DL.SaleApp.DUI.PAGE.ctrlProductImage.resources
+|   |       |   DL.SaleApp.DUI.PAGE.ctrlProductQuantityUnit.resources
+|   |       |   DL.SaleApp.DUI.PAGE.ctrlUpdateSalesOrderFromExcelFile.resources
+|   |       |   DL.SaleApp.DUI.pdb
+|   |       |   DL.SaleApp.DUI.PM.frmClosingInventory.resources
+|   |       |   DL.SaleApp.DUI.PM.frmInputVoucher.resources
+|   |       |   DL.SaleApp.DUI.PM.frmInputVoucherDetailManager.resources
+|   |       |   DL.SaleApp.DUI.PM.frmInputVoucherManager.resources
+|   |       |   DL.SaleApp.DUI.PM.frmOutputVoucher.resources
+|   |       |   DL.SaleApp.DUI.PM.frmOutputVoucherDetailManager.resources
+|   |       |   DL.SaleApp.DUI.PM.frmOutputVoucherManager.resources
+|   |       |   DL.SaleApp.DUI.PM.frmPurchaseOrder.resources
+|   |       |   DL.SaleApp.DUI.PM.frmPurchaseOrderDetailManager.resources
+|   |       |   DL.SaleApp.DUI.PM.frmPurchaseOrderManager.resources
+|   |       |   DL.SaleApp.DUI.PM.frmQuickInputVoucher.resources
+|   |       |   DL.SaleApp.DUI.PM.frmQuickSalesOrder.resources
+|   |       |   DL.SaleApp.DUI.PRINTS.frmPrints.resources
+|   |       |   DL.SaleApp.DUI.Properties.Resources.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.CASHBOOK.frmCashBookReport.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.DEBT.frmDetailDebtReport.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.DEBT.frmSummaryDebtReport.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.REVENUE.frmDailyReport.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.REVENUE.frmProfitDetailReport.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.REVENUE.frmProfitReport.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.REVENUE.frmSummaryVoucherReport.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.SALES.frmSalesOfCustomerReport.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.SALES.frmSalesOfProductReport.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.SALES.frmSalesOfStaffReport.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.STOCK.frmInStockReport.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.STOCK.frmOutStockReport.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.STOCK.frmStockCard.resources
+|   |       |   DL.SaleApp.DUI.REPORTS.STOCK.frmSummaryStockReport.resources
+|   |       |   DL.SaleApp.DUI.SALE.frmQuoteVoucher.resources
+|   |       |   DL.SaleApp.DUI.SALE.frmQuoteVoucherDetailManager.resources
+|   |       |   DL.SaleApp.DUI.SALE.frmQuoteVoucherManager.resources
+|   |       |   DL.SaleApp.DUI.SALE.frmSalesOrder.resources
+|   |       |   DL.SaleApp.DUI.SEARCH.frmCustomerSearch.resources
+|   |       |   DL.SaleApp.DUI.SEARCH.frmProductSearch.resources
+|   |       |   DL.SaleApp.DUI.SEARCH.frmProductUnitSearch.resources
+|   |       |   DL.SaleApp.DUI.SEARCH.ProductSearchControl.resources
+|   |       |   DL.SaleApp.DUI.SEARCH.ProductStoreSearchControl.resources
+|   |       |   DL.SaleApp.DUI.SYS.frmNotificationManager.resources
+|   |       |   DL.SaleApp.DUI.SYS.frmPermissionUser.resources
+|   |       |   DL.SaleApp.DUI.SYS.frmUserManager.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.CampaignControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.CategoryControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.CustomerControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.CustomerGroupControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.CustomGridLookupEdit.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.DepartmentControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.InputTypeControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.OutputStatusControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.OutputTypeControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.ReportControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.RequestStatusControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.SalesOrderStatusControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.SalesStatusControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.StoreControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.SubGroupControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.SysUserControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.VatTypeControl.resources
+|   |       |   DL.SaleApp.DUI.SYSCONTROL.VoucherTypeControl.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmConfigDatabase.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmConfigReport.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmConfigSystems.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmConfirmPassword.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmConfirmStock.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmInputString.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmPayment.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmPrintBarCode.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmProductInformation.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmSelectedCell.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmSplashScreen.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmValidateImportExcel.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmWaitingForm.resources
+|   |       |   DL.SaleApp.DUI.SYSFORM.frmWebBrowser.resources
+|   |       |   RdlCompile.cache
+|   |       |   RdlCompile.compiled
+|   |       |   
+|   |       \---TempPE
+|   |               DATA.DataSet1.Designer.cs.dll
+|   |               DATA.dcQL.designer.cs.dll
+|   |               Properties.Resources.Designer.cs.dll
+|   |               
+|   +---PAGE
+|   |       ctrlProductImage.cs
+|   |       ctrlProductImage.Designer.cs
+|   |       ctrlProductImage.resx
+|   |       ctrlProductQuantityUnit.cs
+|   |       ctrlProductQuantityUnit.Designer.cs
+|   |       ctrlProductQuantityUnit.resx
+|   |       ctrlUpdateSalesOrderFromExcelFile.cs
+|   |       ctrlUpdateSalesOrderFromExcelFile.Designer.cs
+|   |       ctrlUpdateSalesOrderFromExcelFile.resx
+|   |       
+|   +---PM
+|   |   +---InputVoucher
+|   |   |       frmInputVoucher.cs
+|   |   |       frmInputVoucher.Designer.cs
+|   |   |       frmInputVoucher.resx
+|   |   |       frmInputVoucherDetailManager.cs
+|   |   |       frmInputVoucherDetailManager.Designer.cs
+|   |   |       frmInputVoucherDetailManager.resx
+|   |   |       frmInputVoucherManager.cs
+|   |   |       frmInputVoucherManager.Designer.cs
+|   |   |       frmInputVoucherManager.resx
+|   |   |       frmQuickInputVoucher.cs
+|   |   |       frmQuickInputVoucher.Designer.cs
+|   |   |       frmQuickInputVoucher.resx
+|   |   |       
+|   |   +---OutputVoucher
+|   |   |       frmOutputVoucher.cs
+|   |   |       frmOutputVoucher.Designer.cs
+|   |   |       frmOutputVoucher.resx
+|   |   |       frmOutputVoucherDetailManager.cs
+|   |   |       frmOutputVoucherDetailManager.Designer.cs
+|   |   |       frmOutputVoucherDetailManager.resx
+|   |   |       frmOutputVoucherManager.cs
+|   |   |       frmOutputVoucherManager.Designer.cs
+|   |   |       frmOutputVoucherManager.resx
+|   |   |       frmQuickSalesOrder.cs
+|   |   |       frmQuickSalesOrder.Designer.cs
+|   |   |       frmQuickSalesOrder.resx
+|   |   |       
+|   |   +---PurchaseOrder
+|   |   |       frmPurchaseOrder.cs
+|   |   |       frmPurchaseOrder.Designer.cs
+|   |   |       frmPurchaseOrder.resx
+|   |   |       frmPurchaseOrderDetailManager.cs
+|   |   |       frmPurchaseOrderDetailManager.Designer.cs
+|   |   |       frmPurchaseOrderDetailManager.resx
+|   |   |       frmPurchaseOrderManager.cs
+|   |   |       frmPurchaseOrderManager.Designer.cs
+|   |   |       frmPurchaseOrderManager.resx
+|   |   |       
+|   |   \---Stock
+|   |           frmClosingInventory.cs
+|   |           frmClosingInventory.Designer.cs
+|   |           frmClosingInventory.resx
+|   |           
+|   +---PRINTS
+|   |   |   frmPrints.cs
+|   |   |   frmPrints.Designer.cs
+|   |   |   frmPrints.resx
+|   |   |   rptDebtSumValidation_Cus.rdlc
+|   |   |   rptDebtValidation_Cus.rdlc
+|   |   |   rptDebtValidation_CV.rdlc
+|   |   |   rptDebtValidation_Ven.rdlc
+|   |   |   rptInputVoucher_A4.rdlc
+|   |   |   rptInputVoucher_Return_A5.rdlc
+|   |   |   rptMaVach2Tem.rdlc
+|   |   |   rptMaVach2Tem_35x22.rdlc
+|   |   |   rptMaVach2Tem_35x22_KG.rdlc
+|   |   |   rptMaVach2Tem_KG.rdlc
+|   |   |   rptMaVach3Tem.rdlc
+|   |   |   rptMaVach3Tem_KG.rdlc
+|   |   |   rptMaVachA4.rdlc
+|   |   |   rptMaVachA4_KG.rdlc
+|   |   |   rptMaVachA5.rdlc
+|   |   |   rptMaVachA5Nho.rdlc
+|   |   |   rptMaVachA5_KG.rdlc
+|   |   |   rptOutputVoucher_80 - Copy.rdlc
+|   |   |   rptOutputVoucher_80.rdlc
+|   |   |   rptOutputVoucher_A4.rdlc
+|   |   |   rptOutputVoucher_A5_D.rdlc
+|   |   |   rptOutputVoucher_A5_F - Copy.rdlc
+|   |   |   rptOutputVoucher_A5_F.rdlc
+|   |   |   rptOutputVoucher_A5_K.rdlc
+|   |   |   rptOutputVoucher_BBKG_A4.rdlc
+|   |   |   rptOutputVoucher_BB_A4.rdlc
+|   |   |   rptPurchaseOrder_A4.rdlc
+|   |   |   rptQuoteVoucher_80 - Copy.rdlc
+|   |   |   rptQuoteVoucher_80.rdlc
+|   |   |   rptQuoteVoucher_A4.rdlc
+|   |   |   rptQuoteVoucher_A4_old.rdlc
+|   |   |   rptQuoteVoucher_A5_D.rdlc
+|   |   |   rptSoChiTietSanPham.rdlc
+|   |   |   rptSummaryDebtCus.rdlc
+|   |   |   rptSummaryStock.rdlc
+|   |   |   rptVoucher_A4.rdlc
+|   |   |   rptVoucher_A5.rdlc
+|   |   |   
+|   |   \---AUTOPRINT
+|   |           mdlReportViewer.cs
+|   |           
+|   +---Properties
+|   |       AssemblyInfo.cs
+|   |       licenses.licx
+|   |       Resources.Designer.cs
+|   |       Resources.resx
+|   |       Settings.Designer.cs
+|   |       Settings.settings
+|   |       
+|   +---REPORTS
+|   |   +---CASHBOOK
+|   |   |       frmCashBookReport.cs
+|   |   |       frmCashBookReport.Designer.cs
+|   |   |       frmCashBookReport.resx
+|   |   |       
+|   |   +---DEBT
+|   |   |       frmDetailDebtReport.cs
+|   |   |       frmDetailDebtReport.Designer.cs
+|   |   |       frmDetailDebtReport.resx
+|   |   |       frmSummaryDebtReport.cs
+|   |   |       frmSummaryDebtReport.Designer.cs
+|   |   |       frmSummaryDebtReport.resx
+|   |   |       
+|   |   +---REVENUE
+|   |   |       frmDailyReport.cs
+|   |   |       frmDailyReport.Designer.cs
+|   |   |       frmDailyReport.resx
+|   |   |       frmProfitDetailReport.cs
+|   |   |       frmProfitDetailReport.Designer.cs
+|   |   |       frmProfitDetailReport.resx
+|   |   |       frmProfitReport .cs
+|   |   |       frmProfitReport .Designer.cs
+|   |   |       frmProfitReport .resx
+|   |   |       frmSummaryVoucherReport.cs
+|   |   |       frmSummaryVoucherReport.Designer.cs
+|   |   |       frmSummaryVoucherReport.resx
+|   |   |       
+|   |   +---SALES
+|   |   |       frmSalesOfCustomerReport.cs
+|   |   |       frmSalesOfCustomerReport.Designer.cs
+|   |   |       frmSalesOfCustomerReport.resx
+|   |   |       frmSalesOfProductReport.cs
+|   |   |       frmSalesOfProductReport.Designer.cs
+|   |   |       frmSalesOfProductReport.resx
+|   |   |       frmSalesOfStaffReport.cs
+|   |   |       frmSalesOfStaffReport.Designer.cs
+|   |   |       frmSalesOfStaffReport.resx
+|   |   |       
+|   |   \---STOCK
+|   |           frmInStockReport.cs
+|   |           frmInStockReport.Designer.cs
+|   |           frmInStockReport.resx
+|   |           frmOutStockReport.cs
+|   |           frmOutStockReport.Designer.cs
+|   |           frmOutStockReport.resx
+|   |           frmStockCard.cs
+|   |           frmStockCard.Designer.cs
+|   |           frmStockCard.resx
+|   |           frmSummaryStockReport.cs
+|   |           frmSummaryStockReport.Designer.cs
+|   |           frmSummaryStockReport.resx
+|   |           rptStockCard.cs
+|   |           rptStockCard.resx
+|   |           
+|   +---Resources
+|   |       addfile_16x16.png
+|   |       addfile_32x32.png
+|   |       additem_16x16.png
+|   |       additem_32x32.png
+|   |       add_16x16.png
+|   |       apply_16x16.png
+|   |       apply_32x32.png
+|   |       article_16x16.png
+|   |       article_32x32.png
+|   |       Background_001.jpg
+|   |       BanLe_32.png
+|   |       bell_32.png
+|   |       bocustomer_16x16.png
+|   |       bocustomer_32x32.png
+|   |       boorderitem_16x16.png
+|   |       bopermission_16x16.png
+|   |       bopermission_32x32.png
+|   |       boproduct_16x16.png
+|   |       boproduct_32x32.png
+|   |       bringtofront_16x16.png
+|   |       bringtofront_32x32.png
+|   |       bunny.gif
+|   |       cancel_16x16.png
+|   |       cancel_16x161.png
+|   |       Can_16.png
+|   |       Change_key_16.png
+|   |       ChartBar_16.png
+|   |       CircleReport_16.png
+|   |       CongNo16.png
+|   |       copy_16.png
+|   |       database_server.png
+|   |       Doi_16.png
+|   |       down-48.png
+|   |       down_16x16.png
+|   |       down_32x32.png
+|   |       edit_16x16.png
+|   |       Excel_16.png
+|   |       Export16.png
+|   |       facebook-4-16.png
+|   |       fillbackground_16x16.png
+|   |       fillbackground_32x32.png
+|   |       find_16x16.png
+|   |       Help_16.png
+|   |       HoaDonGTGT.png
+|   |       Home32.png
+|   |       home_32x32.png
+|   |       hospital.png
+|   |       HuongDan_16.png
+|   |       importimage_32x32.png
+|   |       Information32.png
+|   |       internet-explorer-16.png
+|   |       KhachHang_32.png
+|   |       Kiem_Kho_32.png
+|   |       Lich32.png
+|   |       List_16.png
+|   |       logo-erp.png
+|   |       logo-phong-kham.png
+|   |       LogoCompany.png
+|   |       logoFB.jpg
+|   |       Logo_NgocNga.png
+|   |       managedatasource_16x16.png
+|   |       managedatasource_32x32.png
+|   |       Manager_16.png
+|   |       money-bag-32.png
+|   |       money-bag-48.png
+|   |       Nhap16.png
+|   |       PhanLoai16.png
+|   |       printernetwork_16x16.png
+|   |       printernetwork_32x32.png
+|   |       print_16x16.png
+|   |       Print_32.png
+|   |       recycle-bin.png
+|   |       refresh_16x16.png
+|   |       removeitem_16x16.png
+|   |       removeitem_32x32.png
+|   |       report2_16x16.png
+|   |       report2_32x32.png
+|   |       Report_16.png
+|   |       Report_24.png
+|   |       right_16x16.png
+|   |       SalesApp.png
+|   |       SalesApp_128.png
+|   |       SanPham_32.png
+|   |       save_16x16.png
+|   |       Setup_16.png
+|   |       sign_out.png
+|   |       TaiKhoan32.png
+|   |       TangTruong_16.png
+|   |       teamviewer16.png
+|   |       Them16x16.png
+|   |       TimKiem16.png
+|   |       treeview_16x16.png
+|   |       up-48.png
+|   |       up2_16x16.png
+|   |       up2_32x32.png
+|   |       us-dollar-32.png
+|   |       usergroup_16x16.png
+|   |       usergroup_32x32.png
+|   |       Warning_32.png
+|   |       zoom_16x16.png
+|   |       
+|   +---SALE
+|   |   |   frmSalesOrder.cs
+|   |   |   frmSalesOrder.Designer.cs
+|   |   |   frmSalesOrder.resx
+|   |   |   
+|   |   \---QUOTATION
+|   |           frmQuoteVoucher.cs
+|   |           frmQuoteVoucher.Designer.cs
+|   |           frmQuoteVoucher.resx
+|   |           frmQuoteVoucherDetailManager.cs
+|   |           frmQuoteVoucherDetailManager.Designer.cs
+|   |           frmQuoteVoucherDetailManager.resx
+|   |           frmQuoteVoucherManager.cs
+|   |           frmQuoteVoucherManager.Designer.cs
+|   |           frmQuoteVoucherManager.resx
+|   |           
+|   +---SEARCH
+|   |       frmCustomerSearch.cs
+|   |       frmCustomerSearch.Designer.cs
+|   |       frmCustomerSearch.resx
+|   |       frmProductSearch.cs
+|   |       frmProductSearch.Designer.cs
+|   |       frmProductSearch.resx
+|   |       frmProductUnitSearch.cs
+|   |       frmProductUnitSearch.Designer.cs
+|   |       frmProductUnitSearch.resx
+|   |       ProductSearchControl.cs
+|   |       ProductSearchControl.Designer.cs
+|   |       ProductSearchControl.resx
+|   |       ProductStoreSearchControl.cs
+|   |       ProductStoreSearchControl.Designer.cs
+|   |       ProductStoreSearchControl.resx
+|   |       
+|   +---SYS
+|   |       frmNotificationManager.cs
+|   |       frmNotificationManager.Designer.cs
+|   |       frmNotificationManager.resx
+|   |       frmPermissionUser.cs
+|   |       frmPermissionUser.Designer.cs
+|   |       frmPermissionUser.resx
+|   |       frmUserManager.cs
+|   |       frmUserManager.Designer.cs
+|   |       frmUserManager.resx
+|   |       
+|   +---SYSCONTROL
+|   |       CampaignControl.cs
+|   |       CampaignControl.Designer.cs
+|   |       CampaignControl.resx
+|   |       CategoryControl.cs
+|   |       CategoryControl.Designer.cs
+|   |       CategoryControl.resx
+|   |       CustomerControl.cs
+|   |       CustomerControl.Designer.cs
+|   |       CustomerControl.resx
+|   |       CustomerGroupControl.cs
+|   |       CustomerGroupControl.Designer.cs
+|   |       CustomerGroupControl.resx
+|   |       CustomGridLookupEdit.cs
+|   |       CustomGridLookupEdit.Designer.cs
+|   |       CustomGridLookupEdit.resx
+|   |       DepartmentControl.cs
+|   |       DepartmentControl.Designer.cs
+|   |       DepartmentControl.resx
+|   |       GridCheckMarksSelection.cs
+|   |       InputTypeControl.cs
+|   |       InputTypeControl.Designer.cs
+|   |       InputTypeControl.resx
+|   |       OutputStatusControl.cs
+|   |       OutputStatusControl.Designer.cs
+|   |       OutputStatusControl.resx
+|   |       OutputTypeControl.cs
+|   |       OutputTypeControl.Designer.cs
+|   |       OutputTypeControl.resx
+|   |       ReportControl.cs
+|   |       ReportControl.Designer.cs
+|   |       ReportControl.resx
+|   |       RequestStatusControl.cs
+|   |       RequestStatusControl.Designer.cs
+|   |       RequestStatusControl.resx
+|   |       SalesOrderStatusControl.cs
+|   |       SalesOrderStatusControl.Designer.cs
+|   |       SalesOrderStatusControl.resx
+|   |       SalesStatusControl.cs
+|   |       SalesStatusControl.Designer.cs
+|   |       SalesStatusControl.resx
+|   |       StoreControl.cs
+|   |       StoreControl.Designer.cs
+|   |       StoreControl.resx
+|   |       SubGroupControl.cs
+|   |       SubGroupControl.Designer.cs
+|   |       SubGroupControl.resx
+|   |       SysUserControl.cs
+|   |       SysUserControl.Designer.cs
+|   |       SysUserControl.resx
+|   |       VatTypeControl.cs
+|   |       VatTypeControl.Designer.cs
+|   |       VatTypeControl.resx
+|   |       VoucherTypeControl.cs
+|   |       VoucherTypeControl.Designer.cs
+|   |       VoucherTypeControl.resx
+|   |       
+|   +---SYSFORM
+|   |       frmConfigDatabase.cs
+|   |       frmConfigDatabase.Designer.cs
+|   |       frmConfigDatabase.resx
+|   |       frmConfigReport.cs
+|   |       frmConfigReport.Designer.cs
+|   |       frmConfigReport.resx
+|   |       frmConfigSystems.cs
+|   |       frmConfigSystems.Designer.cs
+|   |       frmConfigSystems.resx
+|   |       frmConfirmPassword.cs
+|   |       frmConfirmPassword.Designer.cs
+|   |       frmConfirmPassword.resx
+|   |       frmConfirmStock.cs
+|   |       frmConfirmStock.Designer.cs
+|   |       frmConfirmStock.resx
+|   |       frmInputString.cs
+|   |       frmInputString.Designer.cs
+|   |       frmInputString.resx
+|   |       frmPayment.cs
+|   |       frmPayment.Designer.cs
+|   |       frmPayment.resx
+|   |       frmPrintBarCode.cs
+|   |       frmPrintBarCode.Designer.cs
+|   |       frmPrintBarCode.resx
+|   |       frmProductInformation.cs
+|   |       frmProductInformation.Designer.cs
+|   |       frmProductInformation.resx
+|   |       frmSelectedCell.cs
+|   |       frmSelectedCell.Designer.cs
+|   |       frmSelectedCell.resx
+|   |       frmSplashScreen.cs
+|   |       frmSplashScreen.Designer.cs
+|   |       frmSplashScreen.resx
+|   |       frmValidateImportExcel.cs
+|   |       frmValidateImportExcel.Designer.cs
+|   |       frmValidateImportExcel.resx
+|   |       frmWaitingForm.cs
+|   |       frmWaitingForm.Designer.cs
+|   |       frmWaitingForm.resx
+|   |       frmWebBrowser.cs
+|   |       frmWebBrowser.Designer.cs
+|   |       frmWebBrowser.resx
+|   |       
+|   \---SYSTEM
+|           CustomHeaderCaptionService.cs
+|           MD5Encryptor.cs
+|           NumberToWord.cs
+|           
++---LibCsharp
+|       BarcodeLib.Barcode.RDLCReports.dll
+|       BarcodeLib.Barcode.WinForms.dll
+|       CefSharp.BrowserSubprocess.Core.dll
+|       CefSharp.Core.dll
+|       CefSharp.dll
+|       CefSharp.WinForms.dll
+|       DevExpress.Data.v18.1.dll
+|       DevExpress.Images.v18.1.dll
+|       DevExpress.Office.v18.1.Core.dll
+|       DevExpress.Pdf.v18.1.Core.dll
+|       DevExpress.Printing.v18.1.Core.dll
+|       DevExpress.RichEdit.v18.1.Core.dll
+|       DevExpress.Sparkline.v18.1.Core.dll
+|       DevExpress.Utils.v18.1.dll
+|       DevExpress.XtraBars.v18.1.dll
+|       DevExpress.XtraEditors.v18.1.dll
+|       DevExpress.XtraGrid.v18.1.dll
+|       DevExpress.XtraLayout.v18.1.dll
+|       DevExpress.XtraPrinting.v18.1.dll
+|       DevExpress.XtraReports.v18.1.dll
+|       DevExpress.XtraTreeList.v18.1.dll
+|       DriveInfoEx.dll
+|       GenCode128.dll
+|       Google.Apis.Auth.dll
+|       Google.Apis.Auth.PlatformServices.dll
+|       Google.Apis.Core.dll
+|       Google.Apis.dll
+|       Google.Apis.PlatformServices.dll
+|       Google.Apis.Sheets.v4.dll
+|       HtmlAgilityPack.dll
+|       KeepAutomation.Barcode.RDLC.dll
+|       MySql.Data.dll
+|       Neurotec.dll
+|       Neurotec.Licensing.dll
+|       Newtonsoft.Json.dll
+|       Oracle.DataAccess.dll
+|       System.Data.Linq.dll
+|       Tulpep.NotificationWindow.dll
+|       
++---Library
+|   +---Library.AppCore
+|   |   |   app.config
+|   |   |   CheckError.cs
+|   |   |   Company.cs
+|   |   |   ConvertData.cs
+|   |   |   DataMap.cs
+|   |   |   DataTableClass.cs
+|   |   |   DiskInfo.cs
+|   |   |   EncryptDecrypt.cs
+|   |   |   FileLogger.cs
+|   |   |   Files.cs
+|   |   |   Globals.cs
+|   |   |   Library.AppCore.csproj
+|   |   |   Library.AppCore.csproj.user
+|   |   |   Library.AppCore.csproj.vspscc
+|   |   |   ProgramCache.cs
+|   |   |   ResultMessageApp.cs
+|   |   |   SystemConfig.cs
+|   |   |   SystemInfo.cs
+|   |   |   
+|   |   +---bin
+|   |   |   \---Debug
+|   |   |       |   DevExpress.Data.v18.1.dll
+|   |   |       |   DevExpress.Images.v18.1.dll
+|   |   |       |   DevExpress.Office.v18.1.Core.dll
+|   |   |       |   DevExpress.Pdf.v18.1.Core.dll
+|   |   |       |   DevExpress.Printing.v18.1.Core.dll
+|   |   |       |   DevExpress.RichEdit.v18.1.Core.dll
+|   |   |       |   DevExpress.Utils.v18.1.dll
+|   |   |       |   DevExpress.XtraBars.v18.1.dll
+|   |   |       |   DevExpress.XtraEditors.v18.1.dll
+|   |   |       |   DevExpress.XtraGrid.v18.1.dll
+|   |   |       |   DevExpress.XtraPrinting.v18.1.dll
+|   |   |       |   DevExpress.XtraRichEdit.v18.1.dll
+|   |   |       |   DevExpress.XtraTreeList.v18.1.dll
+|   |   |       |   DriveInfoEx.dll
+|   |   |       |   Library.AppCore.dll
+|   |   |       |   Library.AppCore.dll.config
+|   |   |       |   Library.AppCore.pdb
+|   |   |       |   Library.AppCore.XML
+|   |   |       |   Library.DataAccess.dll
+|   |   |       |   Library.DataAccess.pdb
+|   |   |       |   Library.WebCore.dll
+|   |   |       |   Library.WebCore.pdb
+|   |   |       |   Neurotec.dll
+|   |   |       |   Neurotec.Licensing.dll
+|   |   |       |   
+|   |   |       +---de
+|   |   |       +---es
+|   |   |       +---ja
+|   |   |       \---ru
+|   |   +---CustomControls
+|   |   |   |   ControlUtils.cs
+|   |   |   |   
+|   |   |   +---GridControl
+|   |   |   |       BandGridCheckMarksSelection.cs
+|   |   |   |       FormatGridcontrol.cs
+|   |   |   |       frmQuickSearch.cs
+|   |   |   |       frmQuickSearch.designer.cs
+|   |   |   |       frmQuickSearch.resx
+|   |   |   |       GridCheckMarksSelection.cs
+|   |   |   |       GridViewFilterHelper.cs
+|   |   |   |       
+|   |   |   +---ListBox
+|   |   |   |       OrderList.cs
+|   |   |   |       OrderList.designer.cs
+|   |   |   |       OrderList.resx
+|   |   |   |       
+|   |   |   +---Message
+|   |   |   |       frmQuestionMessage.cs
+|   |   |   |       frmQuestionMessage.designer.cs
+|   |   |   |       frmQuestionMessage.resx
+|   |   |   |       frmWarningMessage.cs
+|   |   |   |       frmWarningMessage.designer.cs
+|   |   |   |       frmWarningMessage.resx
+|   |   |   |       
+|   |   |   +---Product
+|   |   |   |       frmProductQuickSearch.cs
+|   |   |   |       frmProductQuickSearch.designer.cs
+|   |   |   |       frmProductQuickSearch.resx
+|   |   |   |       
+|   |   |   +---TreeList
+|   |   |   |       FormatTreeList.cs
+|   |   |   |       
+|   |   |   \---User
+|   |   |           ctrlDepartmentTree.cs
+|   |   |           ctrlDepartmentTree.designer.cs
+|   |   |           ctrlDepartmentTree.resx
+|   |   |           frmUserQuickSearch.cs
+|   |   |           frmUserQuickSearch.designer.cs
+|   |   |           frmUserQuickSearch.resx
+|   |   |           
+|   |   +---Finger
+|   |   |       FingerPrintSDK.cs
+|   |   |       
+|   |   +---Forms
+|   |   |       frmLoading.cs
+|   |   |       frmLoading.designer.cs
+|   |   |       frmWaitDialog.cs
+|   |   |       frmWaitDialog.designer.cs
+|   |   |       frmWaitDialog.resx
+|   |   |       
+|   |   +---FTP
+|   |   |       FileAttachment.cs
+|   |   |       FTPLib.cs
+|   |   |       
+|   |   +---LoadControls
+|   |   |       MessageBoxObject.cs
+|   |   |       
+|   |   +---obj
+|   |   |   \---Debug
+|   |   |       |   .NETFramework,Version=v4.6.AssemblyAttributes.cs
+|   |   |       |   DesignTimeResolveAssemblyReferencesInput.cache
+|   |   |       |   Library.AppCore.csproj.AssemblyReference.cache
+|   |   |       |   Library.AppCore.csproj.CopyComplete
+|   |   |       |   Library.AppCore.csproj.CoreCompileInputs.cache
+|   |   |       |   Library.AppCore.csproj.FileListAbsolute.txt
+|   |   |       |   Library.AppCore.csproj.GenerateResource.cache
+|   |   |       |   Library.AppCore.CustomControls.GridControl.frmQuickSearch.resources
+|   |   |       |   Library.AppCore.CustomControls.ListBox.OrderList.resources
+|   |   |       |   Library.AppCore.CustomControls.Message.frmQuestionMessage.resources
+|   |   |       |   Library.AppCore.CustomControls.Message.frmWarningMessage.resources
+|   |   |       |   Library.AppCore.CustomControls.Product.frmProductQuickSearch.resources
+|   |   |       |   Library.AppCore.CustomControls.User.ctrlDepartmentTree.resources
+|   |   |       |   Library.AppCore.CustomControls.User.frmUserQuickSearch.resources
+|   |   |       |   Library.AppCore.dll
+|   |   |       |   library.appcore.dll.licenses
+|   |   |       |   Library.AppCore.Forms.frmWaitDialog.resources
+|   |   |       |   Library.AppCore.pdb
+|   |   |       |   Library.AppCore.Properties.Resources.resources
+|   |   |       |   
+|   |   |       \---TempPE
+|   |   +---Other
+|   |   |       CheckObject.cs
+|   |   |       ConvertObject.cs
+|   |   |       GridDevExportToExcel.cs
+|   |   |       TrackObject.cs
+|   |   |       
+|   |   +---Properties
+|   |   |       AssemblyInfo.cs
+|   |   |       licenses.licx
+|   |   |       Resources.Designer.cs
+|   |   |       Resources.resx
+|   |   |       Settings.Designer.cs
+|   |   |       Settings.settings
+|   |   |       
+|   |   \---Resources
+|   |           delete_cancel.png
+|   |           images.png
+|   |           search.png
+|   |           spinner.gif
+|   |           wait (2).gif
+|   |           warning.ico
+|   |           
+|   \---Library.WebCore
+|       |   AESCrossPlatform.cs
+|       |   AuthenticateResult.cs
+|       |   Common.cs
+|       |   ConvertData.cs
+|       |   Cryptography.cs
+|       |   DataTableClass.cs
+|       |   FileLogger.cs
+|       |   Globals.cs
+|       |   LastAction.cs
+|       |   Library.WebCore.csproj
+|       |   Library.WebCore.csproj.vspscc
+|       |   LoginInfo.cs
+|       |   LogObject.cs
+|       |   ResultMessage.cs
+|       |   SystemError.cs
+|       |   Token.cs
+|       |   WebExecuteLog.cs
+|       |   
+|       +---bin
+|       |   \---Debug
+|       |           Library.DataAccess.dll
+|       |           Library.DataAccess.pdb
+|       |           Library.WebCore.dll
+|       |           Library.WebCore.pdb
+|       |           
+|       +---MVCExtensions
+|       |       ViewRender.cs
+|       |       
+|       +---obj
+|       |   \---Debug
+|       |       |   .NETFramework,Version=v4.6.AssemblyAttributes.cs
+|       |       |   DesignTimeResolveAssemblyReferencesInput.cache
+|       |       |   Library.WebCore.csproj.AssemblyReference.cache
+|       |       |   Library.WebCore.csproj.CopyComplete
+|       |       |   Library.WebCore.csproj.CoreCompileInputs.cache
+|       |       |   Library.WebCore.csproj.FileListAbsolute.txt
+|       |       |   Library.WebCore.dll
+|       |       |   Library.WebCore.pdb
+|       |       |   
+|       |       \---TempPE
+|       +---ProERPExtensions
+|       |       Menu.cs
+|       |       Module.cs
+|       |       
+|       \---Properties
+|               AssemblyInfo.cs
+|               Settings.Designer.cs
+|               Settings.settings
+|               
++---Library.DataAccess
+|   |   AccessData.cs
+|   |   Data.cs
+|   |   Globals.cs
+|   |   IData.cs
+|   |   Library.DataAccess.csproj
+|   |   Library.DataAccess.csproj.vspscc
+|   |   SQLData.cs
+|   |   SystemConfig.cs
+|   |   
+|   +---bin
+|   |   \---Debug
+|   |           Library.DataAccess.dll
+|   |           Library.DataAccess.pdb
+|   |           
+|   +---obj
+|   |   \---Debug
+|   |       |   .NETFramework,Version=v4.6.AssemblyAttributes.cs
+|   |       |   DesignTimeResolveAssemblyReferencesInput.cache
+|   |       |   Library.DataAccess.csproj.CoreCompileInputs.cache
+|   |       |   Library.DataAccess.csproj.FileListAbsolute.txt
+|   |       |   Library.DataAccess.dll
+|   |       |   Library.DataAccess.pdb
+|   |       |   
+|   |       \---TempPE
+|   \---Properties
+|           AssemblyInfo.cs
+|           Settings.Designer.cs
+|           Settings.settings
+|           
++---packages
+|   +---BarCode.2021.9.0
+|   |   |   .signature.p7s
+|   |   |   BarCode.2021.9.0.nupkg
+|   |   |   EULA.txt
+|   |   |   readme-setup.txt
+|   |   |   readme.txt
+|   |   |   
+|   |   \---lib
+|   |       +---net40
+|   |       |       IronBarCode.dll
+|   |       |       IronBarCode.xml
+|   |       |       
+|   |       \---netstandard2.0
+|   |               IronBarCode.dll
+|   |               IronBarCode.xml
+|   |               
+|   +---Microsoft.Office.Interop.Excel.15.0.4795.1000
+|   |   |   .signature.p7s
+|   |   |   Microsoft.Office.Interop.Excel.15.0.4795.1000.nupkg
+|   |   |   
+|   |   \---lib
+|   |       \---net20
+|   |               Microsoft.Office.Interop.Excel.dll
+|   |               
+|   +---Microsoft.ReportViewer.Runtime.Common.12.0.2402.15
+|   |   |   .signature.p7s
+|   |   |   Microsoft.ReportViewer.Runtime.Common.12.0.2402.15.nupkg
+|   |   |   
+|   |   \---lib
+|   |           Microsoft.ReportViewer.Common.dll
+|   |           Microsoft.ReportViewer.DataVisualization.dll
+|   |           Microsoft.ReportViewer.ProcessingObjectModel.dll
+|   |           
+|   +---Microsoft.ReportViewer.WinForms.v12.12.0.0.1
+|   |   |   .signature.p7s
+|   |   |   Microsoft.ReportViewer.WinForms.v12.12.0.0.1.nupkg
+|   |   |   
+|   |   \---lib
+|   |           Microsoft.ReportViewer.WinForms.dll
+|   |           
+|   +---Microsoft.SqlServer.Types.14.0.1016.290
+|   |   |   .signature.p7s
+|   |   |   Microsoft.SqlServer.Types.14.0.1016.290.nupkg
+|   |   |   
+|   |   +---content
+|   |   |   \---SqlServerTypes
+|   |   |           Loader.cs
+|   |   |           readme.htm
+|   |   |           
+|   |   +---lib
+|   |   |   \---net40
+|   |   |           Microsoft.SqlServer.Types.dll
+|   |   |           
+|   |   +---license
+|   |   |       license_SysClrTypes.rtf
+|   |   |       
+|   |   +---nativeBinaries
+|   |   |   +---x64
+|   |   |   |       msvcr120.dll
+|   |   |   |       SqlServerSpatial140.dll
+|   |   |   |       
+|   |   |   \---x86
+|   |   |           msvcr120.dll
+|   |   |           SqlServerSpatial140.dll
+|   |   |           
+|   |   \---tools
+|   |           install.ps1
+|   |           uninstall.ps1
+|   |           
+|   +---Newtonsoft.Json.10.0.2
+|   |   |   .signature.p7s
+|   |   |   LICENSE.md
+|   |   |   Newtonsoft.Json.10.0.2.nupkg
+|   |   |   
+|   |   +---lib
+|   |   |   +---net20
+|   |   |   |       Newtonsoft.Json.dll
+|   |   |   |       Newtonsoft.Json.xml
+|   |   |   |       
+|   |   |   +---net35
+|   |   |   |       Newtonsoft.Json.dll
+|   |   |   |       Newtonsoft.Json.xml
+|   |   |   |       
+|   |   |   +---net40
+|   |   |   |       Newtonsoft.Json.dll
+|   |   |   |       Newtonsoft.Json.xml
+|   |   |   |       
+|   |   |   +---net45
+|   |   |   |       Newtonsoft.Json.dll
+|   |   |   |       Newtonsoft.Json.xml
+|   |   |   |       
+|   |   |   +---netstandard1.0
+|   |   |   |       Newtonsoft.Json.dll
+|   |   |   |       Newtonsoft.Json.xml
+|   |   |   |       
+|   |   |   +---netstandard1.3
+|   |   |   |       Newtonsoft.Json.dll
+|   |   |   |       Newtonsoft.Json.xml
+|   |   |   |       
+|   |   |   +---portable-net40+sl5+win8+wpa81+wp8
+|   |   |   |       Newtonsoft.Json.dll
+|   |   |   |       Newtonsoft.Json.xml
+|   |   |   |       
+|   |   |   \---portable-net45+win8+wpa81+wp8
+|   |   |           Newtonsoft.Json.dll
+|   |   |           Newtonsoft.Json.xml
+|   |   |           
+|   |   \---tools
+|   |           install.ps1
+|   |           
+|   \---Tulpep.NotificationWindow.1.1.25
+|       |   .signature.p7s
+|       |   Tulpep.NotificationWindow.1.1.25.nupkg
+|       |   
+|       \---lib
+|           \---net40
+|                   Tulpep.NotificationWindow.dll
+|                   
+\---SalesAppService
+    |   App.config
+    |   appsettings.Development.json
+    |   appsettings.json
+    |   Dockerfile
+    |   GlobalsCore.cs
+    |   Program.cs
+    |   SalesAppService.csproj
+    |   SalesAppService.csproj.vspscc
+    |   Startup.cs
+    |   WeatherForecast.cs
+    |   
+    +---bin
+    |   \---Debug
+    |       \---netcoreapp3.1
+    |           |   App.config
+    |           |   appsettings.Development.json
+    |           |   appsettings.json
+    |           |   DL.SaleApp.BO.dll
+    |           |   DL.SaleApp.BO.pdb
+    |           |   DL.SaleApp.DA.dll
+    |           |   DL.SaleApp.DA.pdb
+    |           |   Library.DataAccess.dll
+    |           |   Library.DataAccess.pdb
+    |           |   Library.WebCore.dll
+    |           |   Library.WebCore.pdb
+    |           |   Microsoft.OpenApi.dll
+    |           |   Microsoft.Win32.SystemEvents.dll
+    |           |   Newtonsoft.Json.dll
+    |           |   SalesAppService.deps.json
+    |           |   SalesAppService.dll
+    |           |   SalesAppService.dll.config
+    |           |   SalesAppService.exe
+    |           |   SalesAppService.pdb
+    |           |   SalesAppService.runtimeconfig.dev.json
+    |           |   SalesAppService.runtimeconfig.json
+    |           |   Swashbuckle.AspNetCore.Swagger.dll
+    |           |   Swashbuckle.AspNetCore.SwaggerGen.dll
+    |           |   Swashbuckle.AspNetCore.SwaggerUI.dll
+    |           |   System.Configuration.ConfigurationManager.dll
+    |           |   System.Data.SqlClient.dll
+    |           |   System.Drawing.Common.dll
+    |           |   System.Security.AccessControl.dll
+    |           |   System.Security.Cryptography.ProtectedData.dll
+    |           |   System.Security.Permissions.dll
+    |           |   System.Security.Principal.Windows.dll
+    |           |   System.Windows.Extensions.dll
+    |           |   
+    |           \---runtimes
+    |               +---unix
+    |               |   \---lib
+    |               |       +---netcoreapp2.1
+    |               |       |       System.Data.SqlClient.dll
+    |               |       |       System.Security.Principal.Windows.dll
+    |               |       |       
+    |               |       \---netcoreapp3.0
+    |               |               System.Drawing.Common.dll
+    |               |               
+    |               +---win
+    |               |   \---lib
+    |               |       +---netcoreapp2.0
+    |               |       |       System.Security.AccessControl.dll
+    |               |       |       
+    |               |       +---netcoreapp2.1
+    |               |       |       System.Data.SqlClient.dll
+    |               |       |       System.Security.Principal.Windows.dll
+    |               |       |       
+    |               |       +---netcoreapp3.0
+    |               |       |       Microsoft.Win32.SystemEvents.dll
+    |               |       |       System.Drawing.Common.dll
+    |               |       |       System.Windows.Extensions.dll
+    |               |       |       
+    |               |       \---netstandard2.0
+    |               |               System.Security.Cryptography.ProtectedData.dll
+    |               |               
+    |               +---win-arm64
+    |               |   \---native
+    |               |           sni.dll
+    |               |           
+    |               +---win-x64
+    |               |   \---native
+    |               |           sni.dll
+    |               |           
+    |               \---win-x86
+    |                   \---native
+    |                           sni.dll
+    |                           
+    +---Controllers
+    |       StoresController.cs
+    |       UserController.cs
+    |       WeatherForecastController.cs
+    |       
+    +---Models
+    |       AuthenticateModel.cs
+    |       PermissionStoreModel.cs
+    |       
+    +---obj
+    |   |   project.assets.json
+    |   |   project.nuget.cache
+    |   |   SalesAppService.csproj.nuget.dgspec.json
+    |   |   SalesAppService.csproj.nuget.g.props
+    |   |   SalesAppService.csproj.nuget.g.targets
+    |   |   
+    |   \---Debug
+    |       \---netcoreapp3.1
+    |           |   .NETCoreApp,Version=v3.1.AssemblyAttributes.cs
+    |           |   apphost.exe
+    |           |   SalesAppService.AssemblyInfo.cs
+    |           |   SalesAppService.AssemblyInfoInputs.cache
+    |           |   SalesAppService.assets.cache
+    |           |   SalesAppService.csproj.AssemblyReference.cache
+    |           |   SalesAppService.csproj.CopyComplete
+    |           |   SalesAppService.csproj.CoreCompileInputs.cache
+    |           |   SalesAppService.csproj.FileListAbsolute.txt
+    |           |   SalesAppService.dll
+    |           |   SalesAppService.GeneratedMSBuildEditorConfig.editorconfig
+    |           |   SalesAppService.genruntimeconfig.cache
+    |           |   SalesAppService.MvcApplicationPartsAssemblyInfo.cache
+    |           |   SalesAppService.MvcApplicationPartsAssemblyInfo.cs
+    |           |   SalesAppService.pdb
+    |           |   SalesAppService.RazorTargetAssemblyInfo.cache
+    |           |   
+    |           \---staticwebassets
+    |                   SalesAppService.StaticWebAssets.Manifest.cache
+    |                   SalesAppService.StaticWebAssets.xml
+    |                   
+    \---Properties
+        |   launchSettings.json
+        |   
+        \---PublishProfiles
+                FolderProfile.pubxml
+                FolderProfile1.pubxml
+                FTPProfile.pubxml
+                

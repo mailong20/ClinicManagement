@@ -1,0 +1,290 @@
+﻿<XtraSerializer version="1.0" application="View">
+  <property name="#LayoutVersion" />
+  <property name="OptionsView" isnull="true" iskey="true">
+    <property name="ColumnAutoWidth">false</property>
+    <property name="ShowAutoFilterRow">true</property>
+    <property name="ShowFooter">true</property>
+  </property>
+  <property name="ActiveFilterEnabled">true</property>
+  <property name="Columns" iskey="true" value="35">
+    <property name="Item1" isnull="true" iskey="true">
+      <property name="Name">colNo</property>
+      <property name="VisibleIndex">0</property>
+      <property name="Visible">true</property>
+      <property name="Width">50</property>
+    </property>
+    <property name="Item2" isnull="true" iskey="true">
+      <property name="Name">colVoucherID</property>
+      <property name="VisibleIndex">1</property>
+      <property name="Visible">true</property>
+      <property name="Width">222</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">OUTPUTVOUCHERID</property>
+          <property name="SummaryType">Count</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item3" isnull="true" iskey="true">
+      <property name="Name">gridColumn1</property>
+      <property name="VisibleIndex">2</property>
+      <property name="Visible">true</property>
+      <property name="Width">210</property>
+    </property>
+    <property name="Item4" isnull="true" iskey="true">
+      <property name="Name">colOutputStatus</property>
+      <property name="Width">120</property>
+    </property>
+    <property name="Item5" isnull="true" iskey="true">
+      <property name="Name">gridColumn14</property>
+      <property name="Width">100</property>
+    </property>
+    <property name="Item6" isnull="true" iskey="true">
+      <property name="Name">gridColumn11</property>
+      <property name="VisibleIndex">3</property>
+      <property name="Visible">true</property>
+      <property name="Width">80</property>
+    </property>
+    <property name="Item7" isnull="true" iskey="true">
+      <property name="Name">gridColumn13</property>
+      <property name="Width">130</property>
+    </property>
+    <property name="Item8" isnull="true" iskey="true">
+      <property name="Name">gridColumn4</property>
+      <property name="VisibleIndex">4</property>
+      <property name="Visible">true</property>
+      <property name="Width">200</property>
+    </property>
+    <property name="Item9" isnull="true" iskey="true">
+      <property name="Name">gridColumn9</property>
+      <property name="Width">120</property>
+    </property>
+    <property name="Item10" isnull="true" iskey="true">
+      <property name="Name">gridColumn10</property>
+      <property name="Width">200</property>
+    </property>
+    <property name="Item11" isnull="true" iskey="true">
+      <property name="Name">colAmount</property>
+      <property name="VisibleIndex">5</property>
+      <property name="Visible">true</property>
+      <property name="Width">120</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">AMOUNT</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0:N0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item12" isnull="true" iskey="true">
+      <property name="Name">colDiscountPercent</property>
+      <property name="VisibleIndex">6</property>
+      <property name="Visible">true</property>
+      <property name="Width">60</property>
+    </property>
+    <property name="Item13" isnull="true" iskey="true">
+      <property name="Name">colDiscountAmount</property>
+      <property name="VisibleIndex">7</property>
+      <property name="Visible">true</property>
+      <property name="Width">90</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">DISCOUNTAMOUNT</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0:N0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item14" isnull="true" iskey="true">
+      <property name="Name">colVAT</property>
+      <property name="VisibleIndex">8</property>
+      <property name="Visible">true</property>
+      <property name="Width">60</property>
+    </property>
+    <property name="Item15" isnull="true" iskey="true">
+      <property name="Name">colVATAmount</property>
+      <property name="VisibleIndex">9</property>
+      <property name="Visible">true</property>
+      <property name="Width">100</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">VATAMOUNT</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0:N0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item16" isnull="true" iskey="true">
+      <property name="Name">colCostTransfer</property>
+      <property name="Width">90</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">COSTTRANSFER</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0:N0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item17" isnull="true" iskey="true">
+      <property name="Name">colPaymentFee</property>
+      <property name="Width">90</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">PAYMENTFEE</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0:N0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item18" isnull="true" iskey="true">
+      <property name="Name">colDiscount</property>
+      <property name="VisibleIndex">10</property>
+      <property name="Visible">true</property>
+      <property name="Width">90</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">DISCOUNT</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0:N0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item19" isnull="true" iskey="true">
+      <property name="Name">colSurcharge</property>
+      <property name="VisibleIndex">11</property>
+      <property name="Visible">true</property>
+      <property name="Width">90</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">SURCHARGE</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0:N0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item20" isnull="true" iskey="true">
+      <property name="Name">colTotalAmount</property>
+      <property name="VisibleIndex">12</property>
+      <property name="Visible">true</property>
+      <property name="Width">130</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">TOTALAMOUNT</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0:N0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item21" isnull="true" iskey="true">
+      <property name="Name">colPaid</property>
+      <property name="VisibleIndex">13</property>
+      <property name="Visible">true</property>
+      <property name="Width">120</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">PAID</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0:N0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item22" isnull="true" iskey="true">
+      <property name="Name">colRemain</property>
+      <property name="VisibleIndex">14</property>
+      <property name="Visible">true</property>
+      <property name="Width">120</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">REMAIN</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0:N0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item23" isnull="true" iskey="true">
+      <property name="Name">gridColumn20</property>
+      <property name="VisibleIndex">15</property>
+      <property name="Visible">true</property>
+      <property name="Width">150</property>
+    </property>
+    <property name="Item24" isnull="true" iskey="true">
+      <property name="Name">gridColumn3</property>
+      <property name="VisibleIndex">16</property>
+      <property name="Visible">true</property>
+      <property name="Width">150</property>
+    </property>
+    <property name="Item25" isnull="true" iskey="true">
+      <property name="Name">gridColumn16</property>
+      <property name="Width">100</property>
+    </property>
+    <property name="Item26" isnull="true" iskey="true">
+      <property name="Name">gridColumn15</property>
+      <property name="Width">100</property>
+    </property>
+    <property name="Item27" isnull="true" iskey="true">
+      <property name="Name">gridColumn18</property>
+      <property name="VisibleIndex">17</property>
+      <property name="Visible">true</property>
+      <property name="Width">150</property>
+    </property>
+    <property name="Item28" isnull="true" iskey="true">
+      <property name="Name">gridColumn2</property>
+      <property name="VisibleIndex">18</property>
+      <property name="Visible">true</property>
+      <property name="Width">150</property>
+    </property>
+    <property name="Item29" isnull="true" iskey="true">
+      <property name="Name">gridColumn5</property>
+      <property name="VisibleIndex">19</property>
+      <property name="Visible">true</property>
+      <property name="Width">180</property>
+    </property>
+    <property name="Item30" isnull="true" iskey="true">
+      <property name="Name">gridColumn6</property>
+      <property name="VisibleIndex">20</property>
+      <property name="Visible">true</property>
+      <property name="Width">140</property>
+    </property>
+    <property name="Item31" isnull="true" iskey="true">
+      <property name="Name">gridColumn7</property>
+      <property name="VisibleIndex">21</property>
+      <property name="Visible">true</property>
+      <property name="Width">180</property>
+    </property>
+    <property name="Item32" isnull="true" iskey="true">
+      <property name="Name">gridColumn8</property>
+      <property name="VisibleIndex">22</property>
+      <property name="Visible">true</property>
+      <property name="Width">140</property>
+    </property>
+    <property name="Item33" isnull="true" iskey="true">
+      <property name="Name">colReasonDeleted</property>
+      <property name="Width">150</property>
+    </property>
+    <property name="Item34" isnull="true" iskey="true">
+      <property name="Name">colDeletedUser</property>
+      <property name="Width">180</property>
+    </property>
+    <property name="Item35" isnull="true" iskey="true">
+      <property name="Name">colDeletedDate</property>
+      <property name="Width">140</property>
+    </property>
+  </property>
+  <property name="ActiveFilterString" />
+  <property name="MRUFilters">~Xtra#Base64AAEAAAD/////AQAAAAAAAAAMAgAAAF1EZXZFeHByZXNzLlh0cmFHcmlkLnYxOC4xLCBWZXJzaW9uPTE4LjEuMy4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI4OGQxNzU0ZDcwMGU0OWEFAQAAADZEZXZFeHByZXNzLlh0cmFHcmlkLlZpZXdzLkJhc2UuTVJVVmlld0ZpbHRlckNvbGxlY3Rpb24BAAAAE0NvbGxlY3Rpb25CYXNlK2xpc3QDHFN5c3RlbS5Db2xsZWN0aW9ucy5BcnJheUxpc3QCAAAACQMAAAAEAwAAABxTeXN0ZW0uQ29sbGVjdGlvbnMuQXJyYXlMaXN0AwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24FAAAICAkEAAAAAQAAAAMAAAAQBAAAAAQAAAAJBQAAAA0DDAYAAABZRGV2RXhwcmVzcy5EYXRhLnYxOC4xLCBWZXJzaW9uPTE4LjEuMy4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI4OGQxNzU0ZDcwMGU0OWEFBQAAAClEZXZFeHByZXNzLlh0cmFHcmlkLlZpZXdzLkJhc2UuVmlld0ZpbHRlcgMAAAAYZk5vbkNvbHVtbkZpbHRlckNyaXRlcmlhE2ZpbHRlckNoYW5nZWRSZWFzb24TQ29sbGVjdGlvbkJhc2UrbGlzdAQDAypEZXZFeHByZXNzLkRhdGEuRmlsdGVyaW5nLkNyaXRlcmlhT3BlcmF0b3IGAAAAEFN5c3RlbS5FdmVudEFyZ3McU3lzdGVtLkNvbGxlY3Rpb25zLkFycmF5TGlzdAIAAAAKCgkHAAAAAQcAAAADAAAACQgAAAABAAAAAwAAABAIAAAABAAAAAkJAAAADQMMCgAAABlEZXZFeHByZXNzLlh0cmFHcmlkLnYxOC4xBQkAAAAzRGV2RXhwcmVzcy5YdHJhR3JpZC5WaWV3cy5CYXNlLlZpZXdDb2x1bW5GaWx0ZXJJbmZvAgAAAAZGaWx0ZXIGQ29sdW1uBAEsRGV2RXhwcmVzcy5YdHJhR3JpZC5Db2x1bW5zLkNvbHVtbkZpbHRlckluZm8KAAAACgAAAAkLAAAABgwAAAAMY29sVm91Y2hlcklEBQsAAAAsRGV2RXhwcmVzcy5YdHJhR3JpZC5Db2x1bW5zLkNvbHVtbkZpbHRlckluZm8FAAAABFR5cGUES2luZAtEaXNwbGF5VGV4dAxGaWx0ZXJTdHJpbmcFVmFsdWUAAAEBAQgICgAAAAMAAAAAAAAABg0AAAAABg4AAAAjQ29udGFpbnMoW09VVFBVVFZPVUNIRVJJRF0sICcyNjUyJykGDwAAAAQyNjUyCw==</property>
+  <property name="GroupSummarySortInfoState" />
+  <property name="FindFilterText" />
+  <property name="FindPanelVisible">false</property>
+</XtraSerializer>
