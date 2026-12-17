@@ -34,6 +34,6 @@ D:\ClinicManagement\ClinicManagement.DA\bin\Debug\Library.WebCore.dll
 D:\ClinicManagement\ClinicManagement.DA\bin\Debug\ClinicManagement.BO.pdb
 D:\ClinicManagement\ClinicManagement.DA\bin\Debug\Library.DataAccess.pdb
 D:\ClinicManagement\ClinicManagement.DA\bin\Debug\Library.WebCore.pdb
-D:\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicManagement.DA.csproj.CopyComplete
 D:\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicManagement.DA.dll
 D:\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicManagement.DA.pdb
+D:\ClinicManagement\ClinicManagement.DA\obj\Debug\ClinicMa.D524314D.Up2Date

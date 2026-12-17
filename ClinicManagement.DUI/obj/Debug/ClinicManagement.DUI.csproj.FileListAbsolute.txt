@@ -1026,7 +1026,8 @@ D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraVerticalGrid.v
 D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.XtraDiagram.v24.1.xml
 D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Diagram.v24.1.Core.xml
 D:\ClinicManagement\ClinicManagement.DUI\bin\Debug\DevExpress.Pdf.v24.1.Drawing.xml
-D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.csproj.CopyComplete
 D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.exe
 D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.pdb
 D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.DUI.CL.Appointments.frmAppointmentEdit.resources
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicMa.CD7531D0.Up2Date
+D:\ClinicManagement\ClinicManagement.DUI\obj\Debug\ClinicManagement.exe.config

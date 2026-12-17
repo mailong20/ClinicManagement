@@ -1,13 +1,14 @@
-﻿using System;
+﻿using DevExpress.XtraEditors;
+using DevExpress.XtraScheduler;
+using DevExpress.XtraScheduler;
+using DevExpress.XtraScheduler.Drawing;
+using System;
 using System.Collections.Generic;
-using System.Linq;
 using System.Drawing;
-using System.Windows.Forms;
-using DevExpress.XtraEditors;
-using DevExpress.XtraScheduler;
 using System.Globalization;
+using System.Linq;
 using System.Threading;
-using DevExpress.XtraScheduler;
+using System.Windows.Forms;
 
 namespace ClinicManagement.DUI.CL.Appointments
 {
@@ -45,17 +46,43 @@ namespace ClinicManagement.DUI.CL.Appointments
                 ConfigureGrid();
                 cboCalendarView.SelectedIndex = 1;
                 cboStatus.Properties.NullText = "Tất cả trạng thái";
+                // Ngày đầu tuần là thứ Hai
                 schedulerControl1.OptionsView.FirstDayOfWeek =
-    DevExpress.XtraScheduler.FirstDayOfWeek.Monday;
-                schedulerControl1.DateNavigationBar.Visible = false;
-                schedulerControl1.OptionsView.NavigationButtons.Visibility =
-    NavigationButtonVisibility.Never;
+                    DevExpress.XtraScheduler.FirstDayOfWeek.Monday;
+
+                // Hiển thị thanh điều hướng
+                schedulerControl1.DateNavigationBar.Visible = true;
+                schedulerControl1.DateNavigationBar.ShowTodayButton = true;
+
+                // Định dạng ngày trên thanh điều hướng
+                schedulerControl1.CustomizeDateNavigationBarCaption +=
+                    schedulerControl1_CustomizeDateNavigationBarCaption;
+
+                // Định dạng tiêu đề từng ngày
+                schedulerControl1.CustomDrawDayHeader +=
+                    schedulerControl1_CustomDrawDayHeader;
+
+                // Khung giờ hiển thị từ 07:00 đến 24:00
+                TimeOfDayInterval visibleTime = new TimeOfDayInterval(
+                    TimeSpan.FromHours(7),
+                    TimeSpan.FromHours(24)
+                );
+
+                // Chế độ ngày
+                schedulerControl1.DayView.VisibleTime = visibleTime;
+
+                // Chế độ tuần đầy đủ
+                schedulerControl1.FullWeekView.VisibleTime = visibleTime;
+
+                // Chế độ tuần làm việc
+                schedulerControl1.WorkWeekView.VisibleTime = visibleTime;
+
+                schedulerControl1.ActiveView.LayoutChanged();
                 SetView(true);
                 SetCalendarDate();
                 btnGrid.Click += (s, e) => SetView(true);
                 btnList.Click += (s, e) => SetView(false);
-                btnPrevious.Click += (s, e) => Navigate(-1);
-                btnNext.Click += (s, e) => Navigate(1);
+               
                 cboCalendarView.SelectedIndexChanged += (s, e) => ChangeCalendarView();
                 cboStatus.EditValueChanged += (s, e) => ApplyFilters();
                 lueEmployee.EditValueChanged += (s, e) => ApplyFilters();
@@ -71,6 +98,42 @@ namespace ClinicManagement.DUI.CL.Appointments
             }
             finally { updating = false; }
             ReloadData();
+        }
+
+        private void schedulerControl1_CustomizeDateNavigationBarCaption(
+    object sender, CustomizeDateNavigationBarCaptionEventArgs e)
+        {
+            DateTime start = e.Interval.Start.Date;
+            DateTime end = e.Interval.End.AddTicks(-1).Date;
+
+            if (start == end)
+            {
+                e.Caption = start.ToString("dd/MM");
+            }
+            else
+            {
+                e.Caption = $"{start:dd/MM} - {end:dd/MM}";
+            }
+        }
+
+        private void schedulerControl1_CustomDrawDayHeader(
+    object sender, CustomDrawObjectEventArgs e)
+        {
+            SchedulerHeader header = e.ObjectInfo as SchedulerHeader;
+
+            if (header == null)
+                return;
+
+            DateTime date = header.Interval.Start;
+
+            string dayName = date.DayOfWeek == DayOfWeek.Sunday
+                ? "Chủ nhật"
+                : $"Thứ {(int)date.DayOfWeek + 1}";
+
+            header.Caption = $"{dayName}, {date:dd/MM}";
+
+            e.DrawDefault();
+            e.Handled = true;
         }
 
         private void ConfigureStorage()
@@ -135,7 +198,7 @@ namespace ClinicManagement.DUI.CL.Appointments
         }
         private void UpdateDateRange()
         {
-            lblDateRange.Text = cboCalendarView.SelectedIndex == 2 ? selectedDate.ToString("MM/yyyy") : cboCalendarView.SelectedIndex == 1 ? string.Format("{0:dd/MM} - {1:dd/MM}", PeriodStart(), PeriodEnd().AddDays(-1)) : selectedDate.ToString("dd/MM/yyyy");
+           
             tlpDailyStatus.AccessibleDescription = "Thống kê ngày " + selectedDate.ToString("dd/MM/yyyy");
         }
         private void Navigate(int direction)

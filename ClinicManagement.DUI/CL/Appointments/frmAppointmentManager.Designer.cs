@@ -66,15 +66,12 @@ namespace ClinicManagement.DUI.CL.Appointments
             this.lueEmployee = new DevExpress.XtraEditors.LookUpEdit();
             this.lueService = new DevExpress.XtraEditors.LookUpEdit();
             this.flpCalendarNavigation = new System.Windows.Forms.FlowLayoutPanel();
-            this.tlpDateNavigation = new System.Windows.Forms.TableLayoutPanel();
-            this.btnPrevious = new DevExpress.XtraEditors.SimpleButton();
-            this.lblDateRange = new DevExpress.XtraEditors.LabelControl();
-            this.btnNext = new DevExpress.XtraEditors.SimpleButton();
             this.cboCalendarView = new DevExpress.XtraEditors.ComboBoxEdit();
             this.Root = new DevExpress.XtraLayout.LayoutControlGroup();
             this.layoutControlItem1 = new DevExpress.XtraLayout.LayoutControlItem();
             this.layoutControlItem2 = new DevExpress.XtraLayout.LayoutControlItem();
             this.layoutDailyStatus = new DevExpress.XtraLayout.LayoutControlItem();
+            this.tlpDateNavigation = new System.Windows.Forms.TableLayoutPanel();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControl1)).BeginInit();
             this.layoutControl1.SuspendLayout();
             this.tlpDailyStatus.SuspendLayout();
@@ -99,7 +96,6 @@ namespace ClinicManagement.DUI.CL.Appointments
             ((System.ComponentModel.ISupportInitialize)(this.lueEmployee.Properties)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.lueService.Properties)).BeginInit();
             this.flpCalendarNavigation.SuspendLayout();
-            this.tlpDateNavigation.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.cboCalendarView.Properties)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.Root)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem1)).BeginInit();
@@ -117,7 +113,7 @@ namespace ClinicManagement.DUI.CL.Appointments
             this.layoutControl1.Name = "layoutControl1";
             this.layoutControl1.OptionsCustomizationForm.DesignTimeCustomizationFormPositionAndSize = new System.Drawing.Rectangle(959, 195, 650, 400);
             this.layoutControl1.Root = this.Root;
-            this.layoutControl1.Size = new System.Drawing.Size(1100, 648);
+            this.layoutControl1.Size = new System.Drawing.Size(1100, 644);
             this.layoutControl1.TabIndex = 0;
             this.layoutControl1.Text = "layoutControl1";
             // 
@@ -138,7 +134,7 @@ namespace ClinicManagement.DUI.CL.Appointments
             this.tlpDailyStatus.Controls.Add(this.lblStatusDone, 4, 0);
             this.tlpDailyStatus.Controls.Add(this.lblStatusUnpaid, 5, 0);
             this.tlpDailyStatus.Controls.Add(this.lblStatusPaid, 6, 0);
-            this.tlpDailyStatus.Location = new System.Drawing.Point(3, 593);
+            this.tlpDailyStatus.Location = new System.Drawing.Point(3, 589);
             this.tlpDailyStatus.Name = "tlpDailyStatus";
             this.tlpDailyStatus.Padding = new System.Windows.Forms.Padding(2);
             this.tlpDailyStatus.RowCount = 1;
@@ -250,7 +246,7 @@ namespace ClinicManagement.DUI.CL.Appointments
             this.tabMain.Name = "tabMain";
             this.tabMain.SelectedTabPage = this.tabCalendar;
             this.tabMain.ShowTabHeader = DevExpress.Utils.DefaultBoolean.False;
-            this.tabMain.Size = new System.Drawing.Size(1100, 490);
+            this.tabMain.Size = new System.Drawing.Size(1100, 486);
             this.tabMain.TabIndex = 5;
             this.tabMain.TabPages.AddRange(new DevExpress.XtraTab.XtraTabPage[] {
             this.tabCalendar,
@@ -260,7 +256,7 @@ namespace ClinicManagement.DUI.CL.Appointments
             // 
             this.tabCalendar.Controls.Add(this.schedulerControl1);
             this.tabCalendar.Name = "tabCalendar";
-            this.tabCalendar.Size = new System.Drawing.Size(1098, 488);
+            this.tabCalendar.Size = new System.Drawing.Size(1098, 484);
             this.tabCalendar.Text = "Lịch khám";
             // 
             // schedulerControl1
@@ -270,7 +266,7 @@ namespace ClinicManagement.DUI.CL.Appointments
             this.schedulerControl1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.schedulerControl1.Location = new System.Drawing.Point(0, 0);
             this.schedulerControl1.Name = "schedulerControl1";
-            this.schedulerControl1.Size = new System.Drawing.Size(1098, 488);
+            this.schedulerControl1.Size = new System.Drawing.Size(1098, 484);
             this.schedulerControl1.Start = new System.DateTime(2026, 12, 6, 0, 0, 0, 0);
             this.schedulerControl1.TabIndex = 0;
             this.schedulerControl1.Text = "schedulerControl1";
@@ -306,7 +302,7 @@ namespace ClinicManagement.DUI.CL.Appointments
             // 
             this.tabList.Controls.Add(this.grdAppointments);
             this.tabList.Name = "tabList";
-            this.tabList.Size = new System.Drawing.Size(1098, 490);
+            this.tabList.Size = new System.Drawing.Size(1098, 486);
             this.tabList.Text = "Danh sách";
             // 
             // grdAppointments
@@ -315,7 +311,7 @@ namespace ClinicManagement.DUI.CL.Appointments
             this.grdAppointments.Location = new System.Drawing.Point(0, 0);
             this.grdAppointments.MainView = this.gridView1;
             this.grdAppointments.Name = "grdAppointments";
-            this.grdAppointments.Size = new System.Drawing.Size(1098, 490);
+            this.grdAppointments.Size = new System.Drawing.Size(1098, 486);
             this.grdAppointments.TabIndex = 0;
             this.grdAppointments.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] {
             this.gridView1});
@@ -611,65 +607,6 @@ namespace ClinicManagement.DUI.CL.Appointments
             this.flpCalendarNavigation.TabIndex = 4;
             this.flpCalendarNavigation.WrapContents = false;
             // 
-            // tlpDateNavigation
-            // 
-            this.tlpDateNavigation.BackColor = System.Drawing.Color.White;
-            this.tlpDateNavigation.CellBorderStyle = System.Windows.Forms.TableLayoutPanelCellBorderStyle.Single;
-            this.tlpDateNavigation.ColumnCount = 3;
-            this.tlpDateNavigation.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 32F));
-            this.tlpDateNavigation.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpDateNavigation.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 32F));
-            this.tlpDateNavigation.Controls.Add(this.btnPrevious, 0, 0);
-            this.tlpDateNavigation.Controls.Add(this.lblDateRange, 1, 0);
-            this.tlpDateNavigation.Controls.Add(this.btnNext, 2, 0);
-            this.tlpDateNavigation.Location = new System.Drawing.Point(0, 0);
-            this.tlpDateNavigation.Margin = new System.Windows.Forms.Padding(0, 0, 6, 0);
-            this.tlpDateNavigation.Name = "tlpDateNavigation";
-            this.tlpDateNavigation.RowCount = 1;
-            this.tlpDateNavigation.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpDateNavigation.Size = new System.Drawing.Size(194, 34);
-            this.tlpDateNavigation.TabIndex = 0;
-            // 
-            // btnPrevious
-            // 
-            this.btnPrevious.Appearance.Font = new System.Drawing.Font("Segoe UI", 16F);
-            this.btnPrevious.Appearance.Options.UseFont = true;
-            this.btnPrevious.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.btnPrevious.Location = new System.Drawing.Point(1, 1);
-            this.btnPrevious.Margin = new System.Windows.Forms.Padding(0);
-            this.btnPrevious.Name = "btnPrevious";
-            this.btnPrevious.Size = new System.Drawing.Size(32, 32);
-            this.btnPrevious.TabIndex = 0;
-            this.btnPrevious.Text = "‹";
-            // 
-            // lblDateRange
-            // 
-            this.lblDateRange.Appearance.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.lblDateRange.Appearance.Options.UseFont = true;
-            this.lblDateRange.Appearance.Options.UseTextOptions = true;
-            this.lblDateRange.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
-            this.lblDateRange.Appearance.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            this.lblDateRange.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None;
-            this.lblDateRange.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.lblDateRange.Location = new System.Drawing.Point(34, 1);
-            this.lblDateRange.Margin = new System.Windows.Forms.Padding(0);
-            this.lblDateRange.Name = "lblDateRange";
-            this.lblDateRange.Size = new System.Drawing.Size(126, 32);
-            this.lblDateRange.TabIndex = 1;
-            this.lblDateRange.Text = "30/11 - 06/12";
-            // 
-            // btnNext
-            // 
-            this.btnNext.Appearance.Font = new System.Drawing.Font("Segoe UI", 16F);
-            this.btnNext.Appearance.Options.UseFont = true;
-            this.btnNext.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.btnNext.Location = new System.Drawing.Point(161, 1);
-            this.btnNext.Margin = new System.Windows.Forms.Padding(0);
-            this.btnNext.Name = "btnNext";
-            this.btnNext.Size = new System.Drawing.Size(32, 32);
-            this.btnNext.TabIndex = 2;
-            this.btnNext.Text = "›";
-            // 
             // cboCalendarView
             // 
             this.cboCalendarView.EditValue = "Tuần";
@@ -699,7 +636,7 @@ namespace ClinicManagement.DUI.CL.Appointments
             this.layoutDailyStatus});
             this.Root.Name = "Root";
             this.Root.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            this.Root.Size = new System.Drawing.Size(1100, 648);
+            this.Root.Size = new System.Drawing.Size(1100, 644);
             this.Root.TextVisible = false;
             // 
             // layoutControlItem1
@@ -720,14 +657,14 @@ namespace ClinicManagement.DUI.CL.Appointments
             this.layoutControlItem2.Location = new System.Drawing.Point(0, 100);
             this.layoutControlItem2.Name = "layoutControlItem2";
             this.layoutControlItem2.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            this.layoutControlItem2.Size = new System.Drawing.Size(1100, 490);
+            this.layoutControlItem2.Size = new System.Drawing.Size(1100, 486);
             this.layoutControlItem2.TextSize = new System.Drawing.Size(0, 0);
             this.layoutControlItem2.TextVisible = false;
             // 
             // layoutDailyStatus
             // 
             this.layoutDailyStatus.Control = this.tlpDailyStatus;
-            this.layoutDailyStatus.Location = new System.Drawing.Point(0, 590);
+            this.layoutDailyStatus.Location = new System.Drawing.Point(0, 586);
             this.layoutDailyStatus.MaxSize = new System.Drawing.Size(0, 58);
             this.layoutDailyStatus.MinSize = new System.Drawing.Size(1, 58);
             this.layoutDailyStatus.Name = "layoutDailyStatus";
@@ -736,9 +673,24 @@ namespace ClinicManagement.DUI.CL.Appointments
             this.layoutDailyStatus.TextSize = new System.Drawing.Size(0, 0);
             this.layoutDailyStatus.TextVisible = false;
             // 
+            // tlpDateNavigation
+            // 
+            this.tlpDateNavigation.BackColor = System.Drawing.Color.White;
+            this.tlpDateNavigation.ColumnCount = 3;
+            this.tlpDateNavigation.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 32F));
+            this.tlpDateNavigation.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpDateNavigation.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 32F));
+            this.tlpDateNavigation.Location = new System.Drawing.Point(0, 0);
+            this.tlpDateNavigation.Margin = new System.Windows.Forms.Padding(0, 0, 6, 0);
+            this.tlpDateNavigation.Name = "tlpDateNavigation";
+            this.tlpDateNavigation.RowCount = 1;
+            this.tlpDateNavigation.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpDateNavigation.Size = new System.Drawing.Size(194, 34);
+            this.tlpDateNavigation.TabIndex = 0;
+            // 
             // frmAppointmentManager
             // 
-            this.ClientSize = new System.Drawing.Size(1100, 648);
+            this.ClientSize = new System.Drawing.Size(1100, 644);
             this.Controls.Add(this.layoutControl1);
             this.LookAndFeel.SkinName = "WXI";
             this.LookAndFeel.UseDefaultLookAndFeel = false;
@@ -771,8 +723,6 @@ namespace ClinicManagement.DUI.CL.Appointments
             ((System.ComponentModel.ISupportInitialize)(this.lueEmployee.Properties)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.lueService.Properties)).EndInit();
             this.flpCalendarNavigation.ResumeLayout(false);
-            this.tlpDateNavigation.ResumeLayout(false);
-            this.tlpDateNavigation.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.cboCalendarView.Properties)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.Root)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem1)).EndInit();
@@ -820,11 +770,8 @@ namespace ClinicManagement.DUI.CL.Appointments
         private DevExpress.XtraEditors.CheckedComboBoxEdit cboStatus;
         private DevExpress.XtraEditors.LookUpEdit lueEmployee;
         private System.Windows.Forms.FlowLayoutPanel flpCalendarNavigation;
-        private System.Windows.Forms.TableLayoutPanel tlpDateNavigation;
-        private DevExpress.XtraEditors.SimpleButton btnPrevious;
-        private DevExpress.XtraEditors.LabelControl lblDateRange;
-        private DevExpress.XtraEditors.SimpleButton btnNext;
         private DevExpress.XtraEditors.ComboBoxEdit cboCalendarView;
         private DevExpress.XtraEditors.LookUpEdit lueService;
+        private System.Windows.Forms.TableLayoutPanel tlpDateNavigation;
     }
 }

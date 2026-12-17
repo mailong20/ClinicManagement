@@ -40,6 +40,6 @@ D:\ClinicManagement\Library\Library.WebCore\bin\Debug\Library.DataAccess.dll
 D:\ClinicManagement\Library\Library.WebCore\bin\Debug\Library.DataAccess.pdb
 D:\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.AssemblyReference.cache
 D:\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.CoreCompileInputs.cache
-D:\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.csproj.CopyComplete
 D:\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.dll
 D:\ClinicManagement\Library\Library.WebCore\obj\Debug\Library.WebCore.pdb
+D:\ClinicManagement\Library\Library.WebCore\obj\Debug\Library..EBE9C622.Up2Date

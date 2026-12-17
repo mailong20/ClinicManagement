@@ -25,3 +25,4 @@ D:\ClinicManagement\Library.DataAccess\bin\Debug\Library.DataAccess.pdb
 D:\ClinicManagement\Library.DataAccess\obj\Debug\Library.DataAccess.csproj.CoreCompileInputs.cache
 D:\ClinicManagement\Library.DataAccess\obj\Debug\Library.DataAccess.dll
 D:\ClinicManagement\Library.DataAccess\obj\Debug\Library.DataAccess.pdb
+D:\ClinicManagement\Library.DataAccess\obj\Debug\Library.DataAccess.csproj.AssemblyReference.cache

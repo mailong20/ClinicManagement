@@ -273,6 +273,6 @@ D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.Properties
 D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.GenerateResource.cache
 D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.dll.licenses
 D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.CoreCompileInputs.cache
-D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.csproj.CopyComplete
 D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.dll
 D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library.AppCore.pdb
+D:\ClinicManagement\Library\Library.AppCore\obj\Debug\Library..A9E0250E.Up2Date

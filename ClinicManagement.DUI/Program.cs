@@ -41,9 +41,9 @@ namespace ClinicManagement.DUI
                     //}
                     Application.EnableVisualStyles();
                     Application.SetCompatibleTextRenderingDefault(false);
-                   /* Application.Run(new frmMain());*/
+                    Application.Run(new frmMain());
 
-                    Application.Run(new frmAppointmentManager());
+                   /* Application.Run(new frmAppointmentManager());*/
                 }
             }
             catch (Exception err)
